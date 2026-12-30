@@ -1,0 +1,803 @@
+{"id": "AC4465-01", "sha": "e6ad15e19cbad32663ad18f927e28af7c67a8786e1fcced203d735762c0896bc", "tag": "-", "model": null}
+{"id": "AC4465-02", "sha": "5fbc7fc58b6245c3717ac9bf2f15e1a214ec11f7da7624d609664ca62beab271", "tag": "-", "model": null}
+{"id": "AC4465-03", "sha": "5b39e8da485f65bd42a1bd8a97440535eb4d41aeafe56cd989d8d1034657389b", "tag": "-", "model": null}
+{"id": "AC4465-04", "sha": "8d339eedcc5d425b9617399e6cc36f986492367c66a02ebecf28f8d7c7dba7f2", "tag": "-", "model": null}
+{"id": "AC4464-01", "sha": "772783990bc5f515bcc3d49831b3e4c9f57f53ba3a5dc9310e5716172b6e530a", "tag": "-", "model": null}
+{"id": "AC4464-02", "sha": "84279e8dd955f67998c1e8c7868be6d23c55e1035c6c5650820b0ab2812943cb", "tag": "-", "model": null}
+{"id": "AC4464-03", "sha": "bad8a1d44c07ce402f3d2a47029b8d0def50acb6e0f3a61d93f23129fe6dea4c", "tag": "-", "model": null}
+{"id": "AC4464-04", "sha": "485568dff86583b249572a083b6487a0dc23adb3e292210bf66db1c554612b18", "tag": "-", "model": null}
+{"id": "J11-01", "sha": "d267aadc417c009dc66e023cac5637655c8f7bb788a14a8d39a98bc07bb474aa", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J11-02", "sha": "de7597243825daa531fabe88be443909573c28b8f4779b7358a2c829c4e6086e", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J11-03", "sha": "5a155f941d3af27017f5a4d3796b900e79e1ea0198db10b859db25b7dafc081a", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NC05-01", "sha": "78a8ae689019ebd548e5844020fc72719bb60fb413b46e71d34f60749da1a89b", "tag": "-", "model": null}
+{"id": "NC05-02", "sha": "1e252ae50cba4961d19e969cf1b18e1fb7349797238d30473c83137980023059", "tag": "-", "model": null}
+{"id": "NC05-03", "sha": "b7136627ff4ee5d63dab54cccdbd9cd6a1e66665e4b1f7495b24992ded4e3710", "tag": "-", "model": null}
+{"id": "NC05-04", "sha": "4e6a9ac92cedfaf791d8c1edc8ff32b4d789340870edd1a390e223d779819fcd", "tag": "-", "model": null}
+{"id": "S06-01", "sha": "2853116d2cb9cfb8728f8d223150c9a6f2dd8ad33aaf9bfbfef642e9cb0f376e", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S06-02", "sha": "1e6efcebb5c652c8e3e61bb2fccd3bf1866a08733b0d13ad5fd1593571aed721", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "E", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB25-01", "sha": "ff40db6ea39b647b162a7b8e7e004820e3585c8c9a7e6d6846bf9c128ffc9631", "tag": "-", "model": null}
+{"id": "NB25-02", "sha": "25bef3452dcec65095d4f3d28e5a95ca5b2be3baaf5947fe1a9bc76874e8261e", "tag": "-", "model": null}
+{"id": "NB25-03", "sha": "f6eeb8f0e7ed0bdf25c947537cb2a0312776bd73b0c9bb6e49e2816c08de85f9", "tag": "-", "model": null}
+{"id": "K20200723-01-pic-01", "sha": "6ffd5ddf00775bacf59e2e2048421ad3d20f67e60f3431fb80ae73fb3cb7130d", "tag": "-", "model": null}
+{"id": "K20200723-01-pic-02", "sha": "00691a7d66aa0ca4329f7cdcce7973c6b3b6e72b698603dfe5c567fccb8a47b6", "tag": "-", "model": null}
+{"id": "K20200723-01-pic-03", "sha": "e9413ad3bed18d1305465660ac581e0c19704bbe05b443eb7677ec540820f090", "tag": "-", "model": null}
+{"id": "K20200723-01-pic-04", "sha": "8118a1f078e43ce41d65aa7329a9362d88de38e387c17d4303c83677ba92bf18", "tag": "-", "model": null}
+{"id": "K20200723-01-pic-05", "sha": "1a8ee0401744e2d1434501a2da0863c84bfeeaa217992c8cf09e2dd2de22850a", "tag": "-", "model": null}
+{"id": "K20200723-01-pic-06", "sha": "0d47634feea654dd4014c722257ce7c474fa0593c3ecffb1fcb4658af9fed09a", "tag": "-", "model": null}
+{"id": "K20200723-01-img-01", "sha": "47b979082ad0f01291084cbedda347811fe0022d9fa36cc5993509dade4e79b2", "tag": "-", "model": null}
+{"id": "K20200723-01-img-02", "sha": "4ab159190dea29c47e6f8d81677df9fd5c488ae8d277b50f4636c5eb2e5f6bbe", "tag": "-", "model": null}
+{"id": "K20200723-01-img-03", "sha": "319fb98f433a9825fbd82535d2e94c4d04890b3ea66bcf3454c3d00d1fbd40b9", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20200723-01-img-04", "sha": "cdf5289db9ec39c1d567cd239c6738858aee23d56a69a3e6d4617d3614eff27e", "tag": "-", "model": null}
+{"id": "K20200723-01-img-11", "sha": "9ecd61dd7b72dee2e99730dae9eaa3b2bc01c594f3c3743b0b97a5d62a4ed086", "tag": "-", "model": null}
+{"id": "K20200723-01-img-12", "sha": "035d5b62f43986fd292535c69f44d39bbfabae906a8674422e717e0b16e69390", "tag": "-", "model": null}
+{"id": "K20200723-01-img-13", "sha": "20dbc80375792c6736626198143767483a64e0641eb075d5d33af543b364d37d", "tag": "-", "model": null}
+{"id": "R04-01", "sha": "3e5b57e08b3b7b04b6683dd4dca76dcd7ca15c62b771c530e9646f9635d2d7b3", "tag": "-", "model": null}
+{"id": "R04-02", "sha": "e366fa0d8258a49f529ab8caab8d10c00f981f95aa4b9fe74a0c1ab6e287743a", "tag": "-", "model": null}
+{"id": "R04-03", "sha": "f4fd27011ee4dbd118b5000d6ecd9c616fee1ec9724bb563380410a411833a53", "tag": "-", "model": null}
+{"id": "NA08-01", "sha": "fd769e341f0c3508bfe20dd500f19b752dd4ce414d4e6a4b9b5cbf9daaf593d6", "tag": "-", "model": null}
+{"id": "NA08-02", "sha": "3b46b96a02e2f5a4ed037244c86e1fcc857804aa1627b0a77df8992bd0d6b2da", "tag": "-", "model": null}
+{"id": "NA08-03", "sha": "89f27a7b5c8a9b7dc75bbeb1084a188aaa98aa288465e19e9c376004c5049f2f", "tag": "-", "model": null}
+{"id": "K20230715-01-img-05", "sha": "5ed27fc4f8782257654c477332914e23f1c08504bebbe1c35c78e8e7bf69d025", "tag": "-", "model": null}
+{"id": "K20230715-01-img-06", "sha": "1c994800d71b51acdb2294089bdc4ae86e093d5e84345df06afec44c76791517", "tag": "-", "model": null}
+{"id": "K20230715-01-img-07", "sha": "dc18398995aa16166253ff7e93b5a616f8cabaf4dd982a60fdb3dc6bfd827181", "tag": "-", "model": null}
+{"id": "K20230715-01-img-08", "sha": "f6d08f387c76940651aaddaf60585ab26b8350a06827ce9f956d9573675ebef6", "tag": "-", "model": null}
+{"id": "K20230715-01-img-09", "sha": "6ae6fbffc28313b691515c98e248ee9b97432d492cbe186f7000418acd3dc7c5", "tag": "-", "model": null}
+{"id": "K20230715-01-img-12", "sha": "60acdfddb0b2b98ed40727805a145f50e55c4c4a5f2878fb03e8a1e0b93eb5dd", "tag": "-", "model": null}
+{"id": "K20230715-01-img-13", "sha": "177ebbca1e86b4c21394afe5ee1b6b7841d2ff61e232e62965316acfb058d1d8", "tag": "-", "model": null}
+{"id": "K20230715-01-img-15", "sha": "b5766f8b083d7badf46fb8752de377fbfebcf949a0a5992aeb883fee001ab3aa", "tag": "-", "model": null}
+{"id": "K20230715-01-img-01", "sha": "9090f24799223c9757d270a2fef20d061e7e3f0d15fec5365a372fb4d5823200", "tag": "-", "model": null}
+{"id": "K20230715-01-img-02", "sha": "109737063a111f8c8401ddda67f54c1f6e32899f8a4bf17f007e7ea3dbcfc68f", "tag": "-", "model": null}
+{"id": "K20230715-01-img-03", "sha": "42ceb7aaa4244d24923ea509e693c8c908699ee3290865a7c3408ae91e02f9bb", "tag": "-", "model": null}
+{"id": "K20230715-01-img-04", "sha": "7243f0737ea23dea7c37839a85bc6d1041cfb143e531a05d79fee1b9c9172b6b", "tag": "-", "model": null}
+{"id": "K20230715-01-img-10", "sha": "2ebd64be462ed39fcc593591794b9724afd20435ef1b8498edfe72431a92389a", "tag": "-", "model": null}
+{"id": "K20230715-01-img-11", "sha": "9a2e77bab9bf506acc6b80e26a826451d84074e171dddb2b43e2c852589ff145", "tag": "-", "model": null}
+{"id": "K20230715-01-img-14", "sha": "009303189f67e1f0ac9a1ca219c3ab1987399ec7c09d2839df616078c660a8eb", "tag": "-", "model": null}
+{"id": "K20230715-01-img-16", "sha": "7df36a0e147783deeea64a1bf945790561eb1c2eb3249a18370167442f975172", "tag": "-", "model": null}
+{"id": "K20230715-01-img-17", "sha": "2368c690242cd2e66dceb25809d46b313049ff0c4fd92ead02d265ce64e4fcb9", "tag": "-", "model": null}
+{"id": "J06-01", "sha": "206414b29f7903e391c352e612ca0182a92dd0ecc0228aac0e1705a31cefe5ef", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J06-02", "sha": "dac378e2e072970d3dec71b9d6ddfaad71a96567ae441633eacdac2d7b24729d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "AC4455-01", "sha": "eeecaa4e04a0416bcc43919bf340f185aabc53ea0dc82fb9236109ac1864ba58", "tag": "-", "model": null}
+{"id": "AC4455-02", "sha": "ca69ebbc520c26d826382c75ede1340afd6223ac712a5a18cbefef6b58c09ca8", "tag": "-", "model": null}
+{"id": "AC4455-03", "sha": "60f8432bbbf69d42ba95558b5b1a23298fff856bb84f277f348e5588fd8cadb6", "tag": "-", "model": null}
+{"id": "AC4455-04", "sha": "920570fef3bed4e5141be6deb144c99c89b407724ca262fa985b0c751efcd3b9", "tag": "-", "model": null}
+{"id": "AC4459-02", "sha": "a3f43130f0b7ffca8dd33babcd52194adc9c46610d62e872ccd15a5cf3f589db", "tag": "-", "model": null}
+{"id": "AC4459-03", "sha": "9d75e62d900482c404bdfedf65f3d1fc623175e6343dcb8a77dad2f0d68d9c84", "tag": "-", "model": null}
+{"id": "AC4459-04", "sha": "f9bf0cb2f65936b9571ac59997280d7803978d8fc6e11d8f77cd9e94ce51a881", "tag": "-", "model": null}
+{"id": "AC4459_P04", "sha": "12d4fc06d905c5ca04c4e5e6eccdecf7b1610a1f96b3c4bae110e44bf2c5baa7", "tag": "-", "model": null}
+{"id": "AC4462-02", "sha": "4596a56bfe00d9b3c537d47c0ec5fc8296ebfedf298d4e8569021419e668ce94", "tag": "-", "model": null}
+{"id": "AC4462-03", "sha": "69098b1fd5e19781ab4e3c488dcb3dff13e66e3717b9df0b1032237fac38a731", "tag": "-", "model": null}
+{"id": "AC4462-04", "sha": "0f2fcdd68ff469950b37918ca7c4c0e5444625be92dcb738c42f8868e56e2fe7", "tag": "-", "model": null}
+{"id": "AC4462_P04", "sha": "f7765d9fccdfbfdc6fa1b2bc1518dac181a4872c1b91dab277da86d579d90ae0", "tag": "-", "model": null}
+{"id": "AC4466-02", "sha": "8d6167dc11e2afa69f4d8ada05cd32879f14f15f15ed5f5b5295c0bebfff5772", "tag": "-", "model": null}
+{"id": "AC4466-03", "sha": "361ceabecc7e3f2fcbc93734076ae289857f63e46b89701f401c661ad5fa0224", "tag": "-", "model": null}
+{"id": "AC4466-04", "sha": "1d73269f84d55e71ad41711b903bd54315d21818ea002a38ef48505570b5400e", "tag": "-", "model": null}
+{"id": "AC4466_P04", "sha": "f70cfea42372f91bb36e0dac71394cad20b77733d66209d5d410d65ad6787120", "tag": "-", "model": null}
+{"id": "AC4885-02", "sha": "defbce11ef8fd62f4d09fc6a8b3c415c20d8ea8a83f4c3416db7cfa6cf9c5edf", "tag": "-", "model": null}
+{"id": "AC4885-03", "sha": "3897804702f9578f00bbe61e746a1dbb678709dc2024e6f9e973ad91d65f5674", "tag": "-", "model": null}
+{"id": "AC4885-04", "sha": "d3857d3ac19ce4c40ccb838ab8dc2aee956bfd07a8299ef6f3ff606fa424d04b", "tag": "-", "model": null}
+{"id": "AC4885_P04", "sha": "17ccf27f9042428ce0d876d2797d6591b4117fe1ea5b07feabd69ed0c96e9c06", "tag": "-", "model": null}
+{"id": "AC4479-02", "sha": "24baf1930670dfefc6eb7148b5cb8bd411c9c93115fc98fe3b78a84a81d8da90", "tag": "-", "model": null}
+{"id": "AC4479-03", "sha": "da91446bf247d45a97eba6f4fc96406f5aa3f9add3d2c8130ef56ec530167392", "tag": "-", "model": null}
+{"id": "AC4479-04", "sha": "46d1083ccd49a04c8cf61898b4e7ee3488cd642a20af2eed6773e52f65e85500", "tag": "-", "model": null}
+{"id": "AC4479_P04", "sha": "c725b25542318fae90ed3abcb1e9fddad6e44741dce197adbfda7c6d6d5479da", "tag": "-", "model": null}
+{"id": "J09-01", "sha": "5d5e46e0628117259222a20e25237ac36ba46998a7a0df4e6a32681636c9dbb1", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J09-02", "sha": "52cb9a739c826cdb3ecc0579734d1ba0f91f1a3e37e6da19aec70c890a9a2c51", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB30-01", "sha": "465a26a6a1fc37143850199a22c8f2a80fd7af68f72c7a61806e24c79dfb9868", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB30-02", "sha": "11d6e927015737569db522eed4b2108fb5f8cedce9db4b704f367ae20eb22841", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA33-01", "sha": "3c350cec8eee8bed129c56e4696df0959521481df75ce34d4f3808fe3cb49fff", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA33-02", "sha": "b0065d869fb7a253cb636158a9e77bc2a9382ee933561b9b686b45b544fa6b04", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20250813-04-img-01", "sha": "efaa3d1f94d6c4f07f93e66cd007020d1cb0f7dc9214a0eddafa9d9fed7550df", "tag": "-", "model": null}
+{"id": "K20250813-04-new-01", "sha": "d88c4264fded8c423f6e38f2abd4b19366559f9976c68d0acb1d0b291c62cfa0", "tag": "-", "model": null}
+{"id": "K20250813-02-img-01", "sha": "c81a3a48d556a860c2caaea208e334bad4b0fa16edd920a77c3c7976de75cb70", "tag": "-", "model": null}
+{"id": "K20250813-02-img-02", "sha": "01906c953a8e7046629f142e830f86422289858f39c9a492169fc48854869730", "tag": "-", "model": null}
+{"id": "K20250813-02-img-03", "sha": "b9f14f3fdb2b83e0de0647febadbb648e2284c83ab658ca7d1bf1fcc68a0e3a7", "tag": "-", "model": null}
+{"id": "K20250813-03-img-01", "sha": "499112d7ec23d8a6a04c4dcf309ee48bf8f8b65599ccce0fe9e20f614bad6d17", "tag": "-", "model": null}
+{"id": "K20250813-03-img-02", "sha": "f8470c140c2bfce62707bbee4f475a702ba6a10ed4334fd203943454dde3c7d2", "tag": "-", "model": null}
+{"id": "NA32b-01", "sha": "c1b4597d69b080a6fe8ca333c022d5da0e8b3da9ad833fbfc0fa277f5ee4af2f", "tag": "-", "model": null}
+{"id": "NA32b-02", "sha": "4878ea3d1759fb98ac09cd3bdbed8f029abe75dc732dd0a6d61458a3b0f6271f", "tag": "-", "model": null}
+{"id": "K20250717-01-img-01", "sha": "bc529413412641be1f882301300127ebf298ef3ade7744e357a1e5d3d131e75b", "tag": "-", "model": null}
+{"id": "K20250717-01-img-02", "sha": "812d4c92a9bdc28b96433ac3570f939c881f790e3c12708bf3a93e7f14f12195", "tag": "-", "model": null}
+{"id": "K20250717-02-img-01", "sha": "b216d87966f3db0a73b11914915be540de2382b694e42ba4621b15af41682b1e", "tag": "-", "model": null}
+{"id": "K20250717-02-img-02", "sha": "3e1f2946ba946d2ab3355e6b4baa59055b9e80c7adb245bb4dd1928302d59f67", "tag": "-", "model": null}
+{"id": "K20250717-04-img-01", "sha": "6a531088f79e6bbc7e4370554de7c1a637ca31b9ed6384cc81b714a99036c1cf", "tag": "-", "model": null}
+{"id": "K20250717-04-img-02", "sha": "09f6a13f4362b495dd7851f62545f4ddba3176f536592ca1c6149a3ee46b126a", "tag": "-", "model": null}
+{"id": "R06-01", "sha": "7f07be6b29848c0d92a67bd5cc8bba2c7aa06ea70002c9211f4412fac06fadc8", "tag": "-", "model": null}
+{"id": "R06-02", "sha": "7f9ee689ebc00c6a854af59ca8e5c66a9e3a8d56e5a59f39dc01f6d76ab42351", "tag": "-", "model": null}
+{"id": "R06-03", "sha": "de64c4e5c7c8da38915610b68ea8364de72e5c56cb5dfc52c7c472722054cb35", "tag": "-", "model": null}
+{"id": "R05-01", "sha": "80a9c654f5b98d405f7ef0031d1d889d4a551e66c0e776e35f417007b451c396", "tag": "-", "model": null}
+{"id": "R05-02", "sha": "1f1d93000f16eb46b7db386a2cc3579ebf86629af5bda5901667e46c8f3d4b4e", "tag": "-", "model": null}
+{"id": "R05-03", "sha": "e1c0ee8ab86fce37d42c0e3b90da8b87a1557d11962f51e3681587e1d65a2b10", "tag": "-", "model": null}
+{"id": "AC4475-01", "sha": "3e81fbd0ab384d94b70ee307425d1b537ad292b8a93ce4b542602d06e61ef35e", "tag": "-", "model": null}
+{"id": "AC4475-02", "sha": "1647d31fd85b02bd850b7202ab64f99ae246dd81c75de76692cac1ff85ce876f", "tag": "-", "model": null}
+{"id": "AC4475-03", "sha": "1f6552a93f6b6d93420504a3c6b3ab1e3443ed4daedb49e2d6989ea961ba94d8", "tag": "-", "model": null}
+{"id": "AC4475-04", "sha": "02317848133957cf11832bde733766bd3dfd990914ddfc3fa8067300a451c158", "tag": "-", "model": null}
+{"id": "K20250620-01-img-01", "sha": "17c308c6a6e41f55c657fb21d37cd1350cf33de843d2ee879723dafc41804f48", "tag": "-", "model": null}
+{"id": "K20250620-01-img-02", "sha": "3d4bf85d7ce40160cfca7d9458efb0f397bbd8b91e2b0d6eb44440dfa58d0183", "tag": "-", "model": null}
+{"id": "K20250620-01-img-03", "sha": "e2abddde0885f0e6e1b32f1191fb5dcd10128f774922f3c51c83bc822f5f73b7", "tag": "-", "model": null}
+{"id": "NC14-01", "sha": "6e7518dde8a8389fe029c28d96186a8df6c2b9aeda152515df927bf44b2b1a2d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NC14-02", "sha": "66f8192a99efb80c199ec7b726675e004ff887a893c7ea42bc60c954a40d7887", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NC14-03", "sha": "4e1353c7c60ff97273688f3daf90751dea3f7f8dd7d3fd1e5908475faeccd47e", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NC14-04", "sha": "e3d53e838cd03e438355b2c871119463b79960b79169260b8866d47b58204256", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA29-01", "sha": "fdc6a30bc6381d0a3a2312a1f8f012c41f1aedaa32d42ad946a01026558f9423", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA29-02", "sha": "945ebb8607a2f94f5f304097792b83193cb1610dcf245207328b28b3b6f3f25c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA29-03", "sha": "83e22a2ab9d0652a9259ceaa7df4c911b9827f1b9bb7508958f3d5823ad177b0", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "G01-01", "sha": "141c97b17cce89b7e546affa448ae8d24a8d44737f40fb85d693b90809363b85", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "G01-02", "sha": "71b33bc3138a0bca3043e1b073b488caf32b0a3983bd62ae2e25ec832558bedf", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "G01-03", "sha": "d1b1155b637fcb76f35c76dd65cb9709655700d698e401588f10236c31394210", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "G01-04", "sha": "b26f6eaee801475126b73dbe013ac7d68c912fff35955b90d222ea0f6d74c0a6", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "G01-05", "sha": "e5c26ccf4520bcddfb4850fb1ab7c0fcfde90a7a2a8d5eebbd16468a318546c6", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "G01-06", "sha": "35d9eebc66ddae20650d146498183baf8b691ca273b6fae94c39778cfc385efd", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "G02-01", "sha": "6b1f4e8070f43208850e3617786f8f9d267fb06468bdd76161d0784e87d4741a", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "G02-02", "sha": "bdde714c36a07cfc93369a6d5ae83ef31a37bce82d42e1270075a0441b8a502a", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "L01-01", "sha": "b3e05b6d4f54117983378915844310d6b3ddce21a69a2de4672673856339f684", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "L01-02", "sha": "014bcfac693fe81e77061c6a17940a03a9e5220d50c3022f1d901c07ed4cfdc2", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "L01-03", "sha": "e11298df60464d6f1a515c93a2d8724e1548292467e8ed0cc03eaedd5994e64b", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "L01-04", "sha": "453346240b04609ad323d777feb1ad33957b23b75c3ae9559e7b02692fbe6e98", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "L01-05", "sha": "4399c7e122383f983a63864243f4e40ab69642e25efce8c06a0965cc03584736", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "L01-06", "sha": "f73388bdd93ec8160bbb30779d50583ccb856921f9c61ac314171e4515004b91", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "L01-07", "sha": "1a5df8b81ac8712a3cb8ca5b158dca0641b97edea7bb95e74b7b6a8340a0ba4e", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20240920-01-img-01", "sha": "d3018fc21b5132aa9020b8574e5439d1b020db47751fedecafb9e29fa360b5cd", "tag": "-", "model": null}
+{"id": "K20240920-01-img-02", "sha": "575d152e6397e07af933410e55e88ebaff968d8ac9e9250c91cce80e1cd8cf73", "tag": "-", "model": null}
+{"id": "K20240920-01-img-03", "sha": "3e8c3c4fa3cd91cab090ba9925261aae4a9c396cf9e06b78f7e3a14ddbd260d6", "tag": "-", "model": null}
+{"id": "K20240718-03-img-01", "sha": "67a5e2395ae2c95a3b56eabc760c75817b27a2fd5702d98db2210e04b4106963", "tag": "-", "model": null}
+{"id": "K20240718-03-img-02", "sha": "85346bbf02250c74ad8f4ab339f8ad8ee2e331c6f1a8fb20a0dcfaccba041370", "tag": "-", "model": null}
+{"id": "K20240718-03-img-03", "sha": "d259c441c05ba546d7cfb0ea235c90af934d961a65329c6e42bb700ec91b3407", "tag": "-", "model": null}
+{"id": "K20240718-03-img-04", "sha": "f94c9bb07dc9350d2eaf6ccee59d63025203efd1bbde1443cc7728776125aacb", "tag": "-", "model": null}
+{"id": "K20240718-03-img-05", "sha": "7b020dbbf9bf7ac5657c3e22aaa3e043be639a0787fb885ae41f06bb3df4fb32", "tag": "-", "model": null}
+{"id": "K20240718-03-img-06", "sha": "e3c5ffc58c5bf18a558aafa8023dd1cecd3700df419c5703b4bf43d707c744bc", "tag": "-", "model": null}
+{"id": "K20240718-03-img-07", "sha": "3993df2bc5b23a6e6fe4229cd6e10c81fb13aad0c1c2dc878181d6f81d3a952d", "tag": "-", "model": null}
+{"id": "GG56524_04", "sha": "02b5aa1888789f770d9671137ea92d11321b11990969233663e7779ff608d402", "tag": "-", "model": null}
+{"id": "GG56524_11", "sha": "b3a1cddda8eb5717ba56a5121947cca5f2d76f7807c136d8d179dfc2bb2081df", "tag": "-", "model": null}
+{"id": "NA26-01", "sha": "d183cfe9f406c09362e480cc62dab993d70c60ff29347cb488508de0e7aa31e9", "tag": "-", "model": null}
+{"id": "NA26-02", "sha": "b650f836e87ed477ef749d76b79ed83c62d2551ab7acd87253f42c185f25ad26", "tag": "-", "model": null}
+{"id": "NA26-03", "sha": "a304297a283fb6f4742648a5c08392755de3c169760e245f38a1cda92bfc89fd", "tag": "-", "model": null}
+{"id": "AC4470-01", "sha": "9ea5c682269ddec92814348403095d2faab8185d667f3d7e2d527468e430c89c", "tag": "-", "model": null}
+{"id": "AC4470-02", "sha": "6025ae0704e0c8a1652f284b1a1b088c94a2533377c65b58c9dc8901ea119c16", "tag": "-", "model": null}
+{"id": "AC4470-03", "sha": "83a533e898c635a3f0175d39213b6a1efc5b02cf7c8f720eb8fb339172b47355", "tag": "-", "model": null}
+{"id": "AC4470-04", "sha": "055924f9a2f7fa664e1eecf20788526f6cf1b50a3b20e41fff6e5f35a05bd6f3", "tag": "-", "model": null}
+{"id": "NA25-01", "sha": "905ccb3463fbaccdf426462fb9d13a63e431cc5f616785f2400f1ba0a041fb41", "tag": "-", "model": null}
+{"id": "NA25-02", "sha": "49fdd03716f84dfe2190a81374ca5d2f6742e2e882080ecfebd7fbef30b79425", "tag": "-", "model": null}
+{"id": "AC4468-01", "sha": "865f941014850b3c6c09a57e87697523a6ea0a9329f957107d260debd7dd4594", "tag": "-", "model": null}
+{"id": "AC4468-02", "sha": "bd6d5af3c32c4c4633d129f2854c7c10c9aa217c2fcd1a011829eb885145e2a1", "tag": "-", "model": null}
+{"id": "AC4468-03", "sha": "f2d2b6c22a37a68341202b62fa53be79ef5ce1e1634512e311d513dd05806bae", "tag": "-", "model": null}
+{"id": "AC4468-04", "sha": "2beb601f53315e5e217883aa0663995e279d121ce9246d8f153d8fe3d24159af", "tag": "-", "model": null}
+{"id": "AC4467-01", "sha": "de28fe9b9c47fd2270a1f43f32f71e1ebbad056c7956501679e91658887af36f", "tag": "-", "model": null}
+{"id": "AC4467-02", "sha": "aec4b2d9a943e2e9b32d1b3e4a0856ca997d4414f00953989cc92e2e97993025", "tag": "-", "model": null}
+{"id": "AC4467-03", "sha": "fb7ce56aaec5a452cd957e5ab2aafffb0a3d8f64aad6e7aaace24788d753b251", "tag": "-", "model": null}
+{"id": "AC4467-04", "sha": "10e8643b1a24492c305defd1a08c48bb59a5fc1d8d4097b5487d5d363d302520", "tag": "-", "model": null}
+{"id": "NC12-01", "sha": "de3e9473031b0025845972edcd9a7b5d83b56d531dd94e089022555fa1fb8b90", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "M", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NC12-02", "sha": "1e679a18e13b3d6cefc89964d78806cb1acd8687ebeabf4c2176a2fdb87c904c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NC12-03", "sha": "81cbaca5ce8b8b619920d1c5c3795130415b3c12b6b0617e1fa61870743c4eca", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "M", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NC12-04", "sha": "6608a689eb47be455190459d4de54ae6d1eccc5746112af5519f487246f80e81", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S07-01", "sha": "fbf26a0e1945c66d9a5cdef0a59bfeda713c1093d51791e0424bd5ca2881e337", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S07-02", "sha": "77dee54be78b8c4f4cd18e9893361641c1d3ef494739b41c9e58883e82a53edd", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "E", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S07-03", "sha": "7e00ce98ca8c86c9925da965dac87a6e36058efb1d2760973de5d6734fba192c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA23-01", "sha": "da9b6c670f8e71164ceadbc4e73f9d7918b49ddacb972c8969d2171e22ddab63", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA23-02", "sha": "5b7d2efe69dc8bb23fc379c9470b08b8cdf0ea708d855583a79d51beaf4396a9", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S05-01", "sha": "fd66dc2e561858ff3c2f44690208ec1a3808a28806e4251c473b0bda1c8064f3", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S05-02", "sha": "0a3427cdaa436df066b75e5301e9b037ae3b9ee3dbfe6574519483cb71b3add1", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S04-01", "sha": "72552e0f09f3c0f0244efdfc8666ed697d97390f3323da2cd09724b8a69fbe52", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S04-02", "sha": "952112c8b886d241dd59ca3b7708269af9c5aa68562a9714483348128e41ca59", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S04-03", "sha": "0035d8f88eb01874ec4551b3d74878627ea938062561678688e943f648b8e00b", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20230810-01-img-01", "sha": "e522ce56bf3346bc8e61f0f423eef98a2a397edae659cb8583ae1f8a485c0bf9", "tag": "-", "model": null}
+{"id": "K20230810-01-img-02", "sha": "17ad9d663c5e674299895e8ba1a9ff0985101cc96304f17c610be976180b444c", "tag": "-", "model": null}
+{"id": "K20230810-02-img-01", "sha": "09e913161a3f4c300be2d8b606e7e6f774e0fb2b7f520f66d7f97a301e8e6c33", "tag": "-", "model": null}
+{"id": "K20230810-02-img-02", "sha": "9e0a20c409d8a9cd30c0a5e0a69372a2805abb402d549d60b2f83e726350119a", "tag": "-", "model": null}
+{"id": "K20230810-02-img-03", "sha": "37f8889c4777f79d48b40e584d46bf595fb0550f2ea2673eba6e5757498d8d16", "tag": "-", "model": null}
+{"id": "K20230810-02-img-04", "sha": "1d0a1f965052cfac10215869acdcfa5b8e410f50bea3ed76ba5a3f361fc645e6", "tag": "-", "model": null}
+{"id": "NB24-01", "sha": "4444726e9bde517caa7e2e942214d0b04485eca0c9ad7f3e074e602c4e8e133a", "tag": "-", "model": null}
+{"id": "NB24-02", "sha": "7018c34612537968a78758b98d2550a19ee184f0272487cd684ba85440df1786", "tag": "-", "model": null}
+{"id": "NB24-03", "sha": "ba331b4ab8373bf46a91f0647452d35ac1764c598ca73a42255eadc405b9959a", "tag": "-", "model": null}
+{"id": "NB24-04", "sha": "43f7493cdb2280486b2940bf71e0aa73697e021ffc0c4a116d61f346edac86bc", "tag": "-", "model": null}
+{"id": "K20230718-02-img-01", "sha": "bd0a08ebcd794c45ad99131527e2d0b1a645a497285ad27f38b08ceb125a585b", "tag": "-", "model": null}
+{"id": "K20230718-02-img-02", "sha": "41b0badc424d8036716e77415758e2e7b1f87e7234cea1115fd91572da8f8717", "tag": "-", "model": null}
+{"id": "K20230714-01-img-01", "sha": "7c44a70fbf1f4bf619a45e0ea27924362f792eeeaf6a91a43e67cb4f38652cef", "tag": "-", "model": null}
+{"id": "K20230714-01-img-02", "sha": "87c53803ad9fc57e9dc9b9d7649334246a0195d93f3a8c680043b917b2319780", "tag": "-", "model": null}
+{"id": "K20230711-01-img-01", "sha": "7b0073e4d05bc0b37ae50080ec42d8fe9b2bdee729a964d7b7a5b2d032ae9421", "tag": "-", "model": null}
+{"id": "K20230711-01-img-02", "sha": "95ac6e0fc1708f353c18ec0e03a28755e35b5b2231a7a04f181ed6bcbbd70438", "tag": "-", "model": null}
+{"id": "K20230629-03-img-01", "sha": "e398660700f2d2a9c0c09f4ce695f821024773016e8da2d523cc95f7bacbdc70", "tag": "-", "model": null}
+{"id": "K20230629-03-img-02", "sha": "38ae3a4625910f2bfad471bfe0629c282aadfa9c4f88450ef42b99cec7a737e2", "tag": "-", "model": null}
+{"id": "S03-01", "sha": "77443990a279da600610a9e7b7323b67f0f273625298b23acea5138aebecbd75", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S03-02", "sha": "a29791ad6e176fce519f218dec0825ca52ae31a0ea610ab94aab956e55088347", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S03-03", "sha": "20bb5e0f69374fe14e0aa84aa27151c6fd83a30ac76e66e071bbff38af7fdac8", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S03-04", "sha": "065528bdf77333d2409f775daa4cf933c245f4dea47c2e3cbe2325993d5b367a", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S03-05", "sha": "755b70a809d9c038fe7d4be49b28acd809075cfd3f9347ae9360c6030cc0c9e1", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S03-06", "sha": "07604c9e359651de45e2d671245c4cc1d496635de43b852c39b1e82a42c756f1", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S03-07", "sha": "8e7793e8490603e6f401c783078f8c199b2c14fe1695ba7dd75c0db9b20bfb67", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20230113-01-img-01", "sha": "908abddbdee0376f83cbb8a50897fcebeae4427e76b99653ef1ea5a15e752aa3", "tag": "-", "model": null}
+{"id": "K20230113-01-img-02", "sha": "1d633af5a9be538b2f0e345e9b35bd9ce38c7220884cfc65aa30b3846987dfff", "tag": "-", "model": null}
+{"id": "K20230113-01-img-03", "sha": "3802eb61c45f88b69babdd271dd2031b18d8a99eeeb703b78bada4a0e146c2ad", "tag": "-", "model": null}
+{"id": "K20220906-05-img-01", "sha": "d8913b7589313b6f97a254bdd6c261a455119f0465008336d21236d041fa04ad", "tag": "-", "model": null}
+{"id": "K20220906-05-img-02", "sha": "da94e684ffde83700c6859e141377d34f7617c86a77000d2d27a61698b20f90a", "tag": "-", "model": null}
+{"id": "K20220809-01-img-01", "sha": "58ed8a61d5473328e01f4ee73623b6bee7d7216a7a41a3127c47051acf9b6bfb", "tag": "-", "model": null}
+{"id": "K20220809-01-new-01", "sha": "c9c09597a5333919c3cd3affc2e4680c5fbad9bad90906fedf905b4503c1ded0", "tag": "-", "model": null}
+{"id": "NB21-01", "sha": "d8abf84a90e744c31164f4ce78623d5586fdeb328ee05519fc981c838e04fdca", "tag": "-", "model": null}
+{"id": "NB21-02", "sha": "c03747f921a9ddaf02902253e3fb6ba97162cda41528d8f5ceadc307e1ab5f3e", "tag": "-", "model": null}
+{"id": "NB21-03", "sha": "f4cd0c79955a57afd3daa5d8650bc664dfa108901c49bea69b7edb6fbe12046b", "tag": "-", "model": null}
+{"id": "J13-01", "sha": "b26c3dc8d4a5d5d7504a46918e9f2866421868121c9bb82fe9f0aaaf226bde96", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J13-02", "sha": "c939c1b122421f648090da71dc654e90a37ca955741da53ce5a67e2a5dea6a1d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J13-03", "sha": "f57353cb5582094a20e5dda54c040c734e6ca6c1ca7ff52431b7d1556bdfdd6a", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "E", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J12-01", "sha": "b1d1b20b3c8dacb9aa840c76b3fce65d6eae0228e0a3c03a8376a867cbcce935", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J12-02", "sha": "ddf1d71f24609910b41d3c03e25da0cf4c5f50186cc783d650cad7d018fa8953", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J12-03", "sha": "0a66b0fba0dcf253a6ef73dc3bc677f7d157ed1955886f9fa844fd94a5624e07", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J12-04", "sha": "a5063f36f0bad9bfa2c7125b59a0f91e99793f4e72368c43ce93fc67b6980142", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20200907-01-img-01", "sha": "d3d93ce833ab68b3edbfd7106b20068bf91632a98feb34b4b3abe6d07387b9a6", "tag": "-", "model": null}
+{"id": "K20200907-01-img-02", "sha": "3a04f7e351947d3993509eb0eef2ab57da40763341e327818b65d89040bd5265", "tag": "-", "model": null}
+{"id": "K20200903-01-img-01", "sha": "458617232de196c1fc07df359eee746aaf2eda90a560ad1a44ca42d29449db01", "tag": "-", "model": null}
+{"id": "K20200903-01-img-02", "sha": "618a62953a275032c94c5dbe149faad59232950714c2569d2f69a9fa0abb5b54", "tag": "-", "model": null}
+{"id": "NB20-01", "sha": "477798fad8a0991a72403eae83c5cfdf44cd64c5b11bebce1a003d10d2db299e", "tag": "-", "model": null}
+{"id": "NB20-02", "sha": "be3e05ce7553e69372cf4ffccfc3e17076ecef2f6bc3b9fe76e0e5843760457a", "tag": "-", "model": null}
+{"id": "NB20-03", "sha": "2428cc0a46a5d887bd6a24f009f1f2374166e9aff8b1bb6776e6c9ce566fef40", "tag": "-", "model": null}
+{"id": "NB20-04", "sha": "67584edf0aab959ef9dc829ff6ac41bfabc71813d6ad767f6c26a1897565dd32", "tag": "-", "model": null}
+{"id": "R07-01", "sha": "ed6b27dc539683287062e007ae107528707b53e0c8dcaec3c522b825eca3a6d9", "tag": "-", "model": null}
+{"id": "R07-02", "sha": "450b4232552025f0d7499c42ae65c3a94c08812586cc87d46bba4e5c1bc44097", "tag": "-", "model": null}
+{"id": "R02-01", "sha": "144e89bb90456ac8bf52cbd2c0032a825ce772b2f38a69a03e7e9727624d7baa", "tag": "-", "model": null}
+{"id": "R02-02", "sha": "2e922df6062008f2a0b54948320790d3274c3d5ed503b6e0e2fc8865f918d05c", "tag": "-", "model": null}
+{"id": "R02-03", "sha": "b78ea58af2938922a42a6926bab6eafaec72efcccbbb369a3600d0c7d9246044", "tag": "-", "model": null}
+{"id": "K20200803-03-img-01", "sha": "3d8a7ce329977c6c6acb94e13fc4a5449c87e0582d192b1a85f5ef6b2ef4fed9", "tag": "-", "model": null}
+{"id": "K20200803-03-img-02", "sha": "1100fa2a8cc3b1d54d1eb505194aab51d3e572ab1b24839d28db9d5af8ff47fd", "tag": "-", "model": null}
+{"id": "R03-01", "sha": "3bc73f0b3cfb5659591164569f4720a12df60f17e0f3507ae28a2231ec910262", "tag": "-", "model": null}
+{"id": "R03-02", "sha": "2ecb7b1d46fe68080ff2db764da2ae0c7b16b44bab2a77c624c12a3b9347eb33", "tag": "-", "model": null}
+{"id": "R03-03", "sha": "f6304bbc940b182e5311530b2fce0da0c50a0c8e16c664d65d62a43e13ae926c", "tag": "-", "model": null}
+{"id": "R03-04", "sha": "d9b87719e793f3d5970a27fb6571c980a7d0e63fc2ad6d4c5b909bbdbafb1906", "tag": "-", "model": null}
+{"id": "NA14-01", "sha": "bd79c1c065c77f559c2767c93c3110e010bf3528bbc8a387c30724d7d4297ab2", "tag": "-", "model": null}
+{"id": "NA14-02", "sha": "f89b035a76fe93b01fa7a9303ce71be3c7aba861954b57f6ac54d8fdb6c07487", "tag": "-", "model": null}
+{"id": "K20200730-04-img-01", "sha": "3bc5556074b48db0e9d8a49d32b939291efc850700634db1b19546fbe21ef114", "tag": "-", "model": null}
+{"id": "K20200730-04-img-02", "sha": "204a7d2a9f1dd297519ab3f2ea304a83f62241e7f8f77f28eeab0b77a596acf7", "tag": "-", "model": null}
+{"id": "K20200730-04-img-03", "sha": "3fb33ce6c67ac054dcb734d5e763346066536cf885000aacc0caa044401c415d", "tag": "-", "model": null}
+{"id": "NC02-01", "sha": "3847178b616d30353ba198f1a9de1b839f677add9e127878bd6e7e36424de29b", "tag": "-", "model": null}
+{"id": "NC02-02", "sha": "7cc7bc1eff11624ce6a9fbc0744c3aa5176cda26da89e8030bce79ba553d76ef", "tag": "-", "model": null}
+{"id": "NC02-03", "sha": "b97583cd241a8a4d3c90273121faf9549779b20176e00a1db2dbee2621266712", "tag": "-", "model": null}
+{"id": "NC02-04", "sha": "8e55433cc5d86742d26d2a4de7268876c290f8ce51e3392da3b46b88137cf086", "tag": "-", "model": null}
+{"id": "NA13-01", "sha": "3800a7bd7b45b91963dddb49f8a7a5857fe9e40b1d388e1baf0d2a15b7e0d735", "tag": "-", "model": null}
+{"id": "NA13-02", "sha": "95cf2d1caba6db2b650d73c0d25b5a456dc45f3b6a8ff10d759b83ba249b072d", "tag": "-", "model": null}
+{"id": "NA13-03", "sha": "5695dd11b72e4c078cfbe2521053773641c5d2f27001677902f04e47d7459d01", "tag": "-", "model": null}
+{"id": "K20190719-01-img-01", "sha": "0a13d78b99dbff7751396f7f2992839cc4ddb2bf6640f131f18afb0c8912e669", "tag": "-", "model": null}
+{"id": "K20190719-01-img-02", "sha": "da64525abcab1a44039e496bd226b66ac194128f6022b7f73ef3fd6c59db9ac9", "tag": "-", "model": null}
+{"id": "K20180828-01-img-01", "sha": "0b3fa2c51abf6ef69614c3369ae4453139f9e76d5c1788826e1becbe675357b5", "tag": "-", "model": null}
+{"id": "K20180828-01-img-02", "sha": "c82f5727f725e2165b3e3535073b04a4af0cd995010065fbe612235c38b36e76", "tag": "-", "model": null}
+{"id": "NB13-01", "sha": "aba43809496ada6e21d30bda2ddf23bc2d48af53b683b9b3e230b0346bd5a82c", "tag": "-", "model": null}
+{"id": "NB13-02", "sha": "2230e45d456e64373dbc15c89df961b152f8bcba2179a05a18cb49c7b1450079", "tag": "-", "model": null}
+{"id": "NB13-03", "sha": "8139a449f2950695e3104a18b7795868fb273fe56a2541e13120ef10026dca0e", "tag": "-", "model": null}
+{"id": "NB13-04", "sha": "a406a0b137b81f483b74e11436251ee58fd818dfe7b28ace4e496d7a05dba49f", "tag": "-", "model": null}
+{"id": "K20180626-01-img-01", "sha": "378bd4119e2308051b52ba862f889829cb550cc9392251600e8b16bdd5f740dd", "tag": "-", "model": null}
+{"id": "K20180626-01-img-02", "sha": "998f67527cd65e91e9b9e4c82619315e590ab55504cd1efc0f710e1bd361f3f7", "tag": "-", "model": null}
+{"id": "K20170911-02-img-01", "sha": "a299a5e4bc96c09753c85f02d53c25eb15c95fbdca69d9e859fd2186874799c4", "tag": "-", "model": null}
+{"id": "K20170911-02-img-02", "sha": "6d4c75b86ce5903e2b4aab03a4334a3bd53f34931d0d3811849021bc3def1a92", "tag": "-", "model": null}
+{"id": "K20170911-02-img-03", "sha": "8ae32ae897430f1cac2494a0e2616a11ab8403a5ce6e83f7c0c2ca3342dd8997", "tag": "-", "model": null}
+{"id": "K20170731-01-img-01", "sha": "f74d057cc824efc62e803765e47bc40bc5b2b20d6e422d3eb008870368645929", "tag": "-", "model": null}
+{"id": "K20170731-01-img-02", "sha": "cae43e70033ad32540d8c41eac901a6239baa3d3b164c01dac133bbd44908ede", "tag": "-", "model": null}
+{"id": "K20170704-01-img-01", "sha": "09dfbf885ad2cba3e24a56150c61cb0b7f2e7e2b87fd4b7b51e448750ea8930f", "tag": "-", "model": null}
+{"id": "K20170704-01-img-02", "sha": "dbc443675c73869869727c2fdb1db409242bf4a8c89d06e14aec595418e70aa1", "tag": "-", "model": null}
+{"id": "K20170704-01-img-03", "sha": "23ce19c76242a6d810e3a4ee49f52fcc64c90a5adc3f9e77636e670ec57d91c1", "tag": "-", "model": null}
+{"id": "NB12-01", "sha": "38019d28f911ee075ade3a94d051b374b06e96335f388df68e385ec97361d2c1", "tag": "-", "model": null}
+{"id": "NB12-02", "sha": "2077336626b701daf48781b0c30a443ea0d77fd20f767c4a203431681634b954", "tag": "-", "model": null}
+{"id": "NB11-01", "sha": "cae32b434e91fe366b9fce2bac723090544581dc8c7ea95bcc4b32b4247b1054", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB11-02", "sha": "0cd5e7b1fb8cc36b6560abd928a3401592a4bf47bf0182ad5eafe7151904823d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB11-03", "sha": "4bbcf09bcee878c753d335df4dbae46b10798271c344dc0bf476f6b3d3554009", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB09-01", "sha": "c224ace78b32d4d68e443469903defdf0040161d7eaf6e756ac7102aad7c3e56", "tag": "-", "model": null}
+{"id": "NB09-02", "sha": "789c6b1e2a3530ab111351356debe7c5475605068c8561daf72ac93ee5327914", "tag": "-", "model": null}
+{"id": "NB10-01", "sha": "7347d48878add5f3da4a6acc280d832e7b86c8eb10cadb0bc95122f1b37a6325", "tag": "-", "model": null}
+{"id": "NB10-02", "sha": "eb6bd2cf4020efa13bf2c82498ae4938766c5ab2750564f91ea0ebcc2b007bb9", "tag": "-", "model": null}
+{"id": "NB10-03", "sha": "bfe3c58dc60432c337f4844b5c5f8cf5514587c4d0e0fb62c1025be06385b868", "tag": "-", "model": null}
+{"id": "NB10-04", "sha": "18ea6254d9796c454f631f7087a04c3a7333d6b1cb046af1a88a0dd616ff851f", "tag": "-", "model": null}
+{"id": "K20140715-01-img-01", "sha": "687a1c1aa2e67f386ccb3929501213fe41fb7297dcb5b25913e5000f29e51917", "tag": "-", "model": null}
+{"id": "K20140715-01-img-02", "sha": "eeeeb117b698f064187947eddafd17732a93c9c5562ad7c8384d303fc5c322b7", "tag": "-", "model": null}
+{"id": "NA11-01", "sha": "f02dac79e69d2b9aa6bd55c5acfea5f7b98fc51a7f3891a49b537834036bebaf", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "N", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA11-02", "sha": "16ed23e10b32b7187b6609e7b371f670a5a8d1856765a3e02a77650038f95163", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "N", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA11-03", "sha": "528fbde64d5790b73615f88136418792849f7ce424a63b3ef54a9e125bedd620", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA11-04", "sha": "923f86f8e13faae80fa1c232db70787e999962aa59daf330216e97fa7fc6ed85", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA11-05", "sha": "7aee859b1981a3c4926600daf9e18a86b76c66de8a926a136e3147c769b3c07e", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA09-01", "sha": "8f3d038905cd0960805139e0fe52ebfd9af93bb2d345b02313677cdb67dd675d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA09-02", "sha": "0139581b88dbc144423f2676a7432af49db0a3940e27796dd5da54d42e79163c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB07-01", "sha": "852a97265cc86fb6a46bab15c22f5a8de425f1cf677b4b84f5a8abe8ea55b84b", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB07-02", "sha": "cb1e1f41dbcdfce93354149116ef957041e39a0199e85901cbffe4565e15b18d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB07-03", "sha": "b34a5ee3ac73c534e4774b96be6eddcbc41c37c407e74eae002a8be94428d2cb", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB07-04", "sha": "092f4dccaa6f2be42a30f1e9795dba9587675fe8609456269da31c87332fcb17", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB05-01", "sha": "d294c7aa83bcf1ab557c241c63f306115943041e8e6487c1e2adea20e83db0bb", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB05-02", "sha": "e931e094288c0ac2cc6f7b3deac68654984ad3289ec8bd10212b140cf225d5ab", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20110629-01-img-01", "sha": "74db694beef36111577a6a625ad2f63df3bc606acdb77d97211669a7148612c9", "tag": "-", "model": null}
+{"id": "K20110629-01-new-01", "sha": "42b2ff8383ccd31b1bb8be66b75d9ac8b311f1858ae0bffdb01b91d7f37ad183", "tag": "-", "model": null}
+{"id": "S01-01", "sha": "eb0e93b3ad93217a4aaf3b3cfdbb1e8c933db10b6741d9d324e436b5d1337786", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S01-02", "sha": "0f1205a4e78c418eb66fac4bbeade12ad73f12f2771d1b460615a5da977fd790", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S01-03", "sha": "f54edca026f91666fadf4e60ab531da6a738d06b634bdd4993fb46ee59cb2b0f", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S01-04", "sha": "47b7171b9423f44eda9b28a29173abfdb5df33865e77e185efda8d8eb75d5762", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S01-05", "sha": "3977e98eef3436ec677357f414f38f5a255957f3bc30c4749be80401d55ff975", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA07-01", "sha": "4d2251703f292a9561f4fba917a6bb1aacfc1551d73417541a0ab59d430a0a05", "tag": "-", "model": null}
+{"id": "NA07-02", "sha": "c0258d1309569a2472bdddc1792724259b75bf6d3720bd4897975159877d8297", "tag": "-", "model": null}
+{"id": "NA07-03", "sha": "003888fcbb2360081e60339378ea74052378496f383f92c332ab73a8ecc5e7b3", "tag": "-", "model": null}
+{"id": "NA07-04", "sha": "50a9400c17d2fededf240da1f90550d062b587e7392f73de3f5df58aade7cda1", "tag": "-", "model": null}
+{"id": "NA07-05", "sha": "671bec645edf4d96fe9d2a872c8e83fa4f8e0eadf03265edacf40dc94ea6a0fd", "tag": "-", "model": null}
+{"id": "NA07-06", "sha": "b0ff9f60cda772af90db2c192084513655278fdfedc91586326b0cdb4ecfaf7e", "tag": "-", "model": null}
+{"id": "S09-01", "sha": "4e50c36ba5e525be906c267957646742043ec166a6acdb89ca13ef58db641984", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S09-02", "sha": "170adad1f543fa50d332063e3ab2fbf5ce1dbe78e327da3913efb7a4b3ad2b9c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S09-03", "sha": "64ac51d2b3dcfe5a3f8401aa49dfd6dc63deeb1a383f5b14e8e6ba58400ee147", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "N", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S02-01", "sha": "9b55d7fc6bd606cd20518c5781c8ec4c47ceddf3f1b2841f228ecfe0d0387305", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S02-02", "sha": "f64c18ad2e9ab435c096f7506983f870ca8a73ef68d0fb7d195ff683fa4c3fa8", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S02-03", "sha": "7835db008f30c8de246f753c81c483042b2797acfb6eb949e638fb78c5ce5ce8", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S02-04", "sha": "b602e40153a4881b6a83b0a621a76e2cf8f8c38934f5d157259c16bbf627d3e0", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "N", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB02-01", "sha": "22d8422e0c5649a037831f09cec9c8bb2fc1abc570b143e7fa4c8fc0f0424136", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB02-02", "sha": "57e286ed15d693547f91fc39352e649756210332158eb18d0dfb8ffd7289b55f", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB02-03", "sha": "0947a4e2a32fe98b66231163de3e1047f313d4c93385b7fd14de4b2edf27aa48", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA06-01", "sha": "c4fa7badb3fea1d08b2881ab32c80aa9112e17fff649f95f5495903bbeccb7d1", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA06-02", "sha": "d83e9b92fb3f5827f7c2422545b3429f58a55c976e29df82271b6b964801e440", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA06-03", "sha": "853dab225d07711c1ffc2e4d6d621b481871cf38c67c294b777e5a1df97569bb", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA06-04", "sha": "a5c6c2d754155824b79e4d1e92873e4104a76b6eba5d78aca0e007e389b75bdb", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA05-01", "sha": "627eddfebad468e37e845435c320b4aa0731038e9054f66b5343cef44cc10ae6", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA05-02", "sha": "d75bb0ee22f152c6c7753d68af26dc4cee0a9f9287bf49a80fb36f6f52302943", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA05-03", "sha": "b05154609dd26792498cfa73d7b48c04e997d185d9644bd5b3f778e46b0ad5ba", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA05-04", "sha": "1997777d5a1f3573573a02fbc881c593675930b9525ab64db0598e337f8ed4c6", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA04-01", "sha": "468ad28ac1a74f6133c1825ad2e8f78a09aa7b09315c9139c3cc07fedd34e946", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "T", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA04-02", "sha": "6720bb2b2c92e6b87d2f7ad80aa30b555d9298ee0299e756579f192dc1545cb1", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA04-03", "sha": "d8471f7aa9e3023db7b57a3a9466bd544630143ba4141c9131e47f151367c32c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S08-01", "sha": "7653dfe6085d2265c4fac89ff48335679311db780874237eca263e3f59a5b9f1", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S08-02", "sha": "d29a9086cd3d3a9fa26a3f8b576bf4b8211949291a2ac528767eecd231761882", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "S08-03", "sha": "57382d6d2751723fd7bd5dd4337212af52e9d9384fe4b9c8bc8992d2f12a9d4d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA01-01", "sha": "f7505a83763fd79cd18435aaa7bb84b87fb8075a81ad7c0465f4b151e6e6a647", "tag": "-", "model": null}
+{"id": "NA01-02", "sha": "c813f7dca7ecf89a6f0fdf1c5c80bac9ebeca833782c5a902d5c5ee13fda7b7a", "tag": "-", "model": null}
+{"id": "NA39-01", "sha": "b3c1d22071729c318c791d98e3cadb8eb62a009e5f25cbbc0345cbb797665484", "tag": "-", "model": null}
+{"id": "NA39-02", "sha": "f883a56ac540f670dad76cbdce993098d28e0577c6bf8485808ed330da0c35a4", "tag": "-", "model": null}
+{"id": "NA39-03", "sha": "33d04438e0558a1c493ffafa0ef064b485106090eb70df3cc18c413bf4cbefed", "tag": "-", "model": null}
+{"id": "NA39-04", "sha": "b3a6ad2e8426cc0c75d85b883e569d786f824e3c68095c134e3994934a598298", "tag": "-", "model": null}
+{"id": "NB32-01", "sha": "3e44033c587c5bf17a8eae9d737769b78abdf6474e3c52ba3857de277f6ff85a", "tag": "-", "model": null}
+{"id": "NB32-02", "sha": "858cdbd483690791b67dc071d3d7c009d645db70d5e148dd7a5cae137406b1b8", "tag": "-", "model": null}
+{"id": "NB32-03", "sha": "50ece0465dec394053e2e248518a10e1ecb2fca876c43ff3a0f88cf1e1951148", "tag": "-", "model": null}
+{"id": "NB32-04", "sha": "6c51ff3a7f2fa07d0792a2b4e60632133747de8d693c8cd2779c6dcb854f7c1a", "tag": "-", "model": null}
+{"id": "NB33-01", "sha": "608fb561e4480e21f255e66588be090b379d74ad7fc6fc6890a5803ea5381b0c", "tag": "-", "model": null}
+{"id": "NB33-02", "sha": "1a58eeec109591fefbb7e2cbd853d2e75f85758201a965512ad81844b98408d2", "tag": "-", "model": null}
+{"id": "NB33-03", "sha": "8ec71e186f4bd9c5c12f290e2e90192e23e8cd6829ac1c803d4b5f6b3b33879d", "tag": "-", "model": null}
+{"id": "NB33-04", "sha": "676c591284c67aa595da86f07199bb642a1efb465bd3fa032e1227de4f62f637", "tag": "-", "model": null}
+{"id": "NA38-01", "sha": "7a3931901795ad4b63d08386249c4f9d079a2227218a815fcf543938ce4da81a", "tag": "-", "model": null}
+{"id": "NA38-02", "sha": "fca94ee3504e70dc51fad1c9f20c3175d655a1481eef13fbf0587fa1c23a09fc", "tag": "-", "model": null}
+{"id": "NA38-03", "sha": "46252610e22a78bf8572d32fd6aa3ca436a3bd0b55634d6fb70826fdfe37cf5a", "tag": "-", "model": null}
+{"id": "NA38-04", "sha": "f5e3aa4ed7310a8d098aef51828b8cff8f303f91bd0c31e35e5c02a910505283", "tag": "-", "model": null}
+{"id": "R01-01", "sha": "23e5656ed79e483540cdade9a160e3db7df5d3a1844031193a1c0b657624a573", "tag": "-", "model": null}
+{"id": "R01-02", "sha": "3818dc748379809cb8beee3e644edc690f89402a0935ada284d4dab39916426b", "tag": "-", "model": null}
+{"id": "R01-03", "sha": "938af8064edb72c99cb30237124a57aa21d0af2c9bf963abdb69b0a33ca45bfd", "tag": "-", "model": null}
+{"id": "NC19-01", "sha": "b1791f7e3967ae57b791a264ad3022104967923add65db31a13df6c00afe7a54", "tag": "-", "model": null}
+{"id": "NC19-02", "sha": "f6a74bf1053a272cb1eb8f882e1677de392e99c02120eba976216f033cf03ff0", "tag": "-", "model": null}
+{"id": "NC19-03", "sha": "c6bfd298c0e15c97c8a0e4afddee44ad5055529b2bc7eb135dd672d96c15d261", "tag": "-", "model": null}
+{"id": "NB37-01", "sha": "b285de707dd78ef1939e64ba10bfb9c2531134af37a2f4663a7213fe306826c0", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB37-02", "sha": "ec009359244eebf375bfa9a54b8c58f8ff138d7fac39ffbf627aaecffc5fc570", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB37-03", "sha": "5302f9ef8035e4eef267dd663b87af0c816f37e5aead21afbb2d93fe49efdff3", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB38-01", "sha": "0ca993bda607f3a9663cceea0720dbe616e1a82c1c62220b1d11f80fc0ff2dba", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB38-02", "sha": "e3d0c1d0a6616f4f01fd18272e82c2c853dc468e8883e2d2ead117af440f1046", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NB38-03", "sha": "accee0953b069ee9c7eeb6248805ed4f49c4902c7e6e63cb6c4a688ef099d477", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA36-01", "sha": "955e540a9d6a266bdc07746c9ad2306add3e6f28c430d82f94d9571a9a917cec", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA36-02", "sha": "e0ac4aaafb5a44c269a7f840f08cc89288b35de5b771bba624655ccb28ca633b", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA36-03", "sha": "68a9970cd899654ac7d43d76a37d29f094ff838e78d75c1adb9af2d2b5cb0a62", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA35-01", "sha": "f9fdfd490e4343cc78f2f6f92e630f6b1104ffe2048f367bc3fa251750505a9c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA35-02", "sha": "64f755009a5cc91ee568e51f599d798ba32d04a7dae43304f59769654e10e30e", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NA35-03", "sha": "31a4ac3ab16b6ac7236e90ee8ea53dc409198ac5cdf969d17766add80bdf7dcc", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "NC20-01", "sha": "8e275c125f38a7479a468858b619f19bdfbba2d91cedb09a69ae21e195ec182e", "tag": "-", "model": null}
+{"id": "NC20-02", "sha": "f79cb26175cdd05c7c05880d394932c99078199063279efd668a52af6c1cc588", "tag": "-", "model": null}
+{"id": "NC20-03", "sha": "c730ae5dff9ceca466a0a772c0f4b679cb8ed1efbd454fd811ff174f9ad76a05", "tag": "-", "model": null}
+{"id": "NC18-01", "sha": "81780f1b2dccf9bc8a095fa7e0b9f0c8166bf6e5ef8c3d73f577cf6f5a6aba76", "tag": "-", "model": null}
+{"id": "NC18-02", "sha": "a78aab86abe2ad1385c452ca1675e516cfe3d891a8940e7ed15036e42bee9fd3", "tag": "-", "model": null}
+{"id": "NC18-03", "sha": "c118f0a0f3eae3386b6cc5d7ce32424591c456cf555c660a825b6978392637e0", "tag": "-", "model": null}
+{"id": "NC18-04", "sha": "f61cc2a518350bda360d89b1dd77306688437329adb97bcc87a6953b08dfec44", "tag": "-", "model": null}
+{"id": "BS001-20230901-01", "sha": "5daf74fc1a56641698810f666cddd79fa0c3b5aebec42764e38919471165a68e", "tag": "-", "model": null}
+{"id": "BS001-20230901-02", "sha": "c0db35217f1c2640fab295dab966b44b0f587fda7c02b714a26d560a00a0e245", "tag": "-", "model": null}
+{"id": "BS001-20230901-03", "sha": "6e1bafa3f2192376a23951608c9d23084b7bafeaf17a21fc43564e46fee125a7", "tag": "-", "model": null}
+{"id": "BS001-20230901-04", "sha": "7fb2b79843a2609fab10da324750a6d31378b67f1143cc297ddb494d3d6fb3d3", "tag": "-", "model": null}
+{"id": "BS001-20230916-01", "sha": "0fc2a69ce3a20ca17f32a05e0183af7e3381d4e39473cf0396bf9decae769f97", "tag": "-", "model": null}
+{"id": "BS001-20230916-02", "sha": "d78c9eec0fef6c332087da39c08db1bf98e8318b9e6936319a0761f1ed8a9313", "tag": "-", "model": null}
+{"id": "BS001-20230916-03", "sha": "1266ee290e398c6f6320099919dad604ac23657eb5b52842bd19e2e964d0f935", "tag": "-", "model": null}
+{"id": "BS001-20230916-04", "sha": "b22ee7d887a1557de90d2ff3feb359638a3a5e830ff0bad9ad3e7402aba1cefd", "tag": "-", "model": null}
+{"id": "BS029-20230716-01", "sha": "214282b8546da75462a52a91b4b96438ce27ab6b560017788c4745b50dbb4ec5", "tag": "-", "model": null}
+{"id": "BS029-20230716-02", "sha": "c97460fd49fe50eaadca16f1b7c1f5c49d542255ae982179f91ce2ae1e2bbfcf", "tag": "-", "model": null}
+{"id": "BS029-20230716-03", "sha": "02d74b0a153764d1bb14060fb698c05fbc60854b5b4a045279fec34e8bff59d5", "tag": "-", "model": null}
+{"id": "BS029-20230716-04", "sha": "08f640f9b81fc7d3786dcfaf7008d9db90f5633116726f9e15cb3876c89f7087", "tag": "-", "model": null}
+{"id": "BS029-20230824-01", "sha": "0b3272cb9b13b112c27c5be35e98cb2f4a1e6f3aa7d59474bcc99e38b96d4ac7", "tag": "-", "model": null}
+{"id": "BS029-20230824-02", "sha": "d851a97672050b6909f468b00faaee8fbabb257555437184e0c8719526b19184", "tag": "-", "model": null}
+{"id": "BS029-20230824-03", "sha": "f21fdf7a01a49d259953507ed643dd8f982d1f1841a7ab71ffb4a1f96d37aa1a", "tag": "-", "model": null}
+{"id": "BS029-20230824-04", "sha": "917a954b38e02c3e9b27a3f4ec92a4fac57b9d8feeb189f8e99622861d276c93", "tag": "-", "model": null}
+{"id": "BS078-20230824-01", "sha": "ae53f517cd9e645e38ebd385c5dbc4c8f5afce994707b0737b50bd7cb06c6029", "tag": "-", "model": null}
+{"id": "BS078-20230824-02", "sha": "0a79b57d73488104ef98a048230966c1f1c1a6ca76a70c157dfd11e6011266e6", "tag": "-", "model": null}
+{"id": "BS078-20230824-03", "sha": "1d458203aedffc6c127347474a4c97cd9bc669eafb8df326ba4297ba57dca780", "tag": "-", "model": null}
+{"id": "BS078-20230824-04", "sha": "ef40f4a965c1c9e33a42aa7258dac4227b687ca88d1dd9e4ab4a0048d03558f7", "tag": "-", "model": null}
+{"id": "BS078-20230916-01", "sha": "1bbd53d2834ea180b8f4e3131f8c9f5815c6ee75640e20665aab9b6f7c18cd2a", "tag": "-", "model": null}
+{"id": "BS078-20230916-02", "sha": "bc9bd95d2a74f9a69b0eeb0d0682359349ea4bd5ee84dee7457d4a51772761ea", "tag": "-", "model": null}
+{"id": "BS078-20230916-03", "sha": "315ec96d95a352804baa67139e263736281f555182684a1ae80d4d9ea52e051e", "tag": "-", "model": null}
+{"id": "BS078-20230916-04", "sha": "9cd24e6ada898b55d8351ff42ce98de9d0f1b4b9195383757724cff372866013", "tag": "-", "model": null}
+{"id": "BS078-20230917-01", "sha": "69a2524afa92b4dd0d5a3cdf98585d1c9ec691d3dc80c4f65a5b603b1a95f99a", "tag": "-", "model": null}
+{"id": "BS078-20230917-02", "sha": "b698f00be5db4dea0a98a8d497fa2f35b0a673293151ba12e0f85b2b6c4befa5", "tag": "-", "model": null}
+{"id": "BS078-20230917-03", "sha": "ea2472e75fa4a22e46d47e4a9a0e0594dc03e63995d891aa44f1255488f87094", "tag": "-", "model": null}
+{"id": "BS078-20230917-04", "sha": "9b76fb44af14bfa6dcb85ff72ba6e205f1cf26e8e1ab7a1373017f0d88f5dd07", "tag": "-", "model": null}
+{"id": "BS079-20230718-01", "sha": "5e850fbd3963fb6ac0685f25ec6c8c8c9a044394d18c4ee7fed87786d086800e", "tag": "-", "model": null}
+{"id": "BS079-20230718-02", "sha": "9aa0aa762a5dddac185c0ee48ad18828fac0ee8147fbb3720cf33d239c687051", "tag": "-", "model": null}
+{"id": "BS079-20230718-03", "sha": "d6aea24966daa49541af282f92f3e0174963d105db8d28c30f0d4b57c59fc0cb", "tag": "-", "model": null}
+{"id": "BS079-20230718-04", "sha": "659391084a01a403d7a9fd2a5aa4c03806f86f68c118616d4b0805d58ed5546b", "tag": "-", "model": null}
+{"id": "BS079-20230824-01", "sha": "ff6826388713a2b42d0505d280893fd6f8e42d685450aa642d0e7471d8cd5a4b", "tag": "-", "model": null}
+{"id": "BS079-20230824-02", "sha": "dcbb9be79ffa5929af27d65c0cf7c3b77ce979599d9d8166222d59ed03a52deb", "tag": "-", "model": null}
+{"id": "BS079-20230824-03", "sha": "1aa95dac1322a62f61b747ebc8d41e8b06d1cf2203089f493ed3e80468dc5860", "tag": "-", "model": null}
+{"id": "BS079-20230824-04", "sha": "6a1a9526a632d65575dbb02c974d9c309034b1f0cc4a3fb85409f1d12557a6b6", "tag": "-", "model": null}
+{"id": "BS079-20230901-01", "sha": "b90d9a2dcc99804a01311d7ec9995b9daff500ea7542acfd7ac74303e9b89d6b", "tag": "-", "model": null}
+{"id": "BS079-20230901-02", "sha": "8594f7fed26220220393290e582bcdf87bfc6070076d6b9a6b408700e1ddc01b", "tag": "-", "model": null}
+{"id": "BS079-20230901-03", "sha": "5e20c309d336f6385e5c4dbbafe2ada43ed5924296251e7ee3f9adf70f61fdc2", "tag": "-", "model": null}
+{"id": "BS079-20230901-04", "sha": "82313aba48f2535cbdc7e838f0d148526eb9c1711844a35174926aae091ed878", "tag": "-", "model": null}
+{"id": "BS079-20230917-01", "sha": "e9fdcd930a8870f6a81f472c700d5cc52e0dc03860c1bf4675b50b2741c7379f", "tag": "-", "model": null}
+{"id": "BS079-20230917-02", "sha": "c1c0e958ae33433368682ee0bd66a45cf929f683600500cc949aa89632c45daf", "tag": "-", "model": null}
+{"id": "BS079-20230917-03", "sha": "17f792fcab22ec369e7d88055218fb73ff440dded583ffe1824b98a9f2c31dd6", "tag": "-", "model": null}
+{"id": "BS079-20230917-04", "sha": "5ba09a545620b34d2b1dbecc5759aad26ace7f72ffea35653cf42a97d035ab20", "tag": "-", "model": null}
+{"id": "BS081-20230824-01", "sha": "2d1aeba83df23dd0c3a5208f00dd0e7f1d035be4b10fedda7d0a0536ee7988d3", "tag": "-", "model": null}
+{"id": "BS081-20230824-02", "sha": "2d014b2380872ac2a83e3090b5e578bd799b079737c74bf5c96b20399d679e39", "tag": "-", "model": null}
+{"id": "BS081-20230824-03", "sha": "3f820995972a377e8aba694a58630c1b61464190a7c3c22f0b70f8f21d5c622b", "tag": "-", "model": null}
+{"id": "BS081-20230824-04", "sha": "5d1c955e2e7f187142485d95897695f23a0c50ae63a3ddd9700c019b22984805", "tag": "-", "model": null}
+{"id": "BS085-20230824-01", "sha": "eaffcf9efa4f989443bf2c6dbf0f44f30728de957d5c06e26fcd910d216b0d56", "tag": "-", "model": null}
+{"id": "BS085-20230824-02", "sha": "5744df8988dd35e028a634d6ea36eb614a9a16dfcd7055da4db7b45b3d17d911", "tag": "-", "model": null}
+{"id": "BS085-20230824-03", "sha": "52d79052cbaf53450f20cde03886c8856a15434069560d265b1d893628fe583f", "tag": "-", "model": null}
+{"id": "BS085-20230824-04", "sha": "222bcb8a2aeed7a5ef1c8073efce0442610fa6dd85733a594da6703565c10fd2", "tag": "-", "model": null}
+{"id": "BS085-20230901-01", "sha": "d0c7f7e2b1770f6e0f1106ba67baf44c5aa93f4d505f3fe8cb66728e0ad435de", "tag": "-", "model": null}
+{"id": "BS085-20230901-02", "sha": "843e9df4f2b0b7a45fd4d36387bbd1dfff4df81a4270d3219f9175ef16680733", "tag": "-", "model": null}
+{"id": "BS085-20230901-03", "sha": "96c3660706dfddedc35ebe3b2c77efbada45bbbb644423ccb5b41a8ec505fd5c", "tag": "-", "model": null}
+{"id": "BS085-20230901-04", "sha": "0ff23ebb00f1f01dcbaf15822e07c0db65700f611e7b9371f6ca155c7de53c0e", "tag": "-", "model": null}
+{"id": "BS086-20230824-01", "sha": "8b5564cf6deed48fc350d6be4ee250495540772ec1b36986a46870fc7d47f9f4", "tag": "-", "model": null}
+{"id": "BS086-20230824-02", "sha": "1d249db06fc6fec15cf075ee558a06146cfe0d771888b841ce5f56e2bd6ecb03", "tag": "-", "model": null}
+{"id": "BS086-20230824-03", "sha": "0d001708b7f4e036724c0d416f2895b45b36e24b1340bd0937b62160e62b7b1f", "tag": "-", "model": null}
+{"id": "BS086-20230824-04", "sha": "157aec783b47b89ecafdb5bb3d86df3af8b3652a04a2a455233d35d1b2e3e35a", "tag": "-", "model": null}
+{"id": "BS087-20230824-01", "sha": "6c767259430615fa188449ecf8fa54b9004e538456a997872df03e3cdea7c8c2", "tag": "-", "model": null}
+{"id": "BS087-20230824-02", "sha": "19c3db83c1aec77889f74e98f650b1ac7876fc8f8ce458fe4e7cdd617f8cd404", "tag": "-", "model": null}
+{"id": "BS087-20230824-03", "sha": "b790ad2b57dfc974d95d7a7baf2f2a416db03b6d7b11ea83312409954fe4f10b", "tag": "-", "model": null}
+{"id": "BS087-20230824-04", "sha": "bacae5322749c4cd2c3bbbde0221facf2cc5b391897f72f598a9ce90c6b833ea", "tag": "-", "model": null}
+{"id": "BS087-20230901-01", "sha": "5b047e8d9952f48ab694349c5f0dbc4717070acb8571f0371ecd0f4c464ac664", "tag": "-", "model": null}
+{"id": "BS087-20230901-02", "sha": "e1cb46ac2bbb09b693499459363e64aca806ac295cabb8eebd74292af6b7c7e8", "tag": "-", "model": null}
+{"id": "BS087-20230901-03", "sha": "e3711d661f85bebae87a7f74f005cbe7bfb5b79b616bb179dfa8933c74cd6674", "tag": "-", "model": null}
+{"id": "BS087-20230901-04", "sha": "cc6276a2416bda7424c119ffa43ade3e7797dbc768dc82729df89f64ac3618a0", "tag": "-", "model": null}
+{"id": "BS087-20230916-01", "sha": "9994ae2c41e373ef791f40915fef384fd2fedf53893322a4c03f6a3694c92962", "tag": "-", "model": null}
+{"id": "BS087-20230916-02", "sha": "c3703d17c7fc2da4f73da4031f08fa77dc4fb3b8f587d436429eb25e68269a15", "tag": "-", "model": null}
+{"id": "BS087-20230916-03", "sha": "f4d810d9810fd90b2000287c3cf4d5ccf7b3477f9342cac6db1e8e9dbc14028e", "tag": "-", "model": null}
+{"id": "BS087-20230916-04", "sha": "e760c56b80ebfb7c216f23d89bc53a3d9cbc0146e46ede1be7592d00e2efe61c", "tag": "-", "model": null}
+{"id": "BS088-20230718-01", "sha": "fd3bd6f32eff41e8c2c9b38bb7119a2811f07bbb1d5a78d574c6e580701f6156", "tag": "-", "model": null}
+{"id": "BS088-20230718-02", "sha": "1536aab91e5d2ce8b50c9c9a66933b6369ac6f92e2a2c74b12567d55c380005d", "tag": "-", "model": null}
+{"id": "BS088-20230718-03", "sha": "cbf869abc7ff9d0b6ef62775543753f1629261d383109b1bfdb3b9809ee70df5", "tag": "-", "model": null}
+{"id": "BS088-20230718-04", "sha": "01dfdbf6a488fa3c8fd43dcc436dd84a6cc298a0cb8c9617ebb9127223c555de", "tag": "-", "model": null}
+{"id": "BS088-20230824-01", "sha": "ac35314cf4b40c77865d519f97bbb529c3c0e54a59407309ea0541ee361a4b37", "tag": "-", "model": null}
+{"id": "BS088-20230824-02", "sha": "647fd592f6bb51b3fdce7f5365114356e6877950bf437ec5d867b9c5c2c43898", "tag": "-", "model": null}
+{"id": "BS088-20230824-03", "sha": "da11d12c528a01b55dad60a81635ca9c459e3b14f949c98f9f9102a2496995d1", "tag": "-", "model": null}
+{"id": "BS088-20230824-04", "sha": "67f0b4f700c69d4874c86f42f88530429891fcf920d2be66538abd21699842eb", "tag": "-", "model": null}
+{"id": "BS092-20230824-01", "sha": "a9ac9b5d5c43d9bd642d2833fa61490824c98c1999dffa2e4bb96a13d1ef8a96", "tag": "-", "model": null}
+{"id": "BS092-20230824-02", "sha": "5fce5426d077ea3e664f1902e32dc6c18063147209710b4d078978699fc21463", "tag": "-", "model": null}
+{"id": "BS092-20230824-03", "sha": "123d423d262039e46631228a41c1f159c3503a1c3a30fe0fdc3339d65af7e08c", "tag": "-", "model": null}
+{"id": "BS092-20230824-04", "sha": "9eb21c2b6abb3298e280f04c91c74e35e77b302fb5248f7a23afe3db0a8e1e18", "tag": "-", "model": null}
+{"id": "BS093-20230819-01", "sha": "15dea5d1425d8944e7e0283a52ffb9954357bbbf170b288692ca6950c9dcd72b", "tag": "-", "model": null}
+{"id": "BS093-20230819-02", "sha": "6b3a215543cba97ee86615234bd093dc4378daf1e9fd359117cd19044c753f90", "tag": "-", "model": null}
+{"id": "BS093-20230819-03", "sha": "c1bf868a40749ba19173a9bc6a400fad0f0bd840b0cd81ebaffdac03d2c02aea", "tag": "-", "model": null}
+{"id": "BS093-20230819-04", "sha": "d2a7861d0d6bcce60c9e6aa4f44db41a04d4e8010aacc3f2601309dd721cc3f5", "tag": "-", "model": null}
+{"id": "BS094-20230824-01", "sha": "0c1b928040dbf72c58d5c068b44d2d269f4e5b7d3f9409c87d29de7851cc771c", "tag": "-", "model": null}
+{"id": "BS094-20230824-02", "sha": "4cfd07db860adc9b3826bf6c1c892f527262e09fa39fdf98a381b0917ee09ab9", "tag": "-", "model": null}
+{"id": "BS094-20230824-03", "sha": "49d41040461c72e35dfe55be70873ca7b737271594ecfdd55360f93425120178", "tag": "-", "model": null}
+{"id": "BS094-20230824-04", "sha": "7266a2b183a832211d0dd901e34efb9abb7148f714a1372031928c6156fcb7be", "tag": "-", "model": null}
+{"id": "BS094-20230916-01", "sha": "6b51a0654b5eeb29004872a352699156af200f13bfc2750c7728583758e69dc6", "tag": "-", "model": null}
+{"id": "BS094-20230916-02", "sha": "8842493d8e31ef0e2717838820f4ad1c317ff68afd77f0d75f63e9043908b59f", "tag": "-", "model": null}
+{"id": "BS094-20230916-03", "sha": "5c586938e39832b4bb0f876c72e52de63800a0ca1b54f190019c09c78dab6e08", "tag": "-", "model": null}
+{"id": "BS094-20230916-04", "sha": "7282ad1c63a0d3a19468fb02b5a4e5333fa6433c295f7a59bd564aaf02b4fad1", "tag": "-", "model": null}
+{"id": "BS094-20230917-01", "sha": "c2af88692c4e41e866cc0b885345cfdeaee840dea9e95b12fa6d49007d27fc71", "tag": "-", "model": null}
+{"id": "BS094-20230917-02", "sha": "a4b29426b258c467c85ed0d268532c1241b27da44826f3509980478d642ae6ba", "tag": "-", "model": null}
+{"id": "BS094-20230917-03", "sha": "bfa94f965dc98d4ae03c6db08b6aa9d7f4e4cdc2dabcb610994d4a37e5d3d2cf", "tag": "-", "model": null}
+{"id": "BS094-20230917-04", "sha": "8b53bf170b2df8cd647569e7e4f7d5fed01d7238542cb6f1242dc6c0b7e46e9f", "tag": "-", "model": null}
+{"id": "BS097-20230824-01", "sha": "d0e2792e10a8b2df81947aa800bf713857fc4103d66b3e5fb255cc669d7ddafa", "tag": "-", "model": null}
+{"id": "BS097-20230824-02", "sha": "61b60303c0aaf531af1944ba9ef6df872f5a15cacd2addc3df069a52330867a2", "tag": "-", "model": null}
+{"id": "BS097-20230824-03", "sha": "46b2e87357c6821149c4ade9c7c320db6d1cf4a276cd88d07d1a0dfe1ab5a59e", "tag": "-", "model": null}
+{"id": "BS097-20230824-04", "sha": "890a70733fe349fec7947fa66258b87a7d5fdf2c941887f81c84080262a8490f", "tag": "-", "model": null}
+{"id": "BS097-20230916-01", "sha": "4694842e39a453b22ffd13246b4aa0b972dd637922b946d6bbda6a8c70fce429", "tag": "-", "model": null}
+{"id": "BS097-20230916-02", "sha": "b06907a86f3727f17520aa9eaf23ff1446f392d33b496c58d75d005168ce8202", "tag": "-", "model": null}
+{"id": "BS097-20230916-03", "sha": "19dd7efb11672615d7def39fa8f44e63aa6d6f10596e4243f7f2232408aff4f8", "tag": "-", "model": null}
+{"id": "BS097-20230916-04", "sha": "23badea20b5e09423c5cadaedd4a721051a9364dd62382310346c034f20ae7cb", "tag": "-", "model": null}
+{"id": "BS098-20230824-01", "sha": "d2ef10aee0f9de8c69cc10562bf258e786a220c545fd90e1f197aa11f8646b8c", "tag": "-", "model": null}
+{"id": "BS098-20230824-02", "sha": "3d2739fe1e7eaca79ca20746e6a2734fb1e28b040ae92255cee08b3c41c59193", "tag": "-", "model": null}
+{"id": "BS098-20230824-03", "sha": "cc489b744cce9d3122ba0b767bc52c614c19a5d90bb059ecf8187e1a5b44323a", "tag": "-", "model": null}
+{"id": "BS098-20230824-04", "sha": "47d56fd4734d187b46c13c448545c00e6a4110b5fa0f4262c0558d862f7d30d2", "tag": "-", "model": null}
+{"id": "BS112-20230824-01", "sha": "f9fc10c0cafa576a9fb5b633b6be298ca03877c7576c491bb6d83366836a8987", "tag": "-", "model": null}
+{"id": "BS112-20230824-02", "sha": "b4a1c3de60bccf7fc875066aeab8e0611f21f1ef7f86d5926d63a9c67e879231", "tag": "-", "model": null}
+{"id": "BS112-20230824-03", "sha": "a6e03ad7041111edaeb13ae6180c184f5c3c72a7a9bf3951fc90d2a5d1dbd251", "tag": "-", "model": null}
+{"id": "BS112-20230824-04", "sha": "15bbfa8d88db09993b3414feb27d42388b50be5785910c9e317746020ca9de53", "tag": "-", "model": null}
+{"id": "BS112-20230901-01", "sha": "4eb1b045738de9fe80689396a17bf6749a37ebad526a52109ee88c407af54a67", "tag": "-", "model": null}
+{"id": "BS112-20230901-02", "sha": "33393196ecb9a5b0bb8dc011373718e4c2934ae29692547b292b8ffd1becd939", "tag": "-", "model": null}
+{"id": "BS112-20230901-03", "sha": "20158246cb53d3dea925d961e59fea4a41c753479bfcdd4ffb3a69c7dd35f984", "tag": "-", "model": null}
+{"id": "BS112-20230901-04", "sha": "3e3c5e5127ca15dd4fa669dd0e882eedfa84cf1e9499b5546fbfc9182a46aac4", "tag": "-", "model": null}
+{"id": "J10-01", "sha": "9b1d8544dcf2e25f5c2a55e674f9fc62daa5d46e1181af852dd941388fcb087e", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "AC4458-02", "sha": "6ec1ec789eb26bffdd9cd80838cd4e78da748f0e7b6eefa646bf6b445f1a2780", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "X", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "AC4458-03", "sha": "3968aebf41743cf4867ea1ce01328a672aa61cc14db53381ef298b5ba7f3777a", "tag": "-", "model": null}
+{"id": "AC4458-04", "sha": "1786d7cebc764ce771747fe41d089518abe835e6ec165109edc62b16491ad1f1", "tag": "-", "model": null}
+{"id": "AC4458_P04", "sha": "c37dfcf087b4b01f3e52eb3dd5f1ce29706246ca2192e90c398e874f9f0bff7b", "tag": "-", "model": null}
+{"id": "K20260831-02-img-01", "sha": "40d3b61c442fa20175b79c05f072f71eba097078b8ec3e1174e38dd773d47da3", "tag": "-", "model": null}
+{"id": "AC4456-02", "sha": "04a24a511c95ccc2770c73c037d03587ccf83afa2de7388504f406dab220ac73", "tag": "-", "model": null}
+{"id": "AC4456-03", "sha": "e5fdf0ead1b20a9357387701be6191e77558edb1fa69d7968a9758d7c8093b61", "tag": "-", "model": null}
+{"id": "AC4456-04", "sha": "f87ab26069c97ee569531b77e5bdb650881571385c910d3b6abb28ae6e0fff1c", "tag": "-", "model": null}
+{"id": "K20260722-01-img-01", "sha": "84b202eaee69f3f3bf6808d8994e31cb766b2a9adee654483e99c4e2ddcf2d0a", "tag": "-", "model": null}
+{"id": "K20260717-01-img-01", "sha": "ce117f1d64bfdbdec69589e0914aec618bdc9a20e6af49d281510b688ada3c7b", "tag": "-", "model": null}
+{"id": "K20260708-01-img-01", "sha": "7ff1139e625d5daa41468dcefe2527516544a468844970a1994097e61dc2b79c", "tag": "-", "model": null}
+{"id": "J08-01", "sha": "58ae3d7a499bd44529c4a831a896314bd1c9c0afe5b4492cf6c841b113f6f4de", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J07-01", "sha": "570309c393dce8e76ae8a4434a01d5233aff854d7b4ad935262a3b172c1a50fc", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J05-01", "sha": "5111e7f2f4d5709ca59c2fc71132e761992cce878a161ab3b5389fc581ae9aad", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J04-01", "sha": "6d77757d207b03ba58bfde782800d96fb0cdecd8a8031fcaf209a5c2d2e4ee64", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J04-02", "sha": "bdb8f8f17d7310de28be195763cfdb23506ffba6551cf8cd8d137238ae8a46ca", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J03-01", "sha": "ff4e3044db54d446bde0f62b7f949f666d71bef83af0afc61cf032747274c270", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J03-02", "sha": "0983f6356dcb078c094dbe032c0c2e219bbdbcd9cd775e0694fc756593053393", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "AC4463-02", "sha": "3117e56a5337516553f83ebfb4995ce03be0bb0295bcbbb4eec073f876816291", "tag": "-", "model": null}
+{"id": "AC4463-03", "sha": "6aa627c903715da1c6058fc1cfed1822922374b9b17fc4876876597600b22e18", "tag": "-", "model": null}
+{"id": "AC4463-04", "sha": "e42cf2ff7a1dd6e95bd48fb1b3111e73b076c7703d054ba55965627d3e0e133c", "tag": "-", "model": null}
+{"id": "AC4463_P04", "sha": "583442dc4fb59b1477f6bc555a2f657f36e6b2abddd28708a31af0238e432bce", "tag": "-", "model": null}
+{"id": "AC4858-01", "sha": "2accc355eab86849ef18b78e376088c0c5733e6302dadd47c96c3783f1f97bf8", "tag": "-", "model": null}
+{"id": "AC4858-02", "sha": "0a337554db4303646a64298768be937a2fe002dbc44b29d5302721b7b36b0728", "tag": "-", "model": null}
+{"id": "AC4858-03", "sha": "94bbde42cbd5088087701f659d851a527ebafed70ebafbbad39c09e15205f046", "tag": "-", "model": null}
+{"id": "AC4858-04", "sha": "ef7e93b37d6e8ecb51a31b79175eb7445360e58f12eb84d6d7ae796bc376f1cb", "tag": "-", "model": null}
+{"id": "AC8274-01", "sha": "cf54a1d7e95e62633c4fe82f45fe041e230c2b7132f7c6745e69e908bd335a3f", "tag": "-", "model": null}
+{"id": "AC8274-02", "sha": "ee15e0ab3795f5ae8ae2240f03e286a591cf26f9b63eda3df1d783d4811b0ccb", "tag": "-", "model": null}
+{"id": "AC8274-03", "sha": "e61e90e1c8ffde3c1fe3311a5c3b0b9cdb7e11d18598e7a1ce471589aa948ccb", "tag": "-", "model": null}
+{"id": "AC8274-04", "sha": "85f3004cc6d6cc0f19243e52ec2bfe456d73a79ce263f9aaea06fe7efef12643", "tag": "-", "model": null}
+{"id": "AC4461-01", "sha": "a005b50bc9d7d93fe55f966f22558273536a9a1c92a99511319e78130df40eab", "tag": "-", "model": null}
+{"id": "AC4461-02", "sha": "a3ec1f5b38829d690d47d1fa7a8456a7c1621849c048fe37fe96815d9070d470", "tag": "-", "model": null}
+{"id": "AC4461-03", "sha": "9b83adb54b77102157545ba11858f7147f6ca8e256902554057760c1011f2c0d", "tag": "-", "model": null}
+{"id": "AC4461-04", "sha": "b837e7d3455fa9a9a715d7e1af8300a9e29a783e0a9753ae99da6df0419b590f", "tag": "-", "model": null}
+{"id": "AC4482-02", "sha": "f2c3e822287bc7ed98fd9b4687c09a3cdbb42575562e3cd4dff032802c42150b", "tag": "-", "model": null}
+{"id": "AC4482-03", "sha": "6bf66a6a8471dcd872f98a5b714409630c9ca86955cc33145c4bde3dbfe4c607", "tag": "-", "model": null}
+{"id": "AC4482-04", "sha": "9b5439b75f57a10544e4698a1126a722db0af318674ac0eba7234af951cbd838", "tag": "-", "model": null}
+{"id": "AC4505-02", "sha": "e8c442a0f1fe39e262a7ee9c393cfeba114a79e85777b7f39bb98cb4499940a7", "tag": "-", "model": null}
+{"id": "AC4505-03", "sha": "4af374e1350759565507fefbb5ba40999733eae83fe483f2a0119656055afaa8", "tag": "-", "model": null}
+{"id": "AC4505-04", "sha": "48b82563eca6927bd73643dc2ac5e5633a2e67341068aa90b36b080506f44726", "tag": "-", "model": null}
+{"id": "AC4482_P04", "sha": "df1d914069b2b118cbf8e42b3c04684a40254836c22eaab4b7c2f7c587e85066", "tag": "-", "model": null}
+{"id": "AC4505_P04", "sha": "2656170575d3b2cd47b80ba09898cb96b1a1a2c426b1803fa7d97af66284b271", "tag": "-", "model": null}
+{"id": "J02-01", "sha": "a11e7e37bd9f1353b05970e1a99ec25f32acb64c9a4085bb79f720c7b9531444", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20250813-01-img-01", "sha": "1301a7259dfdf44a6968431810296b04e7da58204afe6fa1976c8391d236fbd6", "tag": "-", "model": null}
+{"id": "K20250717-03-img-01", "sha": "bba1724a5f6fed3520c642767f5a493ec08b2c0c85bdc9bf501440cf4ecd6863", "tag": "-", "model": null}
+{"id": "K20250713-01-img-01", "sha": "30bf38956bf4fc34e0cd1f08797c4baabbe24e7fd4655bbe846fad5be352d403", "tag": "-", "model": null}
+{"id": "K01-01", "sha": "69309f8c2f7b04fb3da948c7c1486b8d288296f7c835d7045b5a8a793d2027f2", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K01-02", "sha": "2ef771b448534311851f973c4bafb64acc77b0fc8eb83055644689cce5f0a940", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "J01-01", "sha": "e01e16ea6dbee82b9983f51f38331a3299543b8ed8983ba055c4373b33bdbcf8", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "L02-01", "sha": "7c1e8337047ba0ddbceca67199827280fe85075587f1dafcf6a9fbd78406a177", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "L02-02", "sha": "2efafd68fda44e73ada66976abc805a4a7d6f919dfc33c5a87d88cf04a0f8c6c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "K", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20240921-02-img-01", "sha": "f15e4e399b534f5ad4630b27b4294758a544c5e8dc59df9dc30b47a9d9302d16", "tag": "-", "model": null}
+{"id": "K20240806-01-img-01", "sha": "a05cfd6229255cfd0495cb87ed2da39b1963c7038d7691d5b876fc4a7b5f1c2d", "tag": "-", "model": null}
+{"id": "K20240718-01-img-01", "sha": "f7b66641d36cb68a828626ccadc7d1c1027f248eb99219af28ec2aa32f46bb2d", "tag": "-", "model": null}
+{"id": "K20240718-02-img-01", "sha": "448ecf5a2c3c527d4f02862e2cde6ef3b5a47145e19993048576789f84edf862", "tag": "-", "model": null}
+{"id": "K20240718-05-img-01", "sha": "041410f2bcbfadecacc38b3cc66a67f6b17844dcdc7f95924d6ea3f54642d05f", "tag": "-", "model": null}
+{"id": "K20240718-04-img-01", "sha": "7a0e72fa46961bd7169de088b6f281069181e1d8f8275807792cfc9d8304c322", "tag": "-", "model": null}
+{"id": "K20240717-01-img-01", "sha": "afefd25dd197f9cede2e01c895a24f9a8ec257ea7d7384d5e528973e83c4c3ca", "tag": "-", "model": null}
+{"id": "K20240710-01-img-01", "sha": "6318fad1a78ade68c5a0037ba4edf4e80f7ac2aa93ba9bd51f54cbdbb9488bb0", "tag": "-", "model": null}
+{"id": "K20240710-02-img-01", "sha": "6872cb909b6e99f587a0be168a92d8601901db8d4e8bde3710899e66de4d5aa4", "tag": "-", "model": null}
+{"id": "K20240702-01-img-01", "sha": "63eacb2a3be2ce76d831f01099f4d546023cc726bd20c592b0167dc96217ec37", "tag": "-", "model": null}
+{"id": "K20240702-02-img-01", "sha": "2153a776b848587db094d2f315be6587f43ef853ff289cbb3d8a36a3d1fbf62b", "tag": "-", "model": null}
+{"id": "K20240629-01-img-01", "sha": "783145e1a601fa6cd653d3be37d1a8a510ced76c9b2091fb859a192739bb9021", "tag": "-", "model": null}
+{"id": "K20240505-01-img-01", "sha": "377eb8ef6b6cbd4e80cfc39dbf606cf235b6062ccfbb4ab2d0e03263851c262a", "tag": "-", "model": null}
+{"id": "K20240505-02-img-01", "sha": "16ac56ca99381f5862468441835a856999e31ccbd5174093ce65ab8206a7e0d3", "tag": "-", "model": null}
+{"id": "K20231211-01-img-01", "sha": "52a8cdf431eb38e9b04139879f533291887fbb3cb6f535727f52c8ebd8b764e3", "tag": "-", "model": null}
+{"id": "K20230810-04-img-01", "sha": "3affd22d78804ae6b344c1b3b97ffe28115cd31fa3fc058243f926c968d39928", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "X", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20230810-03-img-01", "sha": "42cc86c6b3759ca882eeb95c21f94aa16757c641daf2e1340b33e41f9c6a7873", "tag": "-", "model": null}
+{"id": "K20230723-01-img-01", "sha": "0f21747499b9818c6d27dc67373132ea74c802d71d2e12307a0e4721a961ada4", "tag": "-", "model": null}
+{"id": "K20230718-01-img-01", "sha": "0cc6152b6d3402148d37a956dc3881381ce699f1a0f12ef33e27dceb0785244b", "tag": "-", "model": null}
+{"id": "K20230716-01-img-01", "sha": "24973c45456656667b58ee5f7b316ee30ead7f07beafb8d4da1f61699f4bceed", "tag": "-", "model": null}
+{"id": "K20230714-02-img-01", "sha": "60f7835765d49ca275907a8187c47c0b8648b19517c9f4395584ddc1e3d4e95e", "tag": "-", "model": null}
+{"id": "K20230704-01-img-01", "sha": "d17144ebbf1fddd6664f6d89bf27a7c72d580d1d2dc77950b428d21932b8a4ef", "tag": "-", "model": null}
+{"id": "K20230628-01-img-01", "sha": "db0c4f38e36a9761ef11797a920e6d6225829f8026dacf4218fa118e12e3945f", "tag": "-", "model": null}
+{"id": "K20220906-01-img-01", "sha": "b117b7f3c3d1933e1ee321cf8a0e7297e338a9b044da462ea68a3e71c627bc0f", "tag": "-", "model": null}
+{"id": "K20220906-02-img-01", "sha": "53d659f2c8dfa84e0d7f1f1d8750c90852c0ae42d0bb4912018fec7f94f40895", "tag": "-", "model": null}
+{"id": "K20220811-01-img-01", "sha": "fdba7f78b832de0f7659b9bc67f4d848112ca2f6672b85eb513b1c3620e72c91", "tag": "-", "model": null}
+{"id": "K20220809-02-img-01", "sha": "5e592f0a71d7a0c056ad1b1934db7f95ed088cc1c583a8422867a46b73465448", "tag": "-", "model": null}
+{"id": "K20220808-01-img-01", "sha": "9e00b90626002f80af6d563947bddb9dd29aa8e50bc64b21e271ea9b418cd8fa", "tag": "-", "model": null}
+{"id": "K20220630-01-img-01", "sha": "e0385c9836b34993148a4485e6688aaaec4696f38ec974a4ca32a1c4df897748", "tag": "-", "model": null}
+{"id": "K20211108-01-img-01", "sha": "87e68cabfed43a2460a99f16a7ec308a6aaac64ba742b55c6fe755b9f3e98560", "tag": "-", "model": null}
+{"id": "K20210901-01-img-01", "sha": "e5defe56a27df2385f070a85a7d380d6baf55bf642580700ec1bd836491ae62f", "tag": "-", "model": null}
+{"id": "K20210824-01-img-01", "sha": "2dd58886dd109760b5faf52ff0efb1c5f31d4aa550c7ec8876cebf219be14aaa", "tag": "-", "model": null}
+{"id": "K20210808-01-img-01", "sha": "95f60048d94226f3c033acdbe6a64e3ad593052505e3b8014d50a78930435ff3", "tag": "-", "model": null}
+{"id": "K20210706-01-img-01", "sha": "2e62f7859ff0b1b47ec69d2b792901ff77d4867f01c1dcc201ec55e5c26ecc34", "tag": "-", "model": null}
+{"id": "K20200811-01-img-01", "sha": "747f68a3988fb8ce2dfb863d1f3d7c23a491751df6433e37b2f3f04b13057824", "tag": "-", "model": null}
+{"id": "K20200809-01-img-01", "sha": "282033cf9b21624e705061f6e0676a0ea94e74ce5e8270cb2255df58711b9213", "tag": "-", "model": null}
+{"id": "K20200808-01-img-01", "sha": "c9c5931346bce41e998424e4344e4ec1c88cef331a8ebbde3acbd1f316fd131c", "tag": "-", "model": null}
+{"id": "K20200808-02-img-01", "sha": "cc471c6dd0550d0e6c9bacfd9f533511ced2b100a8dccab288255b70eb37a96a", "tag": "-", "model": null}
+{"id": "K20200806-01-img-01", "sha": "5954169c8b4c160af13b97afffce4a4ea8fcf14c47b1299ba5a8031be8e79dcc", "tag": "-", "model": null}
+{"id": "K20200806-02-img-01", "sha": "04df172bc3b93f87a0312531de4343a4eb2938f2225b5840cde01394f8db05a9", "tag": "-", "model": null}
+{"id": "K20200803-01-img-01", "sha": "c42418344336813c40305926ec32c32de8c524767e82f99c89b0d27b6be9e3a3", "tag": "-", "model": null}
+{"id": "K20200803-02-img-01", "sha": "632656daad221b43a4493a20b04de8b46bbcf793a9c72a947d69273d0aec9f73", "tag": "-", "model": null}
+{"id": "K20200803-04-img-01", "sha": "f23927eb16f1698ab0b29b6986d74bbf6a1a86b8a45ccd4b2b5139f93a75823f", "tag": "-", "model": null}
+{"id": "K20200803-05-img-01", "sha": "d83ca9724064f736d8fb543fb3f9136548a75245ceb2575a380ebff8a6bf38d4", "tag": "-", "model": null}
+{"id": "K20200801-01-img-01", "sha": "173f41a88a93dcd7f6906afa37c6460c651e3f1c30966e915778f83d4b25b566", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20200730-02-img-01", "sha": "33f878e8e3e39a051dfef51b36b76aba18b5164ef665f253d43eaf847869a951", "tag": "-", "model": null}
+{"id": "K20200730-03-img-01", "sha": "dc66d5a7305496d56d369d2fcc1de9f3cdc4629dbe192dc69018c00e769926f9", "tag": "-", "model": null}
+{"id": "K20200730-05-img-01", "sha": "e6bceca547f3c897663705694efb2b1bb290cfd29b60e214359d609b73b5052a", "tag": "-", "model": null}
+{"id": "K20200729-01-img-01", "sha": "2db69509cb8a8e06147db937af5541427c3cf73f97cbebd44b8e6d3c42a55d58", "tag": "-", "model": null}
+{"id": "K20200723-02-img-01", "sha": "3617095e2335fa5f8c4be4e67941588a04f119ed1c8ad84466c78a288e37f915", "tag": "-", "model": null}
+{"id": "K20200723-03-img-01", "sha": "a3263d072c776c5e40578a8a11ac7fc326cb253a5493862ccd9ba34eaee8d8d4", "tag": "-", "model": null}
+{"id": "K20200713-01-img-01", "sha": "9814847774013f141f05e4747bf78689e48297708ab6e74844421e0320216e3a", "tag": "-", "model": null}
+{"id": "K20200710-01-img-01", "sha": "5a6fc79f8e6a86384c2e1a9a9b6a6348ce8588e1bceb6fc1834dd8a962977319", "tag": "-", "model": null}
+{"id": "K20200127-01-img-01", "sha": "e5a568eccb80f303c49a3f5850e17eda00adf61e6708f619e4042967b84f2dc6", "tag": "-", "model": null}
+{"id": "K20191002-01-img-01", "sha": "3693de1c8bc0ec0716ac0a2fb80b5d02c309f8ee1a45fc2bd8c21259d204f1bf", "tag": "-", "model": null}
+{"id": "K20190720-01-img-01", "sha": "3d0cb8b3b38256ff66cea5350182814a1eaeec5471fbbf0980200498b3e73bc3", "tag": "-", "model": null}
+{"id": "K20190719-02-img-01", "sha": "e1273deff587159a6f7547809c4088a2bfa3016d735ac29a65e40dbf1917a437", "tag": "-", "model": null}
+{"id": "K20190711-01-img-01", "sha": "eb8e7505d0f3476b5d20fbee612a0e9c51b4c16efcf8c9b9c18cb94cd499e469", "tag": "-", "model": null}
+{"id": "K20180828-02-img-01", "sha": "e734eef41c7ed4e0132088a88783bfcf785e8d6e5b58999be050a1b6c2af78ab", "tag": "-", "model": null}
+{"id": "K20180701-01-img-01", "sha": "5fef0822ee7f627a621638233a17f7e9a6dd7bc467c7d617f0551dbd18ae1061", "tag": "-", "model": null}
+{"id": "K20180701-03-img-01", "sha": "ae293c8c1209e64003bc2f45d5de9018a430e188b9e25c3e831f09ec41c8dae1", "tag": "-", "model": null}
+{"id": "K20180315-01-img-01", "sha": "51265538e1f98ebc74cf065593bdb2ae576a6fad261484e563a5191fef2aed9a", "tag": "-", "model": null}
+{"id": "K20170911-01-img-01", "sha": "571e612ee90cd715c76e615ad70fa9b363347393a0fc5407d7f66d7e067d0f3a", "tag": "-", "model": null}
+{"id": "K20170824-01-img-01", "sha": "2039ee743699a3a3aea075328e4f3ee728016f7a1903b45bea316f37d75614ce", "tag": "-", "model": null}
+{"id": "K20170716-01-img-01", "sha": "ebca5f1b2a501545d09ab5a0882bcae9bf0b718ad7ff98372f14b47ab1bda09f", "tag": "-", "model": null}
+{"id": "K20170716-02-img-01", "sha": "dae0b179e95e3f27ca3f8255ecae007e14e1f08b28fe8489c97bb30ad9f1b29f", "tag": "-", "model": null}
+{"id": "K20170716-03-img-01", "sha": "fdf724ba976bfd9c79eef5e8def6b0cfddff024f9a61ca83191655f3fe4e11fd", "tag": "-", "model": null}
+{"id": "K20170716-04-img-01", "sha": "a04d9bc62726987d5a5c1b62d0caf810a834922b71c15517634bb0b4d40f7d19", "tag": "-", "model": null}
+{"id": "K20170626-01-img-01", "sha": "384048ac7a35bd577e7aa8da3c88f1e14203fec4e5e9f867fb8b9bdf2555a1ac", "tag": "-", "model": null}
+{"id": "K20161005-01-img-01", "sha": "b777444adbfe8b202e22b3ec36b09dd2caf131b705fa5e1fa30ee3ac7df5d31a", "tag": "-", "model": null}
+{"id": "K20160701-01-img-01", "sha": "3006fbea609f2345d6009db92536c8e3bb0c29d8d1b1ec6ea06ac5d97e603c15", "tag": "-", "model": null}
+{"id": "K20160407-01-img-01", "sha": "2ff4887cd5d5276c4fe69fde51c0cfcfe95a6bd85a7cb5b214ab2e073e17c1ed", "tag": "-", "model": null}
+{"id": "K20150723-01-img-01", "sha": "9b65272f08b8c6c914d0caf267c468937c6a9a2f5fe10db4e937561f1be0ce32", "tag": "-", "model": null}
+{"id": "K20141021-01-img-01", "sha": "f642e2dd49c18f55bf94de3a4f07463cf209f84febacf18ae29c0060c532b567", "tag": "-", "model": null}
+{"id": "K20140825-01-img-01", "sha": "3ae431a50eaf6bac392b3af7dcf6ffcc1d4295f9e0009dc9511e287b4031018e", "tag": "-", "model": null}
+{"id": "K20120917-01-img-01", "sha": "1ee83625fd57dea5546ee66ac3a473a60ffbe12d1e07a7f018c0b2d76ac2e105", "tag": "-", "model": null}
+{"id": "K20120815-01-img-01", "sha": "682ea71819a15cba6d858506f1b64efc562c3c05b2a7bf7efb6ebe20b01f7a94", "tag": "-", "model": null}
+{"id": "K20120713-01-img-01", "sha": "e45d0c543654462d1778b030b20a246ffda486b8e5be6e4d6798782d7802256c", "tag": "-", "model": null}
+{"id": "K20110727-01-img-01", "sha": "dcfa3b241183bbbb06f37eb87352d267e0ca01bc9313d3202a936ce7a517366b", "tag": "-", "model": null}
+{"id": "K20090716-01-img-01", "sha": "52d50010325916214361c6af9a8df18b3f85f528982359ca27e3bdcbb2ba4e57", "tag": "-", "model": null}
+{"id": "SW001", "sha": "77a66a622fd280ad928693b0606db48bad8b900dcf8167c69420609b9d06df34", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW011", "sha": "a978c9cfa738ce4488deed949324737aa753cfbd5922c8e8fc8ddffea51301c6", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW056", "sha": "78203107ddb86e8dd26229193dca0bf4efa772d7b32a25dca868d50db5f1308e", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW085", "sha": "d89d10bbd4115cc729058f8eb54cba8ff8a611fcc4c59a68c679740978a5c3bb", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW002", "sha": "e1f6d8450ba28e2a321cad2bd67c70805a353c011d426e6958a44851659cb3f7", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "X", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW031", "sha": "f0e13b82d7bdfab7c73841c0b95b7acd0fe59679990f2e495dfb84daa5fb7e45", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW003", "sha": "87882eff733729c8918b66ca0d6d62bf62cf250e7d60078a7a8c1b854483e483", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW030", "sha": "9cb3df9862acd7f59ada0e707c7fc1a840cc8d3943e2352214747a556ec70528", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW004", "sha": "804a9984d92ecbf25ada7d806f919ec6786fe40db943f33a8c58337df6e8d526", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW072", "sha": "7b52c3dca957855c65ca2e5bdbb4abb35732e21af9780413c9990b6e64a6e663", "tag": "-", "model": null}
+{"id": "SW005", "sha": "d044acbcd88ca46775792ed3c014f5a1f139853b80094c17b578f4140f1b6868", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW006", "sha": "2f7f37e678f06af20ee7d88a038bbb964540ca07f491b47ed42493f9d6901a65", "tag": "-", "model": null}
+{"id": "SW007", "sha": "196c2a1c567bc295d2dd3d582e9fa6be2c188834d0fcfeadf513c4893806ee27", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "X", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW008", "sha": "4702699bb5fa8261eb6a513f0c7a083f58dbec5ae7ce00a6f15d522ff2566703", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW009", "sha": "36f355e803b30f87a010921c5a66bbfb3a52738c3d81321f23fe5565ab6f5ef3", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW010", "sha": "8a2bf76e4dad6d3c0364f5104736ee8d14b6449e4b26bf2edf53d422f2fbbac6", "tag": "-", "model": null}
+{"id": "SW012", "sha": "2b190668d1041cdd452a26033cfb2585fa41684d176850ea4b09dae955d18a10", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW048", "sha": "82b9fcde12d104da4cda8ad477a095e6c7582caf1fc67e2cbea46ce4194501d4", "tag": "-", "model": null}
+{"id": "SW049", "sha": "e9da5603855cac69063c2dcd479a6e6f67b27de10d0686ff20975aac859c20d3", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW013", "sha": "b9a10dd8e5c272d99264fafc0fb6c394d2d88c99c0ecc78ffb1cc63edf5dd052", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW014", "sha": "f9dfc22fb4911a600bf6b28584545173639b2bf6e1fa5b029afd1f6f67d14e42", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW015", "sha": "adcf90cc13c3b35ca9a3fcfcf0655d0b0ca743a930375135468017f7f690b254", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW016", "sha": "4603a49ff49803a0050ef6386f1c6b3b514b75c749bedf3652421d457564f9b9", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW017", "sha": "e2682b643efa3700f292e0ba2faec454e3fa5d4ad15ec9a6831a2bfb1e13f157", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW018", "sha": "9c69a6ffe4d81cd08a99cc8e64aec0d3fb89621834d9c3c4a8825611a0938c46", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW019", "sha": "c4255733d453ae32e5b9e1e18af54c3e6de5a623916f2e0e05b0cc1980ccc903", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW020", "sha": "197710eb530fd137416ebda1992e30a89d24827667cedcb887b7d09efe2857df", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW021", "sha": "eb1298c056c3f985e0a9ca85875112763ddec3d3b2a713e2feaafdef018da747", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW022", "sha": "3033f24c13ce16e33209c401e4a254571719da6ef3b3139ef287512024d19d28", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW023", "sha": "f0d93f5ce5004b1679d49d76ec09758bbd5d36fc8e54610247e63f8a364d318a", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW024", "sha": "65df910af30f767e792c1a953c751f9e12555bb7da52cacb33a2d7c156a6ce80", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW025", "sha": "b9a34ea95c1349282e8627e181f920de4452c2635ff97f6b64cd71d3ea61f625", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW026", "sha": "8898ed958e751960599fcd6c552912cf91c21cca2b3db1f55c13439a187b0e9d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW027", "sha": "7c5aa8b440a41b71eadb8dcfbd41fda1dfdf6e8b43f6f09f3baa8809284b4f61", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "X", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW028", "sha": "2872eefe7b7cca62d902ac0164294eb5bfa7c470bd5f1645041d176ba6395dae", "tag": "-", "model": null}
+{"id": "SW029", "sha": "f4e3f35861e86c0a5c937af0658494cf5611754a6c3c42a1260f836a8f082109", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW077", "sha": "5c0e2d0500d000ba3321f9a15092c86bb8d973e4c1ced5ab43a37bc3e502c352", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW078", "sha": "cc7d564d81d32c61458b38f1f1cebfcd1a28d81b7cbad05a3a5878d8bc8651c3", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW032", "sha": "038457bac57d5f4e6fbd914e38f9073f9959495551300a9ebcf727586ce33449", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW033", "sha": "ce225ef0b3e95d26cc39bf4fa7b715c63b1aa69f3ef7b3582d554f92d944f277", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW034", "sha": "beb0c5c1ef57d70cc38bd9197edca57ba0b9cf4b569818be5c53827eb38bd25d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW035", "sha": "da30c6ffe8f297e7dbbf53fee1fd62503c8a9ad0f6956485a4b146667ddd7b1f", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW036", "sha": "db2f630d78aae029e893c51cb466804177348890a697c6c67d377794dc32e691", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW037", "sha": "b290e6e5ee81258d3e0ee599a79a2f4fb5d599f06edf09037dad6f9e30421160", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW038", "sha": "dacdaaab98d2507dd303991919463035b63068b79e85afa3b85351e40a84a388", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW039", "sha": "9994299d471eaa40898a5a3197651d36b69ad68db1197d88acb8326d0673f01c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW040", "sha": "3283a8c374a930e276013e3d953dc74ad5a68995409fa37818522ab7d0d5a23a", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW041", "sha": "4f621d218d25717cf7da42aca513aab7a6cf2ad385606a666e2a9cdf80aebcd8", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW042", "sha": "ebd1aae7e1d806356df19c23b170d32d1d792c1044ff737ab6071e7be10df379", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW043", "sha": "8a29f51abe70ad14dd1439621dc366adfe214385c3b4da0c6c5596dbb6a7c5b2", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW044", "sha": "08067992ec562a158a47bccda095f0526299fbd09c2c541012e93a4e500c706d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW045", "sha": "bf8cdc10a1ccc5cfaa37557365383ac6d5009403f976644405ffaa977ce94a63", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW046", "sha": "9467386284edf32a6d23eb486bf74b43134da59746541a59c541bd1e474e65e9", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW047", "sha": "52415226e98959cafa594daebba2b9a15445bd11458c2076c55aa2530dff83ed", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW050", "sha": "0dc44c03b2b6bb099cc703cf25e260cdc6681fc51814e16a2043857a1ee5657d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW051", "sha": "7de04948f32db441daaf1f9bb2b67fb3ba1535e6f49cc9580e966f960f3c6c5c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW057", "sha": "b659f047f7570cc3f4fd82262b852e0095a3c25086494c66d4d2a4ae25cbb62f", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW052", "sha": "a8a272ebbc52471f4e7e47cc38a59226c94937b0ef32fe4e1499180c9764987d", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW053", "sha": "58a07119d88ea97e345ed6b8178c8ca3bf15aee907f03f70e99cd7340e0717b2", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW054", "sha": "37d2ee4f53a51b711afc745ca92c73272a3e87695c870170c3884932c288e5e0", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW055", "sha": "ea113c97554ffb02f3107ec0b55d93c765009ecffe2d7ce35887fb2eef609bae", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW058", "sha": "0625c632f784b3185aa04f77709b663ff708a3adb3bc90238797fd1a3e777654", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW059", "sha": "70c6f867a48a85f650614228308fa80bcea787fcddd3995f02f3d5337a8050d2", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW060", "sha": "b17d42fb77aa565553b8c3a1c41cdbef2b315aaf8fd14b86efbe877eac6d302c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW079", "sha": "9a8fef3fe79df0267f3f09671536d91a27e2b4fc32a493aa699cee88b90ecf83", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW080", "sha": "02ef4d221626aaf5848e28322e228d6fa930c8b2380ebe9b7681902935687292", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW081", "sha": "d5b43932b9bc1b0aefa99b1632aed4cca7112be5f89daa977a7c3790ba1d5815", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW061", "sha": "3564db18b1c145b3d9142c3c1a83bafb4d80dee7fd4e8d89780ca8c5ea214aab", "tag": "-", "model": null}
+{"id": "SW062", "sha": "0c36e026ccd29800755c45be05bfbcd3af7bb3b2e842b8cfcbe70b1ca239d511", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW063", "sha": "4dd5433e16b970ceab9cd33a93e51ef6d1ba10dd838fa112e17a774046734ee7", "tag": "-", "model": null}
+{"id": "SW064", "sha": "0d72d679c216f90bdcfa34c6d7c2f70fb71722e50425c6437cabcef3c0da8afa", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW065", "sha": "9c4bcdd41c1c8f97f1465f9574770c30ab32195000b908db42cf63f1a45938d0", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW066", "sha": "d25fd612ee6556264b2c929b0ce1a7ef98bc1687ae6503499cd0f23ccb0eb59d", "tag": "-", "model": null}
+{"id": "SW067", "sha": "cbf519bd638f556b9579335783dd275c57da493050b66abc43c8e51d4f9a1488", "tag": "-", "model": null}
+{"id": "SW068", "sha": "a8d9355c112d6543f21bb2799bc04150ceb2cab4aa7a4624bc9912c2eb313af0", "tag": "-", "model": null}
+{"id": "SW069", "sha": "64e21e553b42eadc9cca12cb3959424bbd60bcbb94d6b5120f74e4ab1902263b", "tag": "-", "model": null}
+{"id": "SW070", "sha": "c915fe37b474158ec3b72bc706f7993f866ff2f7339b3b5512b03f831908d212", "tag": "-", "model": null}
+{"id": "SW071", "sha": "9b0760ef82c4ac0ed50d23f0d47770e141f52b15a1f069b6023e0b3f3f3deb0c", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW073", "sha": "4113e1c8090a92429760ccf47c01bacecbe5a878301383aff06d0304fc59ced4", "tag": "-", "model": null}
+{"id": "SW074", "sha": "8b87800e58f2d1251a145a5775d0309101781d9d645d9a8b97402deb5faf4d50", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW075", "sha": "173c7484dc399fde2da83daa58759ffc90877a30b1bcc992a7ce46c54854c8fb", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW076", "sha": "b04ec487ce1c05821dbfc6edfc0f923bd12422bde3732bd9f5c0f66d8cd97188", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "X", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW082", "sha": "64a14025d6b6931bf785d095f07d29fa1d4e8fbd9652497b80b2dc8c691ec943", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "Q", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW083", "sha": "79aa0e823260431df1239d206590da6ea0ba1ca4a7484ff2bdaf34613738a1a1", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "P", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "SW084", "sha": "dab701c5c907f30c821e2e3bc2c44347371c6d2796f25704cc63247cd9d55fd5", "model": "furiosa-ai/gemma-4-31B-it-FP8-block", "tag": "D", "prompt": "f565368503f72d8b892894e2de352c5ba0b9777709e636d0e1a12027aba25c74", "tries": 1}
+{"id": "K20261113-01-img-01", "sha": "80ee9c639fcd3a7d2669ea185ced2b025dbfe5bc7bd09e587f0e46161578e8e0", "tag": "-", "model": null}
+{"id": "K20250813-05-img-01", "sha": "4cfd3bf622d17d22f0f4f135826b20b8a1315544528b00907c36f934e782b5c2", "tag": "-", "model": null}
+{"id": "K20250719-01-img-01", "sha": "f0c3631130ac1f5181446888a716070a19adf3f30da6d9d925c6d1b60600a429", "tag": "-", "model": null}
+{"id": "K20250717-06-img-01", "sha": "ee284336299e5cb392301bf496ebb045b79e4755756350251718650f6e62735d", "tag": "-", "model": null}
+{"id": "K20250717-06-img-02", "sha": "b157a0c077746f412e444ea41b31d95c0fe9e5fc6d478f78d8b1032a6592ca5a", "tag": "-", "model": null}
+{"id": "K20250717-05-img-01", "sha": "3554212572cabaea3b62bfaf147a6de40963a1d8c3352a433cf95b785f5e1edd", "tag": "-", "model": null}
+{"id": "K20250717-07-img-01", "sha": "9f226ededce1b0f63a145b82a4d47d79de09fa471a185aefbb892be90689401e", "tag": "-", "model": null}
+{"id": "K20250717-08-img-01", "sha": "5776d78ae6c724e7d1806fcd7a817da96e178c9de9a58c379ef5230b9bda2709", "tag": "-", "model": null}
+{"id": "K20250717-09-img-01", "sha": "6fc9db9c0a6e034a21f4305178e04097b311bb54d3a35524221668581af18024", "tag": "-", "model": null}
+{"id": "K20250714-01-img-01", "sha": "90035478ff1575be686ed02da11604b9a474e2c39d1449c450e660022674b57e", "tag": "-", "model": null}
+{"id": "K20240921-03-img-01", "sha": "7a66ed8ff763eab6cbbd2dfd9b1817c67c10f619cb856bbdb4b4e1f18ae4e971", "tag": "-", "model": null}
+{"id": "K20240708-01-img-01", "sha": "0f52195d4f10451138e4256c0e7aa855cc640e07e70052734c2a430075ae1b49", "tag": "-", "model": null}
+{"id": "K20230823-01-img-01", "sha": "4efdd170d1d25555cddb49b0306a6dbe0d48c6398245c1e777066106ef8ba157", "tag": "-", "model": null}
+{"id": "K20230823-01-img-02", "sha": "22601cb57de3396fb798e1bc06475b2a437be557d9d6b13b4056b0e7206b8805", "tag": "-", "model": null}
+{"id": "K20230807-01-img-01", "sha": "fb3020f78998d3440131ca15ed92426949fb440f9be4344cf4d7a4a40db376e8", "tag": "-", "model": null}
+{"id": "K20220906-03-img-01", "sha": "b74c372590e47fbafe64f42b9339f9c3c4adf385d70176095ca641c03bc3fcd1", "tag": "-", "model": null}
+{"id": "K20220906-04-img-01", "sha": "63014f91ab95023eef4c4c14e8028a3dd1ebc1d6a369e9b9c413ac07b0c7182d", "tag": "-", "model": null}
+{"id": "K20220811-02-img-01", "sha": "bfdcfae615a10057c04597c43c5e73cb3e24d263975bb5f84811087e92d04416", "tag": "-", "model": null}
+{"id": "K20220810-01-img-01", "sha": "8097d37c1ff2aa93a81a090130f0b28cd2229c84b9426a368bb44c0f5ffe4dc7", "tag": "-", "model": null}
+{"id": "K20210707-01-img-01", "sha": "8f12bba87843582676d48ac4b195bb15bdada58da1bc2e95f51738f104efcfac", "tag": "-", "model": null}
+{"id": "K20210518-01-img-01", "sha": "e753717c29ebbd33ed309cb03b9a7c9b29bef4efd5b81544376b4d021a6bb1c2", "tag": "-", "model": null}
+{"id": "K20210518-01-img-02", "sha": "cca16690a87117ccc18fe54f079c7ecb8ca76027460f94f775144542082fa6b0", "tag": "-", "model": null}
+{"id": "K20200907-02-img-01", "sha": "7abbf9deb2c4b6dbe3a1ca22ccbca9b77b98888ebdc49b2ee956614386b761a1", "tag": "-", "model": null}
+{"id": "K20200903-02-img-01", "sha": "89a43d07a2e426dd66c0ad87b7ee8aada2cf0ac035be0a8cc20bad3a907dce2c", "tag": "-", "model": null}
+{"id": "K20200723-04-img-01", "sha": "b54abab7a7ef1500ac8cd4ed853bd9088c3a25d4140391bac741edbbdc2bbbc6", "tag": "-", "model": null}
+{"id": "K20200713-02-img-01", "sha": "9326ea03cf0f50e27037d2f4c07bc80a5e8ffb609e2740b5fc41a7a2932254cc", "tag": "-", "model": null}
+{"id": "K20200713-03-img-01", "sha": "249fb3271b42c303dce65b40f3acfc2ddf5b7c9b1dbf0a184fdfb1bec6994671", "tag": "-", "model": null}
+{"id": "K20180827-01-img-01", "sha": "90d692223d876bd991790ec3fea10a089c55685219ca1a847c6f5b690dd5734a", "tag": "-", "model": null}
+{"id": "K20180701-02-img-01", "sha": "e0739dd0e06db32b199a5d56bea62c9d418b01bd2604d716e68043df3c3d73f2", "tag": "-", "model": null}
+{"id": "K20170723-01-img-01", "sha": "b9597e96ab4674c9c4b1b8325cb9621aedb746524bfe46eddf0e72c63a655538", "tag": "-", "model": null}
+{"id": "K20170716-05-img-01", "sha": "bf7bd96cd6246df39fdf61e4856680825e66f9d583296f8eca46cc6607881604", "tag": "-", "model": null}
+{"id": "K20140821-01-img-01", "sha": "79d527c29e90274286a0ceac47088bacf84965470ae451eb34f395a5fd4526dc", "tag": "-", "model": null}
+{"id": "K20130715-01-img-01", "sha": "450c2ac4c0f5e6f8aad440b0f48af4cd8accc88fdc34600f79cc850cea2e3dcd", "tag": "-", "model": null}
+{"id": "K20110710-01-img-01", "sha": "e63ac520f69146f0112e7c111f5f4e07e437744f290f3f879c8a6cba735df4ac", "tag": "-", "model": null}
+{"id": "K20110626-01-img-01", "sha": "bacc209744681dbdea1d333477b0d3933acd7dcde87058fd15454952a658aeb6", "tag": "-", "model": null}
+{"id": "K20040819-01-img-01", "sha": "175eb12abee984ebbf81897470095f5665fba613b07815421b24d3323bd6eeb9", "tag": "-", "model": null}
+{"id": "BS001-20230824-01", "sha": "2867566021a4bfcfdea86c2058cca6b5c2fc54edc96dbdd75b74b37c0e997b01", "tag": "-", "model": null}
+{"id": "BS001-20230824-02", "sha": "96126391c91c8968dc57fbf44dbc8194467b0048099f3fab7438aa3a14f64108", "tag": "-", "model": null}
+{"id": "BS001-20230829-01", "sha": "32e162f832668a7ae04e517fef9ff3de05311a81b7f0cdf2be06ea2de87e7640", "tag": "-", "model": null}
+{"id": "BS001-20230829-02", "sha": "6e908edbef7c603ff1cfd43785fce015a0037bfb428a8472c8b50355cb6c8a8a", "tag": "-", "model": null}
+{"id": "BS001-20230831-01", "sha": "8a41067806d6a484036c7fcd1ab4d5c4c31ccb663e6fe80923f506d172940c1b", "tag": "-", "model": null}
+{"id": "BS001-20230831-02", "sha": "185fb77221ce45ea80ada879a7eb2998deace07bf485abf5c2f12a69396863f0", "tag": "-", "model": null}
+{"id": "BS001-20230902-01", "sha": "8d7bf1b0ccf1d5c97c267b38465b04346ddd8875c35100695a4ac5d936efc7a2", "tag": "-", "model": null}
+{"id": "BS001-20230902-02", "sha": "7e3203ff9aa481e463ff6e044048979659f48ea2c199775106968c8c0c37866d", "tag": "-", "model": null}
+{"id": "BS001-20230917-01", "sha": "fb6291d6ce974bc2002c22dcf1a16b10df9c6b126aa40e7812bf8ebc7e74ab50", "tag": "-", "model": null}
+{"id": "BS001-20230917-02", "sha": "d36402aa73cd1171d1636e8d085dfd8e3aa464b8707eb240d49c16b96c938ae8", "tag": "-", "model": null}
+{"id": "BS029-20230819-01", "sha": "49ec3528d66e6a34b0b1bdb9e6f0743af292210f1b402a39c549c4c2390db989", "tag": "-", "model": null}
+{"id": "BS029-20230819-02", "sha": "750965678ac022453643fdf7d15fad37f5a4bb9cfb0911b43ff4be152b1482dc", "tag": "-", "model": null}
+{"id": "BS078-20230819-01", "sha": "baa1b0094c078fc68fe9f5f1d5579dad1d1f9a017474a0f28a0b5dbfc6525a51", "tag": "-", "model": null}
+{"id": "BS078-20230819-02", "sha": "1ca49b12d5435fd77d750a6c48d30763a21d73bfbf3ac86cf25e3a55a78c76eb", "tag": "-", "model": null}
+{"id": "BS079-20230819-01", "sha": "13390dca6941edc4b4f94ab55684214837ab313685b378a9d0d6eb2574915656", "tag": "-", "model": null}
+{"id": "BS079-20230819-02", "sha": "42d66a0f0421861a52f4e2d436b3db8d2774d30b144f704bdd9844ff13b18418", "tag": "-", "model": null}
+{"id": "BS081-20230819-01", "sha": "068a5671c1669b75e5594b5cbc06566a58f7ef3885b6c236eae4730607c0b879", "tag": "-", "model": null}
+{"id": "BS081-20230819-02", "sha": "e655e6e06335eba76c58432000000c462103784e16d3819ac17915e07e9a8741", "tag": "-", "model": null}
+{"id": "BS085-20230819-01", "sha": "3a423360b18fadb165a6d438564ff80068cd11c18b2afaa717045772ae066052", "tag": "-", "model": null}
+{"id": "BS085-20230819-02", "sha": "e297a00ac18cdd7176a444eae2bdb8c471da65c32d8778848adcb7fc8e800f05", "tag": "-", "model": null}
+{"id": "BS085-20230902-01", "sha": "cf7802c3364e580dbb101181463fbb31956d10616ac49abee86de504593b73e3", "tag": "-", "model": null}
+{"id": "BS085-20230902-02", "sha": "15b78878cd9d7b0ce44171e7810e53f3cad0d39834046e266b9b1966480e952d", "tag": "-", "model": null}
+{"id": "BS085-20230916-01", "sha": "a3a283b96ebf89ac43524f0af88a5ba43d0c312d92187228bd114768e3f32c18", "tag": "-", "model": null}
+{"id": "BS085-20230916-02", "sha": "cfb6a3251e21c11118a76e51afb18487d1fdb189f18809bc72db32aca55f4d3d", "tag": "-", "model": null}
+{"id": "BS087-20230902-01", "sha": "5b4f867bd191e9fde702a67245a0580f31cf553f257e4ba89141631271c5c98a", "tag": "-", "model": null}
+{"id": "BS087-20230902-02", "sha": "fef8c14c612cae7fa99671287afc4c4a6249de3ec588d80fd34d5f2ed4fc0ff2", "tag": "-", "model": null}
+{"id": "BS087-20230917-01", "sha": "2d17d6afea5e76a9ccfd9b75f861b34d423a1952944d475201d6aefaea05b517", "tag": "-", "model": null}
+{"id": "BS087-20230917-02", "sha": "64a51726771f1c23b7d897a201ff3fec60844cc89cadbcd344b1b7c13dad130a", "tag": "-", "model": null}
+{"id": "BS088-20230819-01", "sha": "251ec5dd74efcc4f96a4ddfa91509ac20030bd312dfcf373ff9801eadd3e6535", "tag": "-", "model": null}
+{"id": "BS088-20230819-02", "sha": "06af1b80c7d903033b281b5775e6f642e3f0d816aa1d598083f15fae5d4ded21", "tag": "-", "model": null}
+{"id": "BS092-20230819-01", "sha": "98b21c9dbda105c3ad5f6c66161bfda8ab6c868dedf24f93cdd80c15e08e129c", "tag": "-", "model": null}
+{"id": "BS092-20230819-02", "sha": "cbd5416f76466bcea8560507f53b4b6f3051dc75ef0edeb051af8dea7a363dc9", "tag": "-", "model": null}
+{"id": "BS094-20230819-01", "sha": "56d10c439b2e42b56b6c16cd6b83515016b35b16473abb70c4000fb6d83ef8c1", "tag": "-", "model": null}
+{"id": "BS094-20230819-02", "sha": "815c0a6fdd560051c2e1dd5761f092cab72623de4a58aeca2736eec9fb02a101", "tag": "-", "model": null}
+{"id": "BS094-20230901-01", "sha": "a8deb38e176329e2db63236c80dcf18734a20a138e6fe13e7ee9b9980d86fda3", "tag": "-", "model": null}
+{"id": "BS094-20230901-02", "sha": "3ddc11234170f98d50eb703c1145d305ecc69582988e82793809232a81995e06", "tag": "-", "model": null}
+{"id": "BS094-20230902-01", "sha": "f5425a64a32ea2497dab3c754e1a4e49dc5e24306e4dd8c5bea31de80821ad0e", "tag": "-", "model": null}
+{"id": "BS094-20230902-02", "sha": "250d5dfae52195136ae73a643a65da3220e378d099645a00789dd7bebac36ea0", "tag": "-", "model": null}
+{"id": "BS097-20230819-01", "sha": "c3c5dbe24fd5a9f978ad6dec42280086a6b99a90ec578a4eb0858219595a3a56", "tag": "-", "model": null}
+{"id": "BS097-20230819-02", "sha": "ebd5249108bf1a742e1e58be8067b2e478ae6dee8bc43b73803ff53030bbd792", "tag": "-", "model": null}
+{"id": "BS097-20230901-01", "sha": "d5a09d3f90ca6161d00fd51cd63603802c254e10b3245425260b2d2b9e596c6e", "tag": "-", "model": null}
+{"id": "BS097-20230901-02", "sha": "09e11be430cf45f16805c9bf8d092017a9fe33010059a566e3775d2e1c95c096", "tag": "-", "model": null}
+{"id": "BS097-20230902-01", "sha": "be3bcd6f127fe702d6092985cd56293024b4ada3bc0b1cd27f98d1ad358a6833", "tag": "-", "model": null}
+{"id": "BS097-20230902-02", "sha": "6bbb1566e51091028062ab1a302b78a21bed561f02a170971fed8808f9e3b378", "tag": "-", "model": null}
+{"id": "BS097-20230917-01", "sha": "13075f761d69c1dd47b129e777c4693668c4d8521c29a18237eaa88855e40751", "tag": "-", "model": null}
+{"id": "BS097-20230917-02", "sha": "8c792ad23fc5eb16cedb50c5d17cdb55b16b59c72b338f9c4c40555d6c879705", "tag": "-", "model": null}
+{"id": "BS098-20230818-01", "sha": "9d15e1bdaa00d1e42828fee40f194deffba629dec59e333adc67e693896f893b", "tag": "-", "model": null}
+{"id": "BS098-20230818-02", "sha": "a1a061ab5c70130bbec6b47a151d3840cf01a7e37abf213b8f9a9bf41ad841cb", "tag": "-", "model": null}
+{"id": "BS112-20230819-01", "sha": "0419f722dab8c86dd0a4e88d3d6f5b0c18fe8c3d4b005f50cea4f9098e5bbb61", "tag": "-", "model": null}
+{"id": "BS112-20230819-02", "sha": "81985cb4c0cc10203825a14919dcc073c2d096e8eb47d76300a74b3324a9f6e8", "tag": "-", "model": null}
+{"id": "BS112-20230902-01", "sha": "041a1d6a40b7ddcee7db30370722fcaab94052df6cc1cb10180e0e20beed1837", "tag": "-", "model": null}
+{"id": "BS112-20230902-02", "sha": "4f35fa24dd0ea4a47d6df5b825f9b25259f9cdb4bf47c3d0aaff29d8ed503786", "tag": "-", "model": null}

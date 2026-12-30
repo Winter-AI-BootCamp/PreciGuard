@@ -1,0 +1,16 @@
+{
+  "frozen": "2026-12-30T21:32:20+09:00",
+  "gold_sha256": "e144302b9e88620db98e2d9f36099f0fb75239a71c3649943e0988170ef251f5",
+  "files": {
+    "data/case_profiles.jsonl": "c5a4616f05cd14108326e09beaa1f613eae4245ab7dfae354b2caf9ccda400c0",
+    "data/cases.jsonl": "1afc082e182ac0457eb01eb4f0632d39b419b0cc7dd2eaf3482eea9d785e72c8",
+    "data/rubric.jsonl": "4dbe901985d1a23a4a8a9adbd8ddb5f7a92448a9e750d2996d2e587287f29707",
+    "data/rules.jsonl": "7defe1582b2ede97fe48d590026963cf2ff46dc9e3e8dd48aa99c1917d39ddeb",
+    "audit/answers.jsonl": "e144302b9e88620db98e2d9f36099f0fb75239a71c3649943e0988170ef251f5",
+    "audit/평가규칙.md": "e6ab871049517d5b781d1b605fe67d6bfbd13891bc5fa272f4db03d0523657b2",
+    "01_관리자대응_59_구조화.csv": "6131a35ca8ebc23cea2de939b48ffc9358c1f2fe4d00fc9cb1fdcb0f5e495d82",
+    "02_인정기준_16유형.csv": "7660a7a399e1606cb11c6d6194042d759895032f1d706c15d2749bf394abd1d5",
+    "03_사진별_정답기준_803.csv": "33735d339fe53737f9a10c67c2c0c8b68db23c2d56bc6757a823bc7dd9130148"
+  },
+  "baseline_sha256": "b9f0d95fc4fb4e4e0d237ad42be017ced1334dec8801e1dec90308b8b0a57925"
+}

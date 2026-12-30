@@ -1,0 +1,803 @@
+{"id": "AC4465-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4465-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4465-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4465-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4464-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4464-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4464-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4464-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "J11-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J11-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J11-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC05-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC05-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC05-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC05-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S06-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S06-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB25-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB25-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB25-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-01-pic-01", "prev_id": "", "time": "2020-07-23 21:29:12", "prev_time": "", "delta_s": null, "site": "초량제1지하차도 02", "basis": "그림 7 하단 CCTV 시계와 사진목록 시각 원표기 대조 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "K20200723-01-pic-02", "prev_id": "K20200723-01-pic-01", "time": "2020-07-23 21:29:55", "prev_time": "2020-07-23 21:29:12", "delta_s": 43, "site": "초량제1지하차도 02", "basis": "그림 7 하단 CCTV 시계와 사진목록 시각 원표기 대조", "mode": "timestamp"}
+{"id": "K20200723-01-pic-03", "prev_id": "K20200723-01-pic-02", "time": "2020-07-23 21:30:37", "prev_time": "2020-07-23 21:29:55", "delta_s": 42, "site": "초량제1지하차도 02", "basis": "그림 7 하단 CCTV 시계와 사진목록 시각 원표기 대조", "mode": "timestamp"}
+{"id": "K20200723-01-pic-04", "prev_id": "K20200723-01-pic-03", "time": "2020-07-23 21:38:47", "prev_time": "2020-07-23 21:30:37", "delta_s": 490, "site": "초량제1지하차도 02", "basis": "그림 7 하단 CCTV 시계와 사진목록 시각 원표기 대조", "mode": "timestamp"}
+{"id": "K20200723-01-pic-05", "prev_id": "K20200723-01-pic-04", "time": "2020-07-23 21:48:30", "prev_time": "2020-07-23 21:38:47", "delta_s": 583, "site": "초량제1지하차도 02", "basis": "그림 7 하단 CCTV 시계와 사진목록 시각 원표기 대조", "mode": "timestamp"}
+{"id": "K20200723-01-pic-06", "prev_id": "K20200723-01-pic-05", "time": "2020-07-23 21:49:00", "prev_time": "2020-07-23 21:48:30", "delta_s": 30, "site": "초량제1지하차도 02", "basis": "그림 7 하단 CCTV 시계와 사진목록 시각 원표기 대조", "mode": "timestamp"}
+{"id": "K20200723-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-01-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-01-img-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-01-img-11", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-01-img-12", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-01-img-13", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R04-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R04-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R04-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA08-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA08-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA08-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-05", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "이동식 카메라로 고정 지점 비교 제외", "mode": "none"}
+{"id": "K20230715-01-img-06", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "이동식 카메라로 고정 지점 비교 제외", "mode": "none"}
+{"id": "K20230715-01-img-07", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "이동식 카메라로 고정 지점 비교 제외", "mode": "none"}
+{"id": "K20230715-01-img-08", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "이동식 카메라로 고정 지점 비교 제외", "mode": "none"}
+{"id": "K20230715-01-img-09", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "이동식 카메라로 고정 지점 비교 제외", "mode": "none"}
+{"id": "K20230715-01-img-12", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-13", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-15", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-10", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-11", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-14", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-16", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230715-01-img-17", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J06-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J06-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "AC4455-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4455-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4455-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4455-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4459-02", "prev_id": "", "time": "2026-07-09 04:59:05", "prev_time": "", "delta_s": null, "site": "AC4459 · 건물과 난간", "basis": "우측 상단 CCTV 시계 직접 전사 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "AC4459-03", "prev_id": "AC4459-02", "time": "2026-07-09 05:01:31", "prev_time": "2026-07-09 04:59:05", "delta_s": 146, "site": "AC4459 · 건물과 난간", "basis": "우측 상단 CCTV 시계 직접 전사", "mode": "timestamp"}
+{"id": "AC4459-04", "prev_id": "AC4459-03", "time": "2026-07-09 05:03:58", "prev_time": "2026-07-09 05:01:31", "delta_s": 147, "site": "AC4459 · 건물과 난간", "basis": "우측 상단 CCTV 시계 직접 전사", "mode": "timestamp"}
+{"id": "AC4459_P04", "prev_id": "AC4459-04", "time": "2026-07-09 05:06:25", "prev_time": "2026-07-09 05:03:58", "delta_s": 147, "site": "AC4459 · 건물과 난간", "basis": "우측 상단 CCTV 시계 직접 전사", "mode": "timestamp"}
+{"id": "AC4462-02", "prev_id": "", "time": "2026-07-09 05:33:11", "prev_time": "", "delta_s": null, "site": "AC4462 · 보행로와 나무", "basis": "우측 상단 CCTV 시계 직접 전사 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "AC4462-03", "prev_id": "AC4462-02", "time": "2026-07-09 05:36:40", "prev_time": "2026-07-09 05:33:11", "delta_s": 209, "site": "AC4462 · 보행로와 나무", "basis": "우측 상단 CCTV 시계 직접 전사", "mode": "timestamp"}
+{"id": "AC4462-04", "prev_id": "AC4462-03", "time": "2026-07-09 05:40:08", "prev_time": "2026-07-09 05:36:40", "delta_s": 208, "site": "AC4462 · 보행로와 나무", "basis": "우측 상단 CCTV 시계 직접 전사", "mode": "timestamp"}
+{"id": "AC4462_P04", "prev_id": "AC4462-04", "time": "2026-07-09 05:43:37", "prev_time": "2026-07-09 05:40:08", "delta_s": 209, "site": "AC4462 · 보행로와 나무", "basis": "우측 상단 CCTV 시계 직접 전사", "mode": "timestamp"}
+{"id": "AC4466-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4466-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4466-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4466_P04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4885-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4885-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4885-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4885_P04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4479-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4479-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4479-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4479_P04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "J09-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J09-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB30-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB30-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA33-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA33-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250813-04-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250813-04-new-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250813-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250813-02-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250813-02-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250813-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250813-03-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA32b-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA32b-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-02-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-04-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-04-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R06-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R06-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R06-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R05-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R05-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R05-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "AC4475-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4475-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4475-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4475-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "K20250620-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250620-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250620-01-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC14-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC14-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC14-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC14-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA29-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA29-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA29-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "G01-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "G01-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "G01-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "G01-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "G01-05", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "G01-06", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "G02-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "G02-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "L01-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "L01-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "L01-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "L01-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "L01-05", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "L01-06", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "L01-07", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240920-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240920-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240920-01-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-03-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-03-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-03-img-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-03-img-05", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-03-img-06", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-03-img-07", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "GG56524_04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "GG56524_11", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA26-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA26-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA26-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "AC4470-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4470-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4470-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4470-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "NA25-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA25-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "AC4468-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4468-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4468-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4468-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4467-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4467-02", "prev_id": "", "time": "2024-07-08 15:48:56", "prev_time": "", "delta_s": null, "site": "AC4467 · 원당2교", "basis": "하단 CCTV 시계와 사진목록 시각 원표기 대조 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "AC4467-03", "prev_id": "AC4467-02", "time": "2024-07-08 15:56:26", "prev_time": "2024-07-08 15:48:56", "delta_s": 450, "site": "AC4467 · 원당2교", "basis": "하단 CCTV 시계와 사진목록 시각 원표기 대조", "mode": "timestamp"}
+{"id": "AC4467-04", "prev_id": "AC4467-03", "time": "2024-07-08 16:03:56", "prev_time": "2024-07-08 15:56:26", "delta_s": 450, "site": "AC4467 · 원당2교", "basis": "하단 CCTV 시계와 사진목록 시각 원표기 대조", "mode": "timestamp"}
+{"id": "NC12-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC12-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC12-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC12-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S07-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S07-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S07-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA23-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA23-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S05-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S05-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S04-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S04-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S04-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230810-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230810-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230810-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230810-02-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230810-02-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230810-02-img-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB24-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB24-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB24-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB24-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230718-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230718-02-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230714-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230714-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230711-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230711-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230629-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230629-03-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S03-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S03-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S03-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S03-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S03-05", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S03-06", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S03-07", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230113-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230113-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230113-01-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220906-05-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220906-05-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220809-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220809-01-new-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB21-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB21-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB21-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J13-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J13-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J13-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J12-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J12-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J12-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J12-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200907-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200907-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200903-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200903-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB20-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB20-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB20-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB20-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R07-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R07-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R02-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R02-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R02-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200803-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200803-03-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R03-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R03-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R03-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R03-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA14-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA14-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200730-04-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200730-04-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200730-04-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC02-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC02-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC02-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC02-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA13-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA13-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA13-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20190719-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20190719-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180828-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180828-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB13-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB13-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB13-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB13-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180626-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180626-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170911-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170911-02-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170911-02-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170731-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170731-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170704-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170704-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170704-01-img-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB12-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB12-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB11-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB11-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB11-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB09-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB09-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB10-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB10-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB10-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB10-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20140715-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20140715-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA11-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA11-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA11-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA11-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA11-05", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA09-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA09-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB07-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB07-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB07-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB07-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB05-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB05-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20110629-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20110629-01-new-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S01-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S01-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S01-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S01-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S01-05", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA07-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA07-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA07-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA07-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA07-05", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA07-06", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S09-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S09-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S09-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S02-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S02-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S02-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S02-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB02-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB02-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB02-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA06-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA06-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA06-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA06-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA05-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA05-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA05-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA05-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA04-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA04-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA04-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S08-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S08-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "S08-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA01-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA01-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA39-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA39-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA39-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA39-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB32-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB32-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB32-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB32-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB33-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB33-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB33-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB33-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA38-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA38-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA38-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA38-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R01-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R01-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "R01-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC19-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC19-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC19-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB37-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB37-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB37-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB38-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB38-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NB38-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA36-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA36-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA36-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA35-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA35-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NA35-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC20-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC20-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC20-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC18-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC18-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC18-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "NC18-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "BS001-20230901-01", "prev_id": "", "time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #7", "prev_time": "", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS001-20230901-02", "prev_id": "BS001-20230901-01", "time": "2023-09-01 05:00:00~2023-09-01 06:00:00 #136", "prev_time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #7", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS001-20230901-03", "prev_id": "BS001-20230901-02", "time": "2023-09-01 14:00:00~2023-09-01 15:00:00 #76", "prev_time": "2023-09-01 05:00:00~2023-09-01 06:00:00 #136", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS001-20230901-04", "prev_id": "BS001-20230901-03", "time": "2023-09-01 18:00:00~2023-09-01 19:00:00 #178", "prev_time": "2023-09-01 14:00:00~2023-09-01 15:00:00 #76", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS001-20230916-01", "prev_id": "", "time": "2023-09-16 08:00:00~2023-09-16 09:00:00 #103", "prev_time": "", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS001-20230916-02", "prev_id": "BS001-20230916-01", "time": "2023-09-16 12:00:00~2023-09-16 13:00:00 #10", "prev_time": "2023-09-16 08:00:00~2023-09-16 09:00:00 #103", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS001-20230916-03", "prev_id": "BS001-20230916-02", "time": "2023-09-16 13:00:00~2023-09-16 14:00:00 #100", "prev_time": "2023-09-16 12:00:00~2023-09-16 13:00:00 #10", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS001-20230916-04", "prev_id": "BS001-20230916-03", "time": "2023-09-16 16:00:00~2023-09-16 17:00:00 #49", "prev_time": "2023-09-16 13:00:00~2023-09-16 14:00:00 #100", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS029-20230716-01", "prev_id": "", "time": "2023-07-16 14:00:00~2023-07-16 15:00:00 #54", "prev_time": "", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS029-20230716-02", "prev_id": "BS029-20230716-01", "time": "2023-07-16 15:00:00~2023-07-16 16:00:00 #157", "prev_time": "2023-07-16 14:00:00~2023-07-16 15:00:00 #54", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS029-20230716-03", "prev_id": "BS029-20230716-02", "time": "2023-07-16 16:00:00~2023-07-16 17:00:00 #1", "prev_time": "2023-07-16 15:00:00~2023-07-16 16:00:00 #157", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS029-20230716-04", "prev_id": "BS029-20230716-03", "time": "2023-07-16 17:00:00~2023-07-16 18:00:00 #178", "prev_time": "2023-07-16 16:00:00~2023-07-16 17:00:00 #1", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS029-20230824-01", "prev_id": "", "time": "2023-08-24 03:00:00~2023-08-24 04:00:00 #79", "prev_time": "", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS029-20230824-02", "prev_id": "BS029-20230824-01", "time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #67", "prev_time": "2023-08-24 03:00:00~2023-08-24 04:00:00 #79", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS029-20230824-03", "prev_id": "BS029-20230824-02", "time": "2023-08-24 19:00:00~2023-08-24 20:00:00 #94", "prev_time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #67", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS029-20230824-04", "prev_id": "BS029-20230824-03", "time": "2023-08-24 23:00:00~2023-08-24 23:59:59 #94", "prev_time": "2023-08-24 19:00:00~2023-08-24 20:00:00 #94", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS078-20230824-01", "prev_id": "", "time": "2023-08-24 02:00:00~2023-08-24 03:00:00 #178", "prev_time": "", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS078-20230824-02", "prev_id": "BS078-20230824-01", "time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #181", "prev_time": "2023-08-24 02:00:00~2023-08-24 03:00:00 #178", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS078-20230824-03", "prev_id": "BS078-20230824-02", "time": "2023-08-24 10:00:00~2023-08-24 11:00:00 #43", "prev_time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #181", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS078-20230824-04", "prev_id": "BS078-20230824-03", "time": "2023-08-24 10:00:00~2023-08-24 11:00:00 #55", "prev_time": "2023-08-24 10:00:00~2023-08-24 11:00:00 #43", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS078-20230916-01", "prev_id": "", "time": "2023-09-16 12:00:00~2023-09-16 13:00:00 #1", "prev_time": "", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS078-20230916-02", "prev_id": "BS078-20230916-01", "time": "2023-09-16 13:00:00~2023-09-16 14:00:00 #28", "prev_time": "2023-09-16 12:00:00~2023-09-16 13:00:00 #1", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS078-20230916-03", "prev_id": "BS078-20230916-02", "time": "2023-09-16 15:00:00~2023-09-16 16:00:00 #16", "prev_time": "2023-09-16 13:00:00~2023-09-16 14:00:00 #28", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS078-20230916-04", "prev_id": "BS078-20230916-03", "time": "2023-09-16 16:00:00~2023-09-16 17:00:00 #1", "prev_time": "2023-09-16 15:00:00~2023-09-16 16:00:00 #16", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS078-20230917-01", "prev_id": "", "time": "2023-09-17 05:00:00~2023-09-17 06:00:00 #94", "prev_time": "", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS078-20230917-02", "prev_id": "BS078-20230917-01", "time": "2023-09-17 07:00:00~2023-09-17 08:00:00 #1", "prev_time": "2023-09-17 05:00:00~2023-09-17 06:00:00 #94", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS078-20230917-03", "prev_id": "BS078-20230917-02", "time": "2023-09-17 09:00:00~2023-09-17 10:00:00 #88", "prev_time": "2023-09-17 07:00:00~2023-09-17 08:00:00 #1", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS078-20230917-04", "prev_id": "BS078-20230917-03", "time": "2023-09-17 09:00:00~2023-09-17 10:00:00 #109", "prev_time": "2023-09-17 09:00:00~2023-09-17 10:00:00 #88", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS079-20230718-01", "prev_id": "", "time": "2023-07-18 09:00:00~2023-07-18 10:00:00 #48", "prev_time": "", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS079-20230718-02", "prev_id": "BS079-20230718-01", "time": "2023-07-18 13:00:00~2023-07-18 14:00:00 #30", "prev_time": "2023-07-18 09:00:00~2023-07-18 10:00:00 #48", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230718-03", "prev_id": "BS079-20230718-02", "time": "2023-07-18 17:00:00~2023-07-18 18:00:00 #90", "prev_time": "2023-07-18 13:00:00~2023-07-18 14:00:00 #30", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230718-04", "prev_id": "BS079-20230718-03", "time": "2023-07-18 20:00:00~2023-07-18 21:00:00 #175", "prev_time": "2023-07-18 17:00:00~2023-07-18 18:00:00 #90", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230824-01", "prev_id": "", "time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #181", "prev_time": "", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS079-20230824-02", "prev_id": "BS079-20230824-01", "time": "2023-08-24 10:00:00~2023-08-24 11:00:00 #1", "prev_time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #181", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230824-03", "prev_id": "BS079-20230824-02", "time": "2023-08-24 10:00:00~2023-08-24 11:00:00 #82", "prev_time": "2023-08-24 10:00:00~2023-08-24 11:00:00 #1", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS079-20230824-04", "prev_id": "BS079-20230824-03", "time": "2023-08-24 18:00:00~2023-08-24 19:00:00 #22", "prev_time": "2023-08-24 10:00:00~2023-08-24 11:00:00 #82", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230901-01", "prev_id": "", "time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #172", "prev_time": "", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS079-20230901-02", "prev_id": "BS079-20230901-01", "time": "2023-09-01 01:00:00~2023-09-01 02:00:00 #55", "prev_time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #172", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230901-03", "prev_id": "BS079-20230901-02", "time": "2023-09-01 04:00:00~2023-09-01 05:00:00 #76", "prev_time": "2023-09-01 01:00:00~2023-09-01 02:00:00 #55", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230901-04", "prev_id": "BS079-20230901-03", "time": "2023-09-01 06:00:00~2023-09-01 07:00:00 #76", "prev_time": "2023-09-01 04:00:00~2023-09-01 05:00:00 #76", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230917-01", "prev_id": "", "time": "2023-09-17 06:00:00~2023-09-17 07:00:00 #178", "prev_time": "", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS079-20230917-02", "prev_id": "BS079-20230917-01", "time": "2023-09-17 08:00:00~2023-09-17 09:00:00 #70", "prev_time": "2023-09-17 06:00:00~2023-09-17 07:00:00 #178", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230917-03", "prev_id": "BS079-20230917-02", "time": "2023-09-17 10:00:00~2023-09-17 11:00:00 #22", "prev_time": "2023-09-17 08:00:00~2023-09-17 09:00:00 #70", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS079-20230917-04", "prev_id": "BS079-20230917-03", "time": "2023-09-17 11:00:00~2023-09-17 12:00:00 #94", "prev_time": "2023-09-17 10:00:00~2023-09-17 11:00:00 #22", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS081-20230824-01", "prev_id": "", "time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #70", "prev_time": "", "delta_s": null, "site": "부산 71793 · 81 · 동래구_동래2호교_고정", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS081-20230824-02", "prev_id": "BS081-20230824-01", "time": "2023-08-24 08:00:00~2023-08-24 09:00:00 #46", "prev_time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #70", "delta_s": null, "site": "부산 71793 · 81 · 동래구_동래2호교_고정", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS081-20230824-03", "prev_id": "BS081-20230824-02", "time": "2023-08-24 18:00:00~2023-08-24 19:00:00 #172", "prev_time": "2023-08-24 08:00:00~2023-08-24 09:00:00 #46", "delta_s": null, "site": "부산 71793 · 81 · 동래구_동래2호교_고정", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS081-20230824-04", "prev_id": "BS081-20230824-03", "time": "2023-08-24 20:00:00~2023-08-24 21:00:00 #94", "prev_time": "2023-08-24 18:00:00~2023-08-24 19:00:00 #172", "delta_s": null, "site": "부산 71793 · 81 · 동래구_동래2호교_고정", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS085-20230824-01", "prev_id": "", "time": "2023-08-24 03:00:00~2023-08-24 04:00:00 #46", "prev_time": "", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS085-20230824-02", "prev_id": "BS085-20230824-01", "time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #88", "prev_time": "2023-08-24 03:00:00~2023-08-24 04:00:00 #46", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS085-20230824-03", "prev_id": "BS085-20230824-02", "time": "2023-08-24 05:00:00~2023-08-24 06:00:00 #64", "prev_time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #88", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS085-20230824-04", "prev_id": "BS085-20230824-03", "time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #10", "prev_time": "2023-08-24 05:00:00~2023-08-24 06:00:00 #64", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS085-20230901-01", "prev_id": "", "time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #58", "prev_time": "", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS085-20230901-02", "prev_id": "BS085-20230901-01", "time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #175", "prev_time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #58", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS085-20230901-03", "prev_id": "BS085-20230901-02", "time": "2023-09-01 16:00:00~2023-09-01 17:00:00 #31", "prev_time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #175", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS085-20230901-04", "prev_id": "BS085-20230901-03", "time": "2023-09-01 20:00:00~2023-09-01 21:00:00 #34", "prev_time": "2023-09-01 16:00:00~2023-09-01 17:00:00 #31", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS086-20230824-01", "prev_id": "", "time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #7", "prev_time": "", "delta_s": null, "site": "부산 71793 · 86 · 동래구_세병교(영상수위_1)_고1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS086-20230824-02", "prev_id": "BS086-20230824-01", "time": "2023-08-24 07:00:00~2023-08-24 08:00:00 #169", "prev_time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #7", "delta_s": null, "site": "부산 71793 · 86 · 동래구_세병교(영상수위_1)_고1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS086-20230824-03", "prev_id": "BS086-20230824-02", "time": "2023-08-24 08:00:00~2023-08-24 09:00:00 #46", "prev_time": "2023-08-24 07:00:00~2023-08-24 08:00:00 #169", "delta_s": null, "site": "부산 71793 · 86 · 동래구_세병교(영상수위_1)_고1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS086-20230824-04", "prev_id": "BS086-20230824-03", "time": "2023-08-24 10:00:00~2023-08-24 11:00:00 #1", "prev_time": "2023-08-24 08:00:00~2023-08-24 09:00:00 #46", "delta_s": null, "site": "부산 71793 · 86 · 동래구_세병교(영상수위_1)_고1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230824-01", "prev_id": "", "time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #58", "prev_time": "", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS087-20230824-02", "prev_id": "BS087-20230824-01", "time": "2023-08-24 03:00:00~2023-08-24 04:00:00 #46", "prev_time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #58", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230824-03", "prev_id": "BS087-20230824-02", "time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #88", "prev_time": "2023-08-24 03:00:00~2023-08-24 04:00:00 #46", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230824-04", "prev_id": "BS087-20230824-03", "time": "2023-08-24 17:00:00~2023-08-24 18:00:00 #148", "prev_time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #88", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230901-01", "prev_id": "", "time": "2023-09-01 14:00:00~2023-09-01 15:00:00 #136", "prev_time": "", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS087-20230901-02", "prev_id": "BS087-20230901-01", "time": "2023-09-01 17:00:00~2023-09-01 18:00:00 #37", "prev_time": "2023-09-01 14:00:00~2023-09-01 15:00:00 #136", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230901-03", "prev_id": "BS087-20230901-02", "time": "2023-09-01 18:00:00~2023-09-01 19:00:00 #127", "prev_time": "2023-09-01 17:00:00~2023-09-01 18:00:00 #37", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230901-04", "prev_id": "BS087-20230901-03", "time": "2023-09-01 20:00:00~2023-09-01 21:00:00 #121", "prev_time": "2023-09-01 18:00:00~2023-09-01 19:00:00 #127", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230916-01", "prev_id": "", "time": "2023-09-16 08:00:00~2023-09-16 09:00:00 #22", "prev_time": "", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS087-20230916-02", "prev_id": "BS087-20230916-01", "time": "2023-09-16 08:00:00~2023-09-16 09:00:00 #70", "prev_time": "2023-09-16 08:00:00~2023-09-16 09:00:00 #22", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS087-20230916-03", "prev_id": "BS087-20230916-02", "time": "2023-09-16 09:00:00~2023-09-16 10:00:00 #52", "prev_time": "2023-09-16 08:00:00~2023-09-16 09:00:00 #70", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230916-04", "prev_id": "BS087-20230916-03", "time": "2023-09-16 09:00:00~2023-09-16 10:00:00 #163", "prev_time": "2023-09-16 09:00:00~2023-09-16 10:00:00 #52", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS088-20230718-01", "prev_id": "", "time": "2023-07-18 13:00:00~2023-07-18 14:00:00 #29", "prev_time": "", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS088-20230718-02", "prev_id": "BS088-20230718-01", "time": "2023-07-18 14:00:00~2023-07-18 15:00:00 #169", "prev_time": "2023-07-18 13:00:00~2023-07-18 14:00:00 #29", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS088-20230718-03", "prev_id": "BS088-20230718-02", "time": "2023-07-18 17:00:00~2023-07-18 18:00:00 #128", "prev_time": "2023-07-18 14:00:00~2023-07-18 15:00:00 #169", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS088-20230718-04", "prev_id": "BS088-20230718-03", "time": "2023-07-18 18:00:00~2023-07-18 19:00:00 #72", "prev_time": "2023-07-18 17:00:00~2023-07-18 18:00:00 #128", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS088-20230824-01", "prev_id": "", "time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #58", "prev_time": "", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS088-20230824-02", "prev_id": "BS088-20230824-01", "time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #7", "prev_time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #58", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS088-20230824-03", "prev_id": "BS088-20230824-02", "time": "2023-08-24 07:00:00~2023-08-24 08:00:00 #163", "prev_time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #7", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS088-20230824-04", "prev_id": "BS088-20230824-03", "time": "2023-08-24 09:00:00~2023-08-24 10:00:00 #94", "prev_time": "2023-08-24 07:00:00~2023-08-24 08:00:00 #163", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS092-20230824-01", "prev_id": "", "time": "2023-08-24 01:00:00~2023-08-24 02:00:00 #91", "prev_time": "", "delta_s": null, "site": "부산 71793 · 92 · 동래구_연안교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS092-20230824-02", "prev_id": "BS092-20230824-01", "time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #4", "prev_time": "2023-08-24 01:00:00~2023-08-24 02:00:00 #91", "delta_s": null, "site": "부산 71793 · 92 · 동래구_연안교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS092-20230824-03", "prev_id": "BS092-20230824-02", "time": "2023-08-24 08:00:00~2023-08-24 09:00:00 #130", "prev_time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #4", "delta_s": null, "site": "부산 71793 · 92 · 동래구_연안교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS092-20230824-04", "prev_id": "BS092-20230824-03", "time": "2023-08-24 18:00:00~2023-08-24 19:00:00 #166", "prev_time": "2023-08-24 08:00:00~2023-08-24 09:00:00 #130", "delta_s": null, "site": "부산 71793 · 92 · 동래구_연안교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS093-20230819-01", "prev_id": "", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #4", "prev_time": "", "delta_s": null, "site": "부산 71793 · 93 · 동래구_연안교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS093-20230819-02", "prev_id": "BS093-20230819-01", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #11", "prev_time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #4", "delta_s": null, "site": "부산 71793 · 93 · 동래구_연안교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS093-20230819-03", "prev_id": "BS093-20230819-02", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #33", "prev_time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #11", "delta_s": null, "site": "부산 71793 · 93 · 동래구_연안교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS093-20230819-04", "prev_id": "BS093-20230819-03", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #53", "prev_time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #33", "delta_s": null, "site": "부산 71793 · 93 · 동래구_연안교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS094-20230824-01", "prev_id": "", "time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #67", "prev_time": "", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS094-20230824-02", "prev_id": "BS094-20230824-01", "time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #73", "prev_time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #67", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS094-20230824-03", "prev_id": "BS094-20230824-02", "time": "2023-08-24 08:00:00~2023-08-24 09:00:00 #19", "prev_time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #73", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS094-20230824-04", "prev_id": "BS094-20230824-03", "time": "2023-08-24 15:00:00~2023-08-24 16:00:00 #82", "prev_time": "2023-08-24 08:00:00~2023-08-24 09:00:00 #19", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS094-20230916-01", "prev_id": "", "time": "2023-09-16 09:00:00~2023-09-16 10:00:00 #175", "prev_time": "", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS094-20230916-02", "prev_id": "BS094-20230916-01", "time": "2023-09-16 10:00:00~2023-09-16 11:00:00 #145", "prev_time": "2023-09-16 09:00:00~2023-09-16 10:00:00 #175", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS094-20230916-03", "prev_id": "BS094-20230916-02", "time": "2023-09-16 11:00:00~2023-09-16 12:00:00 #49", "prev_time": "2023-09-16 10:00:00~2023-09-16 11:00:00 #145", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS094-20230916-04", "prev_id": "BS094-20230916-03", "time": "2023-09-16 16:00:00~2023-09-16 17:00:00 #181", "prev_time": "2023-09-16 11:00:00~2023-09-16 12:00:00 #49", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS094-20230917-01", "prev_id": "", "time": "2023-09-17 04:00:00~2023-09-17 05:00:00 #133", "prev_time": "", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS094-20230917-02", "prev_id": "BS094-20230917-01", "time": "2023-09-17 07:00:00~2023-09-17 08:00:00 #136", "prev_time": "2023-09-17 04:00:00~2023-09-17 05:00:00 #133", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS094-20230917-03", "prev_id": "BS094-20230917-02", "time": "2023-09-17 09:00:00~2023-09-17 10:00:00 #1", "prev_time": "2023-09-17 07:00:00~2023-09-17 08:00:00 #136", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS094-20230917-04", "prev_id": "BS094-20230917-03", "time": "2023-09-17 11:00:00~2023-09-17 12:00:00 #40", "prev_time": "2023-09-17 09:00:00~2023-09-17 10:00:00 #1", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS097-20230824-01", "prev_id": "", "time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #97", "prev_time": "", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS097-20230824-02", "prev_id": "BS097-20230824-01", "time": "2023-08-24 03:00:00~2023-08-24 04:00:00 #34", "prev_time": "2023-08-24 00:00:00~2023-08-24 01:00:00 #97", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS097-20230824-03", "prev_id": "BS097-20230824-02", "time": "2023-08-24 05:00:00~2023-08-24 06:00:00 #172", "prev_time": "2023-08-24 03:00:00~2023-08-24 04:00:00 #34", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS097-20230824-04", "prev_id": "BS097-20230824-03", "time": "2023-08-24 07:00:00~2023-08-24 08:00:00 #76", "prev_time": "2023-08-24 05:00:00~2023-08-24 06:00:00 #172", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS097-20230916-01", "prev_id": "", "time": "2023-09-16 09:00:00~2023-09-16 10:00:00 #181", "prev_time": "", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS097-20230916-02", "prev_id": "BS097-20230916-01", "time": "2023-09-16 11:00:00~2023-09-16 12:00:00 #19", "prev_time": "2023-09-16 09:00:00~2023-09-16 10:00:00 #181", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS097-20230916-03", "prev_id": "BS097-20230916-02", "time": "2023-09-16 12:00:00~2023-09-16 13:00:00 #136", "prev_time": "2023-09-16 11:00:00~2023-09-16 12:00:00 #19", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS097-20230916-04", "prev_id": "BS097-20230916-03", "time": "2023-09-16 13:00:00~2023-09-16 14:00:00 #10", "prev_time": "2023-09-16 12:00:00~2023-09-16 13:00:00 #136", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS098-20230824-01", "prev_id": "", "time": "2023-08-24 02:00:00~2023-08-24 03:00:00 #178", "prev_time": "", "delta_s": null, "site": "부산 71793 · 98 · 부산진구_성서교_수위관측", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS098-20230824-02", "prev_id": "BS098-20230824-01", "time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #85", "prev_time": "2023-08-24 02:00:00~2023-08-24 03:00:00 #178", "delta_s": null, "site": "부산 71793 · 98 · 부산진구_성서교_수위관측", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS098-20230824-03", "prev_id": "BS098-20230824-02", "time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #7", "prev_time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #85", "delta_s": null, "site": "부산 71793 · 98 · 부산진구_성서교_수위관측", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS098-20230824-04", "prev_id": "BS098-20230824-03", "time": "2023-08-24 09:00:00~2023-08-24 10:00:00 #106", "prev_time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #7", "delta_s": null, "site": "부산 71793 · 98 · 부산진구_성서교_수위관측", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS112-20230824-01", "prev_id": "", "time": "2023-08-24 02:00:00~2023-08-24 03:00:00 #163", "prev_time": "", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS112-20230824-02", "prev_id": "BS112-20230824-01", "time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #1", "prev_time": "2023-08-24 02:00:00~2023-08-24 03:00:00 #163", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS112-20230824-03", "prev_id": "BS112-20230824-02", "time": "2023-08-24 07:00:00~2023-08-24 08:00:00 #97", "prev_time": "2023-08-24 06:00:00~2023-08-24 07:00:00 #1", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS112-20230824-04", "prev_id": "BS112-20230824-03", "time": "2023-08-24 16:00:00~2023-08-24 17:00:00 #94", "prev_time": "2023-08-24 07:00:00~2023-08-24 08:00:00 #97", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS112-20230901-01", "prev_id": "", "time": "2023-09-01 06:00:00~2023-09-01 07:00:00 #70", "prev_time": "", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS112-20230901-02", "prev_id": "BS112-20230901-01", "time": "2023-09-01 14:00:00~2023-09-01 15:00:00 #43", "prev_time": "2023-09-01 06:00:00~2023-09-01 07:00:00 #70", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS112-20230901-03", "prev_id": "BS112-20230901-02", "time": "2023-09-01 17:00:00~2023-09-01 18:00:00 #97", "prev_time": "2023-09-01 14:00:00~2023-09-01 15:00:00 #43", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS112-20230901-04", "prev_id": "BS112-20230901-03", "time": "2023-09-01 19:00:00~2023-09-01 20:00:00 #133", "prev_time": "2023-09-01 17:00:00~2023-09-01 18:00:00 #97", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "J10-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "AC4458-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4458-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4458-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4458_P04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "K20260831-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "AC4456-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4456-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4456-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "K20260722-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20260717-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20260708-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J08-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J07-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J05-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J04-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J04-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J03-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J03-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "AC4463-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4463-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4463-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4463_P04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4858-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4858-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4858-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4858-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC8274-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC8274-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC8274-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC8274-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4461-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4461-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4461-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4461-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4482-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4482-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4482-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4505-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4505-03", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4505-04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4482_P04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "AC4505_P04", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "검증된 화면 시각 없음. 포털 자료일과 미리보기 순번 제외", "mode": "none"}
+{"id": "J02-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250813-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250713-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K01-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K01-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "J01-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "L02-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "L02-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240921-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240806-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-05-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240718-04-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240717-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240710-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240710-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240702-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240702-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240629-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240505-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240505-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20231211-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230810-04-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230810-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230723-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230718-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230716-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230714-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230704-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230628-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220906-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220906-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220811-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220809-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220808-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220630-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20211108-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20210901-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20210824-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20210808-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20210706-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200811-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200809-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200808-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200808-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200806-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200806-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200803-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200803-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200803-04-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200803-05-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200801-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200730-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200730-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200730-05-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200729-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200713-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200710-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200127-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20191002-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20190720-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20190719-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20190711-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180828-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180701-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180701-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180315-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170911-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170824-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170716-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170716-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170716-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170716-04-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170626-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20161005-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20160701-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20160407-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20150723-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20141021-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20140825-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20120917-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20120815-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20120713-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20110727-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20090716-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "SW001", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW011", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW056", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW085", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW002", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW031", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW003", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW030", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW004", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW072", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW005", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW006", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW007", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW008", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW009", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW010", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW012", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW048", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW049", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW013", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW014", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW015", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW016", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW017", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW018", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW019", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW020", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW021", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW022", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW023", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW024", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW025", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW026", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW027", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW028", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW029", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW077", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW078", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW032", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW033", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW034", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW035", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW036", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW037", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW038", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW039", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW040", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW041", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW042", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW043", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW044", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW045", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW046", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW047", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW050", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW051", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW057", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW052", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW053", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW054", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW055", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW058", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW059", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW060", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW079", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW080", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW081", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW061", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW062", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW063", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW064", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW065", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW066", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW067", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW068", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW069", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW070", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW071", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW073", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW074", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW075", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW076", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW082", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW083", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "SW084", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "별도 영상의 대표 사진으로 영상 간 촬영 순서 미확인", "mode": "none"}
+{"id": "K20261113-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250813-05-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250719-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-06-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-06-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-05-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-07-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-08-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250717-09-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20250714-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240921-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20240708-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230823-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230823-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20230807-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220906-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220906-04-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220811-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20220810-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20210707-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20210518-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20210518-01-img-02", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200907-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200903-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200723-04-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200713-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20200713-03-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180827-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20180701-02-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170723-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20170716-05-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20140821-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20130715-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20110710-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20110626-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "K20040819-01-img-01", "prev_id": "", "time": "", "prev_time": "", "delta_s": null, "site": "", "basis": "고정 지점과 개별 사진의 선후 관계를 함께 입증할 근거 부족", "mode": "none"}
+{"id": "BS001-20230824-01", "prev_id": "", "time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #19", "prev_time": "", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS001-20230824-02", "prev_id": "BS001-20230824-01", "time": "2023-08-24 14:00:00~2023-08-24 15:00:00 #136", "prev_time": "2023-08-24 04:00:00~2023-08-24 05:00:00 #19", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS001-20230829-01", "prev_id": "", "time": "2023-08-29 03:00:00~2023-08-29 04:00:00 #31", "prev_time": "", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS001-20230829-02", "prev_id": "BS001-20230829-01", "time": "2023-08-29 06:00:00~2023-08-29 07:00:00 #94", "prev_time": "2023-08-29 03:00:00~2023-08-29 04:00:00 #31", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS001-20230831-01", "prev_id": "", "time": "2023-08-31 03:00:00~2023-08-31 04:00:00 #46", "prev_time": "", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS001-20230831-02", "prev_id": "BS001-20230831-01", "time": "2023-08-31 04:00:00~2023-08-31 05:00:00 #148", "prev_time": "2023-08-31 03:00:00~2023-08-31 04:00:00 #46", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS001-20230902-01", "prev_id": "", "time": "2023-09-02 04:00:00~2023-09-02 05:00:00 #127", "prev_time": "", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS001-20230902-02", "prev_id": "BS001-20230902-01", "time": "2023-09-02 16:00:00~2023-09-02 17:00:00 #19", "prev_time": "2023-09-02 04:00:00~2023-09-02 05:00:00 #127", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS001-20230917-01", "prev_id": "", "time": "2023-09-17 04:00:00~2023-09-17 05:00:00 #67", "prev_time": "", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS001-20230917-02", "prev_id": "BS001-20230917-01", "time": "2023-09-17 07:00:00~2023-09-17 08:00:00 #130", "prev_time": "2023-09-17 04:00:00~2023-09-17 05:00:00 #67", "delta_s": null, "site": "부산 71793 · 1 · 정보화지하차도 인근", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS029-20230819-01", "prev_id": "", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #5", "prev_time": "", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS029-20230819-02", "prev_id": "BS029-20230819-01", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #52", "prev_time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #5", "delta_s": null, "site": "부산 71793 · 29 · 금정구_수영강재난감시1", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS078-20230819-01", "prev_id": "", "time": "2023-08-19 02:00:00~2023-08-19 03:00:00 #1", "prev_time": "", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS078-20230819-02", "prev_id": "BS078-20230819-01", "time": "2023-08-19 02:00:00~2023-08-19 03:00:00 #53", "prev_time": "2023-08-19 02:00:00~2023-08-19 03:00:00 #1", "delta_s": null, "site": "부산 71793 · 78 · 동구_초량_제1지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS079-20230819-01", "prev_id": "", "time": "2023-08-19 02:00:00~2023-08-19 03:00:00 #5", "prev_time": "", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS079-20230819-02", "prev_id": "BS079-20230819-01", "time": "2023-08-19 02:00:00~2023-08-19 03:00:00 #57", "prev_time": "2023-08-19 02:00:00~2023-08-19 03:00:00 #5", "delta_s": null, "site": "부산 71793 · 79 · 동구_초량_제2지하차도", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS081-20230819-01", "prev_id": "", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #10", "prev_time": "", "delta_s": null, "site": "부산 71793 · 81 · 동래구_동래2호교_고정", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS081-20230819-02", "prev_id": "BS081-20230819-01", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #58", "prev_time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #10", "delta_s": null, "site": "부산 71793 · 81 · 동래구_동래2호교_고정", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS085-20230819-01", "prev_id": "", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #7", "prev_time": "", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS085-20230819-02", "prev_id": "BS085-20230819-01", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #59", "prev_time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #7", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS085-20230902-01", "prev_id": "", "time": "2023-09-02 01:00:00~2023-09-02 02:00:00 #109", "prev_time": "", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS085-20230902-02", "prev_id": "BS085-20230902-01", "time": "2023-09-02 18:00:00~2023-09-02 19:00:00 #64", "prev_time": "2023-09-02 01:00:00~2023-09-02 02:00:00 #109", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS085-20230916-01", "prev_id": "", "time": "2023-09-16 08:00:00~2023-09-16 09:00:00 #4", "prev_time": "", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS085-20230916-02", "prev_id": "BS085-20230916-01", "time": "2023-09-16 10:00:00~2023-09-16 11:00:00 #133", "prev_time": "2023-09-16 08:00:00~2023-09-16 09:00:00 #4", "delta_s": null, "site": "부산 71793 · 85 · 동래구_삼환맨션_앞", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230902-01", "prev_id": "", "time": "2023-09-02 00:00:00~2023-09-02 01:00:00 #97", "prev_time": "", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS087-20230902-02", "prev_id": "BS087-20230902-01", "time": "2023-09-02 14:00:00~2023-09-02 15:00:00 #136", "prev_time": "2023-09-02 00:00:00~2023-09-02 01:00:00 #97", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS087-20230917-01", "prev_id": "", "time": "2023-09-17 04:00:00~2023-09-17 05:00:00 #97", "prev_time": "", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS087-20230917-02", "prev_id": "BS087-20230917-01", "time": "2023-09-17 05:00:00~2023-09-17 06:00:00 #154", "prev_time": "2023-09-17 04:00:00~2023-09-17 05:00:00 #97", "delta_s": null, "site": "부산 71793 · 87 · 동래구_세병교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS088-20230819-01", "prev_id": "", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #35", "prev_time": "", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS088-20230819-02", "prev_id": "BS088-20230819-01", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #60", "prev_time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #35", "delta_s": null, "site": "부산 71793 · 88 · 동래구_세병교_하류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS092-20230819-01", "prev_id": "", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #6", "prev_time": "", "delta_s": null, "site": "부산 71793 · 92 · 동래구_연안교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS092-20230819-02", "prev_id": "BS092-20230819-01", "time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #56", "prev_time": "2023-08-19 18:00:01~2023-08-19 19:00:01 #6", "delta_s": null, "site": "부산 71793 · 92 · 동래구_연안교_상류방향", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS094-20230819-01", "prev_id": "", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #11", "prev_time": "", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS094-20230819-02", "prev_id": "BS094-20230819-01", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #59", "prev_time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #11", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS094-20230901-01", "prev_id": "", "time": "2023-09-01 02:00:00~2023-09-01 03:00:00 #28", "prev_time": "", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS094-20230901-02", "prev_id": "BS094-20230901-01", "time": "2023-09-01 18:00:00~2023-09-01 19:00:00 #64", "prev_time": "2023-09-01 02:00:00~2023-09-01 03:00:00 #28", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS094-20230902-01", "prev_id": "", "time": "2023-09-02 04:00:00~2023-09-02 05:00:00 #109", "prev_time": "", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS094-20230902-02", "prev_id": "BS094-20230902-01", "time": "2023-09-02 18:00:00~2023-09-02 19:00:00 #85", "prev_time": "2023-09-02 04:00:00~2023-09-02 05:00:00 #109", "delta_s": null, "site": "부산 71793 · 94 · 동래구_온천교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS097-20230819-01", "prev_id": "", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #13", "prev_time": "", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS097-20230819-02", "prev_id": "BS097-20230819-01", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #53", "prev_time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #13", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS097-20230901-01", "prev_id": "", "time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #148", "prev_time": "", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS097-20230901-02", "prev_id": "BS097-20230901-01", "time": "2023-09-01 18:00:00~2023-09-01 19:00:00 #82", "prev_time": "2023-09-01 00:00:00~2023-09-01 01:00:00 #148", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS097-20230902-01", "prev_id": "", "time": "2023-09-02 04:00:00~2023-09-02 05:00:00 #31", "prev_time": "", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS097-20230902-02", "prev_id": "BS097-20230902-01", "time": "2023-09-02 18:00:00~2023-09-02 19:00:00 #160", "prev_time": "2023-09-02 04:00:00~2023-09-02 05:00:00 #31", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS097-20230917-01", "prev_id": "", "time": "2023-09-17 04:00:00~2023-09-17 05:00:00 #94", "prev_time": "", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS097-20230917-02", "prev_id": "BS097-20230917-01", "time": "2023-09-17 07:00:00~2023-09-17 08:00:00 #64", "prev_time": "2023-09-17 04:00:00~2023-09-17 05:00:00 #94", "delta_s": null, "site": "부산 71793 · 97 · 부산진구_성서교(신)", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
+{"id": "BS098-20230818-01", "prev_id": "", "time": "2023-08-18 18:00:00~2023-08-18 19:00:00 #20", "prev_time": "", "delta_s": null, "site": "부산 71793 · 98 · 부산진구_성서교_수위관측", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS098-20230818-02", "prev_id": "BS098-20230818-01", "time": "2023-08-18 18:00:00~2023-08-18 19:00:00 #52", "prev_time": "2023-08-18 18:00:00~2023-08-18 19:00:00 #20", "delta_s": null, "site": "부산 71793 · 98 · 부산진구_성서교_수위관측", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS112-20230819-01", "prev_id": "", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #9", "prev_time": "", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS112-20230819-02", "prev_id": "BS112-20230819-01", "time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #46", "prev_time": "2023-08-19 18:00:00~2023-08-19 19:00:00 #9", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 녹화 구간의 원본 순번 증가", "mode": "sequence"}
+{"id": "BS112-20230902-01", "prev_id": "", "time": "2023-09-02 00:00:00~2023-09-02 01:00:00 #16", "prev_time": "", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 같은 묶음의 첫 확인 사진", "mode": "none"}
+{"id": "BS112-20230902-02", "prev_id": "BS112-20230902-01", "time": "2023-09-02 01:00:00~2023-09-02 02:00:00 #121", "prev_time": "2023-09-02 00:00:00~2023-09-02 01:00:00 #16", "delta_s": null, "site": "부산 71793 · 112 · 사상구_학장교", "basis": "부산 71793 원자료 식별자의 녹화 구간과 원본 구간 순번 · 서로 겹치지 않는 녹화 구간", "mode": "sequence"}
