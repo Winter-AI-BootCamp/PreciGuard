@@ -26,6 +26,7 @@ LLM 호출은 generate 한 번뿐이다 (검색 문장·상황 설명은 situati
   generate가 실패해도 finalize로 가서 사례 3건은 보여준다 (추천 자리에 오류 문장).
 RAG 단계 오류는 error(관측 실패 전용)가 아니라 rag_error에 남긴다.
 평가(scripts/evaluate.py)는 build_guide_graph로 이 부분만 실행한다.
+대시보드의 '다시 보기'는 build_video_graph로 watch_video부터 다시 실행한다.
 
 watch_video: 영상(CCTV)을 0.5초 간격·동시 4개로 NPU에 보내 차오르는 높이를 추정한다.
   판정 한 장마다 스트림(custom)으로 진행 상황을 내보낸다: app.stream(..., stream_mode=["custom", "values"])
@@ -36,24 +37,17 @@ estimate_depth: 비·진눈깨비는 폭우 사진, 눈은 폭설 사진을 무�
 사진 판정을 쓸 수 없으면(사진 없음, NPU 오류, 신뢰도 낮음) 기상청 기준표로 대신 판정한다.
 
 이 모듈은 그래프를 만들기만 한다. 주기 실행(정시·간격 측정 반복)은 monitor.WeatherMonitor
-(scripts/weather_monitor.py)가 하고, 경고가 이어지면 측정마다 조치 안내를 다시 만든다.
+(scripts/weather_monitor.py)가 하고, 경고가 이어지면 측정마다 조치 안내를 다시 만든다 (메일은 다시 보내지 않음).
 """
 
 from __future__ import annotations
 
-from datetime import datetime
 from typing import Any, Callable, Iterator, Mapping
 
 from langgraph.graph import END, START, StateGraph
 
 from . import tracing
-from .clients import ChatClient, EmbeddingClient
-from .config import Settings, WeatherSettings, load_settings, load_weather_settings
-from .ingest import Retriever, get_collection
-from .nodes import RAGNodes
-from .state import WeatherGraphState, initial_weather_state
-from .weather import KmaClient
-from .weather_nodes import WeatherNodes
+from .state import WeatherGraphState
 
 # 노드 이름
 GET_WEATHER = "get_weather"
@@ -160,8 +154,6 @@ def build_weather_graph(weather_nodes: Any, rag_nodes: Any | None = None):
     g.add_node(ESTIMATE, weather_nodes.estimate_depth)
     g.add_node(SCHEDULE, weather_nodes.schedule)
     g.add_node(ALERT, weather_nodes.alert)
-    g.add_node(WATCH, weather_nodes.watch_video)
-    g.add_node(DESCRIBE, weather_nodes.describe_scene)
 
     g.add_edge(START, GET_WEATHER)
     g.add_conditional_edges(
@@ -172,15 +164,34 @@ def build_weather_graph(weather_nodes: Any, rag_nodes: Any | None = None):
     g.add_conditional_edges(ESTIMATE, route_after_estimate, [ALERT, SCHEDULE])
     g.add_edge(SCHEDULE, END)
     g.add_edge(ALERT, WATCH)
+    _add_video_nodes(g, weather_nodes, rag_nodes)
+    return g.compile()
 
+
+def _add_video_nodes(g: StateGraph, weather_nodes: Any, rag_nodes: Any | None) -> None:
+    """경고 뒤 단계 (watch_video부터): 영상 감시 → 상황 보고 → (RAG 노드가 있으면) 사례 기반 조치 추천.
+
+    들어오는 선(alert → watch_video 또는 START → watch_video)은 호출하는 쪽이 잇는다.
+    """
+    g.add_node(WATCH, weather_nodes.watch_video)
+    g.add_node(DESCRIBE, weather_nodes.describe_scene)
     if rag_nodes is None:
         g.add_conditional_edges(WATCH, route_after_watch, [DESCRIBE, END])
         g.add_edge(DESCRIBE, END)
-        return g.compile()
-
+        return
     _add_guide_nodes(g, weather_nodes, rag_nodes)
     g.add_conditional_edges(WATCH, route_after_watch_with_rag, [DESCRIBE, RETRIEVE])
     g.add_edge(DESCRIBE, RETRIEVE)
+
+
+def build_video_graph(weather_nodes: Any, rag_nodes: Any | None = None):
+    """대시보드 '다시 보기': 경고가 난 State로 watch_video부터 다시 실행한다 (START → watch_video → ...).
+
+    날씨 조회·판정·사진 판정·경고는 다시 하지 않는다. 노드·분기는 build_weather_graph와 같은 코드(_add_video_nodes).
+    """
+    g = StateGraph(WeatherGraphState)
+    _add_video_nodes(g, weather_nodes, rag_nodes)
+    g.add_edge(START, WATCH)
     return g.compile()
 
 
@@ -194,21 +205,6 @@ def build_guide_graph(weather_nodes: Any, rag_nodes: Any):
     _add_guide_nodes(g, weather_nodes, rag_nodes)
     g.add_edge(START, RETRIEVE)
     return g.compile()
-
-
-def build_default_weather_graph(
-    settings: Settings | None = None, weather_settings: WeatherSettings | None = None
-):
-    """실제 기상청·RNGD(NPU) 채팅·임베딩 클라이언트와 Chroma 사례 검색기(flood_cases)를 연결한 그래프.
-
-    스크립트들은 이 함수 대신 build_weather_graph를 직접 조립해 쓴다 (NPU·검색 없이 돌리는 경우 때문).
-    """
-    settings = settings or load_settings()
-    weather_settings = weather_settings or load_weather_settings()
-    chat = ChatClient(settings)
-    weather_nodes = WeatherNodes(KmaClient(weather_settings), chat, settings, weather_settings)
-    retriever = Retriever(EmbeddingClient(settings), get_collection(), top_k=settings.top_k)
-    return build_weather_graph(weather_nodes, RAGNodes(chat, retriever, settings))
 
 
 # ---------------------------------------------------------------------------
@@ -270,8 +266,3 @@ def invoke_traced(app: Any, state: dict[str, Any], *, trace_name: str = WEATHER_
             return final
         finally:
             root.update(input=trace_input(final), output=trace_output(final))
-
-
-def run_weather_check(app: Any, now: datetime | None = None) -> dict[str, Any]:
-    """측정 1회. 최종 State(next_check_at, alert, level 등)를 돌려준다."""
-    return invoke_traced(app, initial_weather_state(now or datetime.now()))

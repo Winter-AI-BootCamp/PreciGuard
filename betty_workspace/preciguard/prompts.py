@@ -66,7 +66,7 @@ def build_guide_messages(situation: str, docs: Sequence[Any]) -> list[dict[str, 
 
 
 # ---------------------------------------------------------------------------
-# ② 사진 → 쌓인 물·눈 깊이 추정 (reasoning 끔, JSON 출력)
+# ② 사진·영상 프레임 → 쌓인 물·눈 깊이 추정 (estimate_depth·watch_video, reasoning 끔, JSON 출력)
 # ---------------------------------------------------------------------------
 
 DEPTH_SYSTEM = """\

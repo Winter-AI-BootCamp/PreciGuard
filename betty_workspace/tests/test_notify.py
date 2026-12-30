@@ -196,6 +196,19 @@ def test_alert_result_mail_has_scene_cases_recommendation_and_frame():
     assert attachment.get_filename() == "flood_scene.jpg" and attachment.get_content() == FRAME
 
 
+def test_test_tag_marks_subject_and_body():
+    sender = RecordingSender()
+    notifier = Notifier(sender, MAIL, "격자 62,124", test_tag=True)
+    notifier.alert_started(alert_state(T0))
+    notifier.released(normal_state(T0))
+    for msg in sender.messages:
+        assert msg["Subject"].startswith("[시험] [PreciGuard] ")
+        assert body(msg).startswith(notify.TEST_NOTICE)
+    Notifier(sender, MAIL).alert_started(alert_state(T0))
+    assert sender.messages[-1]["Subject"].startswith("[PreciGuard] ")  # 기본은 표시 없음
+    assert notify.TEST_NOTICE not in body(sender.messages[-1])
+
+
 def test_release_mail():
     sender = RecordingSender()
     Notifier(sender, MAIL).released(normal_state(T0))

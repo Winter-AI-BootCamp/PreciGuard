@@ -171,13 +171,13 @@ def make_response(content, finish_reason="stop", **message_fields):
 
 
 def test_complete_reasoning_off_by_default():
-    client, completions = fake_chat_client(make_response('{"needs_search": true}'))
+    client, completions = fake_chat_client(make_response("ok"))
     result = ChatClient(SETTINGS, client=client, clock=fake_clock([1.0, 1.4])).complete([])
     kwargs = completions.calls[0]
     assert kwargs["extra_body"] == THINKING_OFF_EXTRA_BODY
     assert kwargs["max_tokens"] == SETTINGS.aux_max_tokens
     assert "stream" not in kwargs
-    assert result.content == '{"needs_search": true}'
+    assert result.content == "ok"
     assert result.total_time == pytest.approx(0.4)
     assert result.completion_tokens == 7
 

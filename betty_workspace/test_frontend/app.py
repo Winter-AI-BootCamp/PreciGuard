@@ -11,10 +11,12 @@
   - 시뮬레이션: 사이드바에서 정한 강수형태·강수량으로 그래프를 실행한다.
     설정을 바꾸면 이전 결과(경고·영상·상황 보고)를 숨기고, 맑음을 고르면 바로 다시 측정한다.
 - 직전 측정이 경고였고 이번 측정이 경고가 아니면 '경고 해제' 배너를 띄운다.
+- 루트 .env에 메일 설정이 있으면 자동 감시와 같은 때에 담당자 메일(경고 발생·판독 결과·경고 해제)을 보낸다.
+  시뮬레이션 메일은 제목에 [시험]을 붙인다. '다시 보기'와 정지된 측정은 보내지 않는다 (test_frontend/runner.py).
 - 사진·영상은 실제 CCTV가 없어 두 화면 모두 data/images, data/test_video를 쓴다.
 - 사진 깊이 추정은 실제 RNGD(NPU)를 호출한다. RNGD 설정이 없거나 'NPU 사용'을 끄면
   그래프가 기상청 기준표로 대신 판정한다.
-- 그래프는 백그라운드 스레드에서 app.stream으로 실행하고(test_frontend/runner.py), 화면은 실행 중
+- 그래프는 백그라운드 스레드에서 stream_traced(app.stream + Langfuse trace)로 실행하고(test_frontend/runner.py), 화면은 실행 중
   1초마다 진행 상황을 다시 읽어 그린다. 그래서 화면을 바꾸거나 설정을 만져도 측정이 이어진다.
   경고가 나면 watch_video 노드가 영상을 실시간으로 보며 판정 한 장마다 진행 상황을 보내고,
   침수가 확인되면 describe_scene 노드가 확인 시점의 상황 보고(침수·주변 상황·구조물)를 만든다.
@@ -49,11 +51,12 @@ from preciguard.config import (  # noqa: E402
 )
 from preciguard.ingest import Retriever, get_collection  # noqa: E402
 from preciguard.monitor import read_records, read_status  # noqa: E402
+from preciguard.notify import Notifier, SmtpSender, load_mail_settings  # noqa: E402
 from preciguard.nodes import RAGNodes  # noqa: E402
 from preciguard.state import initial_weather_state  # noqa: E402
 from preciguard.video import DEPTH_ALERT_CM, VideoDepthMonitor, is_stream  # noqa: E402
 from preciguard.weather import IMAGE_FOLDER_BY_TYPE, KmaClient, precip_type  # noqa: E402
-from preciguard.weather_graph import build_weather_graph, stream_traced  # noqa: E402
+from preciguard.weather_graph import build_video_graph, build_weather_graph, stream_traced  # noqa: E402
 from preciguard.weather_nodes import WeatherNodes  # noqa: E402
 from test_frontend.runner import GraphRun  # noqa: E402
 from test_frontend.view import (  # noqa: E402
@@ -73,11 +76,15 @@ from test_frontend.view import (  # noqa: E402
     list_videos,
     alert_brief,
     mask_key,
+    monitor_schedule_view,
     monitor_view,
     real_weather_view,
     remaining_text,
     release_view,
+    replay_state,
+    mail_line,
     scene_report_markdown,
+    schedule_view,
     verdict_view,
     video_chart_data,
     video_metrics,
@@ -104,6 +111,24 @@ def get_npu():
     except Exception as exc:
         return None, None, f"{type(exc).__name__}: {exc}"
     return ChatClient(settings), settings, ""
+
+
+@st.cache_resource(show_spinner=False)
+def get_mail_settings():
+    """담당자 메일 설정 (루트 .env의 ALERT_SMTP_USERNAME·ALERT_SMTP_PASSWORD·ALERT_EMAIL_TO). 없으면 None (메일 끔)."""
+    try:
+        return load_mail_settings()
+    except Exception:
+        return None
+
+
+def make_notifier(mode: str, ws) -> Notifier | None:
+    """이번 측정의 메일 알림. 시뮬레이션은 제목에 [시험]을 붙인다. 메일 설정이 없으면 None."""
+    mail = get_mail_settings()
+    if mail is None:
+        return None
+    place = f"기상청 격자 {ws.nx},{ws.ny} · 성남시 가천대학교" + (" (시뮬레이션)" if mode == SIM else "")
+    return Notifier(SmtpSender(mail), mail, place, test_tag=mode == SIM)
 
 
 @st.cache_resource(show_spinner=False)
@@ -194,6 +219,29 @@ def render_banner(box, state: dict) -> None:
                 banner({**released, "kind": "normal"})
                 st.write("")
             banner(verdict_view(state))
+            line = mail_line(RUN.mails, sending=RUN.mail_sending)
+            if line:
+                st.caption(("📧 [시험] 메일 · " if MODE == SIM else "📧 메일 · ") + line)
+        st.write("")
+
+
+def render_schedule(box, state: dict) -> None:
+    """앞으로의 조회 일정 4회. 첫 회는 그래프가 정한 시각, 나머지는 지금 판정이 이어질 때의 예상."""
+    with box.container():
+        ws = RUN.settings or WEATHER
+        # 남은 시간: 실제 날씨는 지금 기준, 시뮬레이션은 시뮬레이션 측정 시각 기준
+        now_ = state["checked_at"] if MODE == SIM else datetime.now()
+        view = schedule_view(state, ws, now_)
+        if view is None:
+            return
+        st.subheader("앞으로의 조회 일정 (4회)")
+        base = "시뮬레이션 측정 시각" if MODE == SIM else "지금"
+        st.caption(f"지금 상태: **{view['state']}** · 첫 회는 그래프가 정한 시각, 나머지는 이 상태가 이어질 때의 "
+                   f"예상입니다 (실제 일정은 측정할 때마다 그 날씨로 다시 정해집니다). 남은 시간은 {base} 기준.")
+        cols = st.columns(len(view["items"]))
+        for i, (col, item) in enumerate(zip(cols, view["items"])):
+            col.metric(f"{'①②③④⑤⑥'[i] if i < 6 else i + 1} {item['reason']}", item["time"], item["left"],
+                       delta_color="off")
         st.write("")
 
 
@@ -386,6 +434,15 @@ for key, value in SIM_DEFAULTS.items():
 st.session_state.setdefault("mode", REAL)
 st.session_state.setdefault("view", MAIN_VIEW)  # 메인 화면 | 비디오 판독 화면
 st.session_state.setdefault("badge_drawn", False)  # 사이드바에 ⚠를 그렸는지 (바뀌면 화면 전체를 다시 그린다)
+# 사진 전체 점검 중에는 모든 버튼·입력을 잠근다 (누르면 화면 전체가 다시 실행되어 점검이 끊기므로).
+# 점검이 끝나면 풀고, 어떤 이유로 풀리지 않았어도 AUDIT_MAX_MIN이 지나면 푼다.
+AUDIT_MAX_MIN = 10
+_audit_started = st.session_state.get("audit_started")
+if st.session_state.get("audit_running") and (
+    _audit_started is None or (datetime.now() - _audit_started).total_seconds() > AUDIT_MAX_MIN * 60
+):
+    st.session_state.audit_running = False
+AUDIT: bool = st.session_state.setdefault("audit_running", False)
 runs: dict[str, GraphRun] = st.session_state.setdefault("runs", {})  # 화면별 마지막 실행 (GraphRun)
 
 chat, chat_settings, npu_problem = get_npu()
@@ -410,6 +467,12 @@ def monitor_panel() -> None:
     st.markdown(f"**마지막 조회** {view['last_checked']}  \n(관측 기준 {view['last_observed']})")
     st.markdown(f"**다음 조회** {view['next']}" + (f"  \n({view['next_in']})" if view["next_in"] != "-" else ""))
     st.markdown(f"**최근 판정** {view['verdict']}")
+    if view["running"]:
+        plan = monitor_schedule_view(read_status(MONITOR_STATUS_PATH), get_real_settings()[0] or WEATHER, now_)
+        if plan:
+            st.markdown(f"**앞으로의 조회 (4회)** · {plan['state']}  \n" + "  \n".join(
+                f"{i + 1}. {item['time']} · {item['reason']} ({item['left']})" for i, item in enumerate(plan["items"])))
+            st.caption("1번은 자동 감시가 정한 시각, 2~4번은 지금 판정이 이어질 때의 예상입니다.")
     if not view["running"]:
         st.caption("자동 감시를 켜려면 betty_workspace에서\n`uv run python -m scripts.weather_monitor`")
     if view["rows"]:
@@ -438,7 +501,8 @@ with st.sidebar:
     b1, b2 = st.columns(2)
     for col, name, icon in ((b1, REAL, "🌦"), (b2, SIM, "🧪")):
         active = st.session_state.mode == name and st.session_state.view == MAIN_VIEW
-        if col.button(f"{icon} {name}", type="primary" if active else "secondary", width="stretch") and not active:
+        if col.button(f"{icon} {name}", type="primary" if active else "secondary", width="stretch",
+                      disabled=AUDIT) and not active:
             st.session_state.mode = name
             st.session_state.view = MAIN_VIEW
             st.rerun()
@@ -448,7 +512,7 @@ with st.sidebar:
         runs[MODE].mark_seen()  # 비디오 판독 화면을 보고 있으면 결과를 확인한 것
     unseen = MODE in runs and runs[MODE].unseen
     if st.button(video_nav_label(unseen), type="primary" if on_video else "secondary", width="stretch",
-                 help=f"{MODE} 화면의 영상 판독과 상황 보고") and not on_video:
+                 help=f"{MODE} 화면의 영상 판독과 상황 보고", disabled=AUDIT) and not on_video:
         st.session_state.view = VIDEO_VIEW
         if MODE in runs:
             runs[MODE].mark_seen()
@@ -461,11 +525,11 @@ with st.sidebar:
     if MODE == SIM:
         st.header("시뮬레이션 설정")
         st.caption("기상청 API 대신 아래 값으로 날씨를 정합니다.")
-        kind = st.radio("강수형태", list(PTY_OPTIONS), horizontal=True, key="sim_kind")
-        rn1 = st.slider("시간당 강수량 RN1 (mm)", 0.0, 60.0, step=0.5, key="sim_rn1", disabled=kind == "맑음")
+        kind = st.radio("강수형태", list(PTY_OPTIONS), horizontal=True, key="sim_kind", disabled=AUDIT)
+        rn1 = st.slider("시간당 강수량 RN1 (mm)", 0.0, 60.0, step=0.5, key="sim_rn1", disabled=kind == "맑음" or AUDIT)
         c1, c2 = st.columns(2)
-        day = c1.date_input("측정 날짜", key="sim_day")
-        clock = c2.time_input("측정 시각", key="sim_clock")
+        day = c1.date_input("측정 날짜", key="sim_day", disabled=AUDIT)
+        clock = c2.time_input("측정 시각", key="sim_clock", disabled=AUDIT)
         pty = PTY_OPTIONS[kind]
         folder = IMAGE_FOLDER_BY_TYPE.get(precip_type(pty))
         images = list_images(WEATHER.image_dir / folder) if folder else []
@@ -473,7 +537,7 @@ with st.sidebar:
         if st.session_state.sim_photo not in photo_options:
             st.session_state.sim_photo = "무작위"
         photo = st.selectbox(f"사진 ({folder or '맑음은 사진 없음'})", photo_options,
-                             key="sim_photo", disabled=not images)
+                             key="sim_photo", disabled=not images or AUDIT)
     else:
         st.header("실제 날씨 측정")
         real_ws, real_problem = get_real_settings()
@@ -483,12 +547,13 @@ with st.sidebar:
             st.caption(f"성남시 가천대학교 (격자 {real_ws.nx}, {real_ws.ny}) · 기상청 초단기실황")
 
     st.subheader("NPU · 영상 설정")
-    use_npu = st.toggle("NPU 사용 (사진·영상 판정, 상황 보고)", value=chat is not None, disabled=chat is None)
+    use_npu = st.toggle("NPU 사용 (사진·영상 판정, 상황 보고)", value=chat is not None,
+                        disabled=chat is None or AUDIT)
     if chat is None:
         st.warning(f"RNGD 설정을 불러오지 못해 NPU를 쓸 수 없습니다: {npu_problem}")
     rag_nodes, rag_problem = get_rag()
     use_rag = st.toggle("사례 기반 조치 추천 (영상 감시 뒤 검색·생성)", value=rag_nodes is not None,
-                        disabled=rag_nodes is None or not use_npu)
+                        disabled=rag_nodes is None or not use_npu or AUDIT)
     if rag_nodes is None:
         st.caption(f"사례 기반 조치 추천을 쓸 수 없습니다: {rag_problem}")
     videos = list_videos(VIDEO_DIR)
@@ -498,14 +563,20 @@ with st.sidebar:
         "경고 뒤 감시 영상 (test_video)",
         names or ["영상 없음"],
         index=names.index(default_video) if default_video in names else 0,
-        disabled=not names,
+        disabled=not names or AUDIT,
     )
-    interval = st.slider("영상 판정 간격 (초)", 0.2, 10.0, WEATHER.video_interval_sec, 0.1)
-    in_flight = st.slider("NPU 동시 요청 수", 1, 8, WEATHER.video_max_in_flight,
+    interval = st.slider("영상 판정 간격 (초)", 0.2, 10.0, WEATHER.video_interval_sec, 0.1, disabled=AUDIT)
+    in_flight = st.slider("NPU 동시 요청 수", 1, 8, WEATHER.video_max_in_flight, disabled=AUDIT,
                           help="NPU 한 번이 약 1초라 간격을 1초보다 줄이려면 여러 장을 동시에 보내야 합니다.")
+    mail_ready = get_mail_settings() is not None
+    if mail_ready:
+        st.caption(f"📧 담당자 메일: 켜짐 (받는 사람 {len(get_mail_settings().to)}명) · 경고 발생·판독 결과·경고 해제"
+                   + (" · 제목에 [시험]" if MODE == SIM else ""))
+    else:
+        st.caption("📧 담당자 메일: 꺼짐 (루트 .env의 ALERT_SMTP_USERNAME·ALERT_SMTP_PASSWORD·ALERT_EMAIL_TO 필요)")
     can_run = MODE == SIM or real_ws is not None
     run = st.button("측정 실행" if MODE == SIM else "실제 날씨로 측정", type="primary",
-                    width="stretch", disabled=not can_run)
+                    width="stretch", disabled=not can_run or AUDIT)
     st.caption("측정은 백그라운드에서 진행됩니다. 화면을 바꿔도 이어지고, 영상 감시는 비디오 판독 화면의 "
                "'정지'로 멈춥니다. 측정 중에 다시 측정하면 이전 측정을 멈추고 새로 시작합니다.")
 
@@ -549,6 +620,7 @@ if start_run:
         # 직전 측정이 경고였으면 요약을 남겨 두고, 이번 측정이 경고 없이 끝나면 '경고 해제'를 띄운다
         prev_alert=alert_brief(RUN.state) if RUN else None,
         settings=ws,
+        notifier=make_notifier(MODE, ws),  # 경고 발생·판독 결과·경고 해제 메일 (시뮬레이션은 [시험])
     )
     nodes = WeatherNodes(
         source,
@@ -556,10 +628,11 @@ if start_run:
         chat_settings if npu_ready else None,
         ws,
         rng=FixedImageChoice(None if MODE == REAL or photo == "무작위" else photo),
-        # '정지'를 누르면 영상 감시기가 프레임 판정을 바로 멈추게 감싼다 (기본 감시기와 같은 설정)
+        # '정지'를 누르면 영상 감시기가 프레임 판정을 바로 멈추게 감싼다 (기본 감시기와 같은 설정·깊이 판정 모델)
         video_monitor_factory=new_run.monitor_factory(
             lambda src, ptype, ws=ws: VideoDepthMonitor.from_settings(
-                chat, chat_settings.aux_max_tokens, ws, source=src, ptype=ptype)
+                chat, chat_settings.aux_max_tokens, ws, source=src, ptype=ptype,
+                model=chat_settings.depth_model)
         ) if npu_ready else None,
     )
     app = build_weather_graph(nodes, rag_nodes if rag_ready else None)
@@ -597,6 +670,8 @@ def sync_whole_page() -> None:
 
     조각은 사이드바를 다시 그리지 못한다. ⚠와 1초 갱신 여부는 화면 전체를 다시 그려야 바뀐다.
     """
+    if AUDIT:  # 사진 전체 점검 중에는 화면 전체를 다시 그리지 않는다 (점검이 끊김). 점검이 끝나면 다시 그린다
+        return
     if RUN.running != RUNNING or RUN.alerted != ALERTED or RUN.unseen != st.session_state.badge_drawn:
         st.rerun()
 
@@ -608,7 +683,7 @@ def sync_whole_page() -> None:
 if MODE == REAL and VIEW == MAIN_VIEW:
     head, refresh = st.columns([5, 1])
     head.subheader("실제 날씨 · 기상청 초단기실황")
-    if refresh.button("실제 날씨 새로고침", width="stretch"):
+    if refresh.button("실제 날씨 새로고침", width="stretch", disabled=AUDIT):
         st.session_state.real_key = datetime.now().isoformat()
     real, place, real_error = get_real_weather(st.session_state.get("real_key", "first"))
     st.caption(f"성남시 가천대학교 ({place or '격자 -'}) · 10분마다 갱신 · 10분 캐시 (측정 버튼은 그 시각에 새로 조회)")
@@ -657,10 +732,37 @@ if VIEW == VIDEO_VIEW:
     video = RUN.video
     source = state.get("video_source") or ws.video_source
     watching = video["status"] == "running"
-    head, ctrl = st.columns([5, 1])
+    head, ctrl, again = st.columns([4, 1, 1])
     head.subheader("🎥 실시간 영상 감시 · 차오르는 높이 (watch_video)")
-    if watching and not RUN.stopped and ctrl.button("정지", width="stretch"):
+    if watching and not RUN.stopped and ctrl.button("정지", width="stretch", disabled=AUDIT):
         RUN.stop()
+        st.rerun()
+    if MODE == SIM and again.button(
+        "🔁 다시 보기", width="stretch", disabled=not npu_ready or AUDIT,
+        help="영상을 처음부터 다시 재생하고 NPU 판정, 상황 보고, 사례 기반 조치 추천을 처음부터 다시 합니다. "
+             "날씨·사진 판정과 경고는 이전 결과를 그대로 쓰고, 영상 설정은 지금 사이드바 값을 따릅니다."
+             + ("" if npu_ready else " (NPU를 켜야 쓸 수 있습니다)"),
+    ):
+        if RUN.running:
+            RUN.stop()  # 지금 판독을 멈추고 처음부터 다시
+        ws = WEATHER
+        replay = GraphRun(replay_state(RUN.state, ws.video_source), edges=RUN.edges, inputs=RUN.inputs,
+                          prev_alert=RUN.prev_alert, settings=ws)
+        replay_nodes = WeatherNodes(
+            None, chat, chat_settings, ws,
+            video_monitor_factory=replay.monitor_factory(
+                lambda src, ptype, ws=ws: VideoDepthMonitor.from_settings(
+                    chat, chat_settings.aux_max_tokens, ws, source=src, ptype=ptype,
+                    model=chat_settings.depth_model)
+            ),
+        )
+        replay_app = build_video_graph(replay_nodes, rag_nodes if rag_ready else None)
+        replay.start(
+            lambda app=replay_app, state=dict(replay.state): stream_traced(
+                app, state, metadata={"feature": "dashboard", "mode": "simulation", "replay": True}),
+            video_enabled=True, replay=True,
+        )
+        runs[MODE] = replay
         st.rerun()
     st.caption(video_caption(source, ws))
     left, right = st.columns([3, 2])
@@ -702,6 +804,7 @@ def main_results() -> None:
     render_run_problems()
     render_sim(st.empty(), state)
     render_banner(st.empty(), state)
+    render_schedule(st.empty(), state)
     render_video_notice(st.empty(), state)
     render_guide(st.empty(), state)
     render_photo(st.empty(), state)
@@ -718,11 +821,21 @@ if MODE == SIM:
     st.divider()
     st.subheader("사진 전체 점검")
     st.caption("폭우 사진은 물 깊이, 폭설 사진은 눈 깊이로 추정합니다. 사진 한 장당 NPU를 한 번 호출합니다.")
-    if st.button("전체 사진 추정 실행", disabled=chat is None):
-        with st.spinner("NPU로 사진을 추정하는 중..."):
-            st.session_state.all_rows = estimate_all_images(
-                chat, chat_settings.aux_max_tokens, WEATHER.image_dir
-            )
+    if st.button("점검 중…" if AUDIT else "전체 사진 추정 실행", disabled=chat is None or AUDIT):
+        # 바로 추정하지 않고 '점검 중'을 켜고 다시 그린다 → 이번 실행에서 모든 버튼·입력이 잠긴 채로 추정한다
+        st.session_state.audit_running = True
+        st.session_state.audit_started = datetime.now()
+        st.rerun()
+    if AUDIT:
+        st.warning("사진 전체 점검 중입니다. 끝날 때까지 버튼과 설정을 바꿀 수 없습니다.")
+        try:
+            with st.spinner("NPU로 사진을 추정하는 중..."):
+                st.session_state.all_rows = estimate_all_images(
+                    chat, chat_settings.aux_max_tokens, WEATHER.image_dir
+                )
+        finally:
+            st.session_state.audit_running = False  # 오류가 나도 잠금을 푼다
+        st.rerun()
 
     rows = st.session_state.get("all_rows")
     if rows:

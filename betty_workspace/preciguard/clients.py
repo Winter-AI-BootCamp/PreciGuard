@@ -1,7 +1,7 @@
 """RNGD(OpenAI 호환) 채팅·임베딩 클라이언트.
 
-- ChatClient.complete(): 일반 호출 (질문 분석, 재작성)
-- ChatClient.stream():   스트리밍 호출 (답변 생성) + 시간 측정
+- ChatClient.complete(): 일반 호출 (사진·영상 깊이 추정, 상황 보고)
+- ChatClient.stream():   스트리밍 호출 (추천 조치 생성) + 시간 측정
 - EmbeddingClient.embed(): 배치 임베딩
 
 reasoning(생각) 내용은 답변과 분리해서 돌려준다.

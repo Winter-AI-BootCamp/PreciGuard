@@ -3,13 +3,15 @@
 - SimulatedWeather: 사용자가 고른 강수형태·강수량을 기상청 클라이언트와 같은 모양으로 돌려준다.
 - FixedImageChoice: WeatherNodes의 rng 자리에 넣어 특정 사진을 고르게 한다 (preciguard 수정 없이).
 - verdict_view / depth_badge / graph_dot: 그래프 결과를 화면 표시용 값으로 바꾼다.
+- schedule_view / monitor_schedule_view: 앞으로의 조회 일정 4회 (첫 회는 정해진 시각, 나머지는 예상).
+- replay_state: '다시 보기'용 시작 State (경고까지의 결과는 두고 영상 감시 이후 결과만 지움).
 """
 
 from __future__ import annotations
 
 import random
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -17,13 +19,18 @@ from preciguard import tracing
 from preciguard.cases import case_sources, split_final_answer
 from preciguard.situation import situation_text
 from preciguard.prompts import build_depth_messages
+from preciguard.config import WeatherSettings
 from preciguard.weather import (
     ALERT,
     IMAGE_EXTENSIONS,
+    Level,
     WeatherObservation,
+    align_to_data_minute,
     depth_level,
     ncst_base,
+    next_slot,
     parse_depth,
+    upcoming_checks,
 )
 
 # 화면의 강수형태 선택지 → 초단기실황 PTY 코드
@@ -492,6 +499,101 @@ def level_text(level: str | None) -> str:
     if level.endswith("m") and level[:-1].isdigit():
         return f"주의 · {interval_text(int(level[:-1]))} 간격"
     return level
+
+
+# '다시 보기'에서 다시 실행하는 노드와 그 노드들이 채우는 값
+REPLAY_NODES = ("watch_video", "describe_scene", "retrieve", "generate", "finalize", "guide_fallback")
+REPLAY_KEYS = (
+    "video_status", "video_confirmed", "video_confirmed_at", "video_depth_cm", "video_max_depth_cm",
+    "video_rate_cm_per_min", "video_samples", "video_skipped", "video_note",
+    "scene_frame", "scene_report", "scene_source", "scene_note",
+    "top_similarity", "answer", "reasoning", "finish_reason", "final_answer", "no_evidence",
+    "recommend_error", "rag_error",
+)
+
+
+MAIL_KIND_TEXT = {"alert_started": "경고 발생", "alert_result": "판독 결과", "release": "경고 해제"}
+
+
+def mail_line(mails: Iterable[Any], sending: bool = False) -> str:
+    """이번 측정에서 보낸 메일 한 줄. 예: '📧 [시험] 메일 · 경고 발생 ✅ · 판독 결과 ❌(SMTPAuthenticationError)'."""
+    items = [f"{MAIL_KIND_TEXT.get(m.kind, m.kind)} " + ("✅" if m.ok else f"❌({m.error or '실패'})") for m in mails]
+    if sending:
+        items.append("보내는 중…")
+    return " · ".join(items)
+
+
+def replay_state(state: dict[str, Any], video_source: str) -> dict[str, Any]:
+    """'다시 보기' 시작 State: 경고까지의 결과(관측·판정·사진·경고)는 그대로 두고, 영상 감시 이후 값과
+    그 노드들의 경로·시간·LLM 기록만 지운다. 감시할 영상은 video_source로 바꾼다."""
+    out = {k: v for k, v in state.items() if k not in REPLAY_KEYS}
+    out.update(question="", search_query="", documents=[], video_source=video_source)
+    out["route"] = [n for n in state.get("route", []) if n not in REPLAY_NODES]
+    out["timings"] = [t for t in state.get("timings", []) if t.get("node") not in REPLAY_NODES]
+    out["llm_calls"] = [c for c in state.get("llm_calls", []) if c.get("node") not in REPLAY_NODES]
+    return out
+
+
+def _step_reason(prev: datetime, at: datetime, level: Level, error: bool, settings: WeatherSettings) -> str:
+    """prev 다음 측정이 at인 이유: 재시도 / 경고 1시간 / 주의 간격 / 정시."""
+    if error:
+        return f"재시도 {settings.error_retry_minutes}분"
+    if level is not None:
+        minutes = settings.alert_recheck_minutes if level == ALERT else int(level)
+        if at == align_to_data_minute(prev, prev + timedelta(minutes=minutes), settings.data_minute):
+            return f"경고 {interval_text(minutes)}" if level == ALERT else f"{interval_text(minutes)} 간격"
+    return "정시"
+
+
+def schedule_state_text(level: Level, error: bool, settings: WeatherSettings) -> str:
+    if error:
+        return f"조회 오류 · {settings.error_retry_minutes}분 뒤 재시도"
+    if level == ALERT:
+        return f"경고 · {interval_text(settings.alert_recheck_minutes)}마다 다시 측정"
+    if level is not None:
+        return f"주의 · {interval_text(int(level))} 간격"
+    return "정상 · 정시 조회"
+
+
+def upcoming_view(first: datetime | None, level: Level, error: bool, settings: WeatherSettings,
+                  now: datetime, first_label: str, n: int = 4) -> dict[str, Any] | None:
+    """앞으로의 조회 일정 n회. 첫 회는 first_label(정해진 시각), 나머지는 지금 판정이 이어질 때의 예상."""
+    times = upcoming_checks(first, level, settings, n, error=error)
+    if not times:
+        return None
+    items = []
+    for i, at in enumerate(times):
+        reason = first_label if i == 0 else "예상 · " + _step_reason(times[i - 1], at, level, error, settings)
+        items.append({"at": at, "time": at.strftime("%m-%d %H:%M"), "reason": reason,
+                      "left": remaining_text(at, now)})
+    return {"state": schedule_state_text(level, error, settings), "items": items}
+
+
+def schedule_view(state: dict[str, Any], settings: WeatherSettings, now: datetime,
+                  n: int = 4) -> dict[str, Any] | None:
+    """그래프 결과(State)의 조회 일정. 경고면 경고 간격, 관측 오류면 재시도, 아니면 interval_min(없으면 정시)."""
+    error = bool(state.get("error"))
+    level: Level = ALERT if state.get("alert") else (None if error else state.get("interval_min"))
+    return upcoming_view(state.get("next_check_at"), level, error, settings, now, "그래프가 정함", n)
+
+
+def _level_from_text(text: str | None) -> Level:
+    """기록의 level 문자열("alert" | "60m" | "normal") → 판정 값."""
+    if text == "alert":
+        return ALERT
+    if text and text.endswith("m") and text[:-1].isdigit():
+        return int(text[:-1])
+    return None
+
+
+def monitor_schedule_view(status: dict[str, Any] | None, settings: WeatherSettings, now: datetime,
+                          n: int = 4) -> dict[str, Any] | None:
+    """자동 감시 상태 파일의 조회 일정 (다음 조회 시각 + 마지막 판정). 다음 조회가 없으면 None."""
+    if not status:
+        return None
+    error = bool(status.get("last_error"))
+    level: Level = ALERT if status.get("last_alert") else (None if error else _level_from_text(status.get("last_level")))
+    return upcoming_view(_t(status.get("next_check_at")), level, error, settings, now, "자동 감시가 정함", n)
 
 
 def remaining_text(target: datetime | None, now: datetime) -> str:

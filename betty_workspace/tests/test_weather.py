@@ -25,6 +25,7 @@ from preciguard.weather import (
     rain_level,
     shorter_level,
     snow_level,
+    upcoming_checks,
 )
 from preciguard.weather_graph import (
     ASSESS_MIXED,
@@ -36,8 +37,9 @@ from preciguard.weather_graph import (
     route_after_estimate,
     build_weather_graph,
     route_after_weather,
-    run_weather_check,
+    invoke_traced,
 )
+from preciguard.state import initial_weather_state
 from preciguard.situation import case_query, scene_sections, situation_text
 from preciguard.weather_nodes import ALERT_MESSAGE, WeatherNodes
 
@@ -377,7 +379,7 @@ def run(weather, chat=None, now=NOW, weather_settings=WEATHER, image_dir=None, c
         weather, chat, chat_settings if chat else None, weather_settings, rng=random.Random(0),
         video_monitor_factory=lambda source, ptype: NoVideo(),  # 실제 영상을 열지 않는다
     )
-    return run_weather_check(build_weather_graph(nodes), now)
+    return invoke_traced(build_weather_graph(nodes), initial_weather_state(now))
 
 
 class NoVideo:
@@ -604,3 +606,32 @@ def test_situation_text_marks_video_result():
     ]
     missed = situation_text({**ALERT_STATE, "video_status": "not_confirmed", "video_note": "영상 끝"})
     assert "[영상 감시] 침수 확인 안 됨 (영상 끝)" in missed and "[상황 보고]" not in missed
+
+
+# -- 앞으로의 조회 일정 (화면 표시용) ----------------------------------------------
+
+
+@pytest.mark.parametrize(
+    "first, level, error, expected",
+    [
+        ("2026-12-30 18:10", None, False,
+         ["2026-12-30 18:10", "2026-12-31 00:10", "2026-12-31 06:10", "2026-12-31 12:10"]),
+        ("2026-12-30 14:10", 120, False,
+         ["2026-12-30 14:10", "2026-12-30 16:10", "2026-12-30 18:10", "2026-12-30 20:10"]),
+        ("2026-12-30 16:10", 180, False,  # 3시간 뒤(19:10)보다 정시(18:10)가 먼저
+         ["2026-12-30 16:10", "2026-12-30 18:10", "2026-12-30 21:10", "2026-12-31 00:10"]),
+        ("2026-12-30 23:10", ALERT, False,  # 경고는 1시간마다, 날짜를 넘어간다
+         ["2026-12-30 23:10", "2026-12-31 00:10", "2026-12-31 01:10", "2026-12-31 02:10"]),
+        ("2026-12-30 13:55", None, True,
+         ["2026-12-30 13:55", "2026-12-30 14:25", "2026-12-30 14:55", "2026-12-30 15:25"]),
+    ],
+)
+def test_upcoming_checks(first, level, error, expected):
+    times = upcoming_checks(dt(first), level, WeatherSettings(api_key="x"), error=error)
+    assert times == [dt(t) for t in expected]
+
+
+def test_upcoming_checks_count_and_empty():
+    ws = WeatherSettings(api_key="x")
+    assert len(upcoming_checks(dt("2026-12-30 18:10"), None, ws, n=6)) == 6
+    assert upcoming_checks(None, None, ws) == []

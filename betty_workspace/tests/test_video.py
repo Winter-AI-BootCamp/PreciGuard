@@ -441,6 +441,7 @@ from preciguard.video import VideoStep  # noqa: E402
 from preciguard.weather import WeatherObservation  # noqa: E402
 from preciguard.weather_graph import (  # noqa: E402
     DESCRIBE,
+    build_video_graph,
     build_weather_graph,
     route_after_watch,
 )
@@ -798,3 +799,34 @@ def test_monitor_without_rag_has_no_rag_fields(tmp_path):
                              tmp_path / "log.jsonl", tmp_path / "status.json", tmp_path / "scenes")
     r = monitor.run_once(NOW)
     assert "documents" not in r and "search_query" not in r and "final_answer" not in r
+
+
+# ---------------------------------------------------------------------------
+# 다시 보기: watch_video부터 다시 실행 (build_video_graph)
+# ---------------------------------------------------------------------------
+
+
+def alerted_state(**extra):
+    """경고까지 끝난 State (날씨·판정·경고 노드는 다시 실행하지 않는다)."""
+    return {**initial_weather_state(NOW), "precip_type": "rain", "rn1_mm": 45.0, "alert": True,
+            "alert_reason": "기상청 강수량 45mm", "video_source": "cctv.mp4",
+            "route": ["get_weather", "assess_rain", "alert"], **extra}
+
+
+def test_video_graph_starts_at_watch_video_and_runs_rag():
+    nodes = nodes_with(ScriptedMonitor(CONFIRMED), chat=CountingSceneNpu())
+    app = build_video_graph(nodes, RAGNodes(GuideChat(), FakeRetriever(), CHAT_SETTINGS))
+    assert "get_weather" not in app.get_graph().nodes and "alert" not in app.get_graph().nodes
+    s = app.invoke(alerted_state())
+    assert s["route"] == ["get_weather", "assess_rain", "alert",
+                          "watch_video", "describe_scene", "retrieve", "generate", "finalize"]
+    assert s["video_status"] == "confirmed" and s["scene_source"] == "npu"
+    assert "CASE-001" in split_final_answer(s["final_answer"])[0]
+
+
+def test_video_graph_branches_like_weather_graph():
+    s = build_video_graph(nodes_with(ScriptedMonitor(NOT_CONFIRMED), chat=SceneNpu())).invoke(alerted_state())
+    assert s["route"][-1] == "watch_video" and s["video_status"] == "not_confirmed"  # RAG 없음: 미확인이면 끝
+    nodes = nodes_with(ScriptedMonitor(NOT_CONFIRMED), chat=CountingSceneNpu())
+    s = build_video_graph(nodes, RAGNodes(GuideChat(), FakeRetriever(), CHAT_SETTINGS)).invoke(alerted_state())
+    assert s["route"][-4:] == ["watch_video", "retrieve", "generate", "finalize"]  # 미확인이면 상황 보고 생략

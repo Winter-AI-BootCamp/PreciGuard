@@ -36,7 +36,7 @@ class LLMCall(TypedDict, total=False):
 
 
 class GraphState(TypedDict, total=False):
-    # 사례 검색·생성 입력 (날씨 그래프에서는 retrieve·generate가 situation.py로 만들어 남긴다)
+    # 사례 검색·생성 입력 (retrieve·generate가 situation.py로 만들어 남긴다)
     question: str  # generate에 넘긴 현재 상황 설명 (상황 보고 포함)
     search_query: str  # 사례 검색에 쓴 문장 (상황 보고의 [침수 상황] + [주변 상황])
 
@@ -62,7 +62,7 @@ class GraphState(TypedDict, total=False):
 
 
 def initial_state(question: str = "") -> dict[str, Any]:
-    """RAG 공통 필드의 시작 State."""
+    """RAG 공통 필드의 시작 State (initial_weather_state가 부른다)."""
     return {
         "question": question,
         "search_query": question,

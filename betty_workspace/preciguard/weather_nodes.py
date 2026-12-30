@@ -1,6 +1,6 @@
 """날씨 감시 그래프 노드.
 
-nodes.py의 @node 데코레이터를 그대로 써서 시간·경로 기록과 예외 → error 처리를 RAG 노드와 똑같이 한다.
+nodes.py의 @node 데코레이터를 그대로 써서 시간·경로 기록, 예외 → error 처리, Langfuse 노드 span을 RAG 노드와 똑같이 한다.
 영상 감시 뒤 사례 검색·추천(retrieve → generate → finalize)은 nodes.RAGNodes가 하고,
 검색 문장·상황 설명은 situation.py가 코드로 만든다 (weather_graph.build_weather_graph).
 
@@ -129,7 +129,7 @@ class WeatherNodes:
     def __init__(
         self,
         weather: Any,
-        chat: Any | None,  # estimate_depth·watch_video·describe_scene(NPU)에서 쓴다. None이면 사진 판정을 건너뜀
+        chat: Any | None,  # estimate_depth·watch_video·describe_scene(NPU)에서 쓴다. None이면 사진 판정은 기준표로, 영상 감시는 skipped, 상황 보고는 기본 문장
         chat_settings: Settings | None,
         weather_settings: WeatherSettings,
         clock: Callable[[], float] = time.perf_counter,
@@ -289,7 +289,7 @@ class WeatherNodes:
     def alert(self, state: WeatherGraphState) -> dict[str, Any]:
         """경고 화면 정보, 감시할 영상, 다음 측정 시각(경고 뒤 alert_recheck_minutes).
 
-        영상 감시 자체는 오래 도는 작업이라 그래프 밖(preciguard.video.VideoDepthMonitor)에서 한다.
+        영상 감시는 다음 노드 watch_video가 VideoDepthMonitor로 한다 (그래프 안).
         """
         return {
             "alert": True,
