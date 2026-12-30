@@ -276,6 +276,7 @@ def main() -> int:
 
     print("RNGD endpoint 확인")
     print(f"  채팅 모델  : {settings.chat_model}")
+    print(f"    깊이 판정: {settings.depth_model} / 상황 설명: {settings.scene_model} / 추천 생성: {settings.generate_model}")
     print(f"  임베딩 모델: {settings.embed_model}")
     print("  (API 키와 URL은 출력하지 않습니다)\n")
 

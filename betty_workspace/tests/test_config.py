@@ -18,6 +18,8 @@ FAKE_ENV = {
 def fake_env(monkeypatch):
     for name, value in FAKE_ENV.items():
         monkeypatch.setenv(name, value)
+    for name in config.NODE_MODEL_ENV_VARS:  # 실제 환경의 노드별 모델 값이 섞이지 않게
+        monkeypatch.delenv(name, raising=False)
     return monkeypatch
 
 
@@ -81,3 +83,26 @@ def test_find_dotenv_upward(tmp_path):
     nested = tmp_path / "a" / "b"
     nested.mkdir(parents=True)
     assert config.find_dotenv_upward(nested) == tmp_path / ".env"
+
+
+def test_node_models_default_to_chat_model(fake_env):
+    s = load_settings(use_dotenv=False)
+    assert s.depth_model == s.scene_model == s.generate_model == "test/chat-model"
+
+
+def test_node_models_from_env(fake_env):
+    fake_env.setenv("RNGD_DEPTH_MODEL", "test/depth-model")
+    fake_env.setenv("RNGD_GENERATE_MODEL", "  test/generate-model  ")
+    fake_env.setenv("RNGD_SCENE_MODEL", "")  # 비우면 채팅 모델
+    s = load_settings(use_dotenv=False)
+    assert s.depth_model == "test/depth-model"
+    assert s.generate_model == "test/generate-model"
+    assert s.scene_model == "test/chat-model"
+
+
+def test_node_models_override_and_direct_settings(fake_env):
+    fake_env.setenv("RNGD_DEPTH_MODEL", "test/depth-model")
+    assert load_settings(use_dotenv=False, depth_model="test/other").depth_model == "test/other"
+    s = Settings(api_key="k", chat_base_url="u", embed_base_url="u", chat_model="c", embed_model="e",
+                 scene_model="v")
+    assert (s.depth_model, s.scene_model, s.generate_model) == ("c", "v", "c")

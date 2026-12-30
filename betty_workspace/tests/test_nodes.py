@@ -166,7 +166,7 @@ def test_generate():
     kind, messages, kwargs = chat.calls[0]
     assert kind == "stream"
     assert kwargs == {"max_tokens": SETTINGS.generate_max_tokens, "reasoning": True,
-                      "trace_name": "generate-recommendation"}
+                      "trace_name": "generate-recommendation", "model": "test/chat"}
     assert messages[0]["content"] == GUIDE_SYSTEM  # 이미지 없음
     user = messages[1]["content"]
     assert user.startswith("[과거 사례]\n[CASE-001 · 비 · 침수심 30cm · 유사도 0.82]\n상황: CASE-001 상황\n대응: CASE-001 대응")
@@ -187,8 +187,15 @@ def test_generate_reasoning_off_by_default():
     chat = FakeChat(RECOMMEND)
     u = nodes(chat).generate(state(documents=[C1]))
     assert chat.calls[0][2] == {"max_tokens": SETTINGS.generate_max_tokens, "reasoning": False,
-                                "trace_name": "generate-recommendation"}
+                                "trace_name": "generate-recommendation", "model": "test/chat"}
     assert u["llm_calls"][0]["reasoning"] is False
+
+
+def test_generate_uses_generate_model():
+    chat = FakeChat(RECOMMEND)
+    settings = replace(SETTINGS, generate_model="test/generate")
+    RAGNodes(chat, FakeRetriever(), settings).generate(state(documents=[C1]))
+    assert chat.calls[0][2]["model"] == "test/generate"
 
 
 def test_guide_messages_contain_rules():

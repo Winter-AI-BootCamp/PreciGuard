@@ -45,6 +45,7 @@ def settings_public(settings: Settings) -> dict[str, Any]:
     """보고서에 남길 설정값 (키·URL 제외)."""
     return {
         "chat_model": settings.chat_model,
+        "generate_model": settings.generate_model,
         "embed_model": settings.embed_model,
         "top_k": settings.top_k,
         "generate_max_tokens": settings.generate_max_tokens,
@@ -155,7 +156,8 @@ def render_markdown(
         "- 실행 범위: retrieve → generate → finalize | guide_fallback "
         "(기상청 조회·영상 감시는 시나리오의 상황 값으로 대신함)",
         "- 검색 대상: 침수 사례 색인(flood_cases). 사례는 시연용 가상 사례다.",
-        f"- 생성 모델: `{settings_info.get('chat_model')}` / 임베딩: `{settings_info.get('embed_model')}`",
+        f"- 생성 모델: `{settings_info.get('generate_model') or settings_info.get('chat_model')}` "
+        f"/ 임베딩: `{settings_info.get('embed_model')}`",
         f"- 설정: 검색 사례 수(top_k)={settings_info.get('top_k')}, 생성 max_tokens={settings_info.get('generate_max_tokens')}, "
         f"생성 reasoning={_fmt(settings_info.get('generate_reasoning'))}",
         f"- **{NETWORK_NOTE}**",

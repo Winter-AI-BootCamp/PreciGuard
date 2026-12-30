@@ -55,6 +55,7 @@ class ChatResult:
     t_first_content: float | None = None
     t_last_token: float | None = None
     t_end: float | None = None
+    model: str | None = None  # 호출에 쓴 모델 이름
 
     @property
     def total_time(self) -> float | None:
@@ -245,10 +246,10 @@ class ChatClient:
         )
 
     def _request_kwargs(
-        self, messages: Sequence[dict], max_tokens: int, reasoning: bool, extra: dict
+        self, messages: Sequence[dict], max_tokens: int, reasoning: bool, extra: dict, model: str
     ) -> dict[str, Any]:
         kwargs: dict[str, Any] = {
-            "model": self.model,
+            "model": model,
             "messages": list(messages),
             "max_tokens": max_tokens,
             **extra,
@@ -260,11 +261,11 @@ class ChatClient:
         return kwargs
 
     def _generation(self, name: str, messages: Sequence[dict], max_tokens: int, reasoning: bool,
-                    trace_image: bool):
+                    trace_image: bool, model: str):
         return tracing.observe(
             name,
             as_type="generation",
-            model=self.model,
+            model=model,
             input=tracing.messages_for_trace(list(messages), keep_images=trace_image),
             model_parameters={"max_tokens": max_tokens, "reasoning": reasoning},
         )
@@ -277,17 +278,23 @@ class ChatClient:
         reasoning: bool = False,
         trace_name: str = "chat-completion",
         trace_image: bool = False,
+        model: str | None = None,
         **extra: Any,
     ) -> ChatResult:
-        """일반 호출. 기본은 reasoning 끔, max_tokens=settings.aux_max_tokens."""
+        """일반 호출. 기본은 reasoning 끔, max_tokens=settings.aux_max_tokens.
+
+        model을 주면 그 모델로 부른다 (노드별 모델, 같은 endpoint). 없으면 settings.chat_model.
+        """
         max_tokens = max_tokens or self.settings.aux_max_tokens
-        with self._generation(trace_name, messages, max_tokens, reasoning, trace_image) as generation:
-            result = self._complete(messages, max_tokens, reasoning, extra)
+        model = model or self.model
+        with self._generation(trace_name, messages, max_tokens, reasoning, trace_image, model) as generation:
+            result = self._complete(messages, max_tokens, reasoning, extra, model)
             _record_generation(generation, result)
         return result
 
-    def _complete(self, messages: Sequence[dict], max_tokens: int, reasoning: bool, extra: dict) -> ChatResult:
-        kwargs = self._request_kwargs(messages, max_tokens, reasoning, extra)
+    def _complete(self, messages: Sequence[dict], max_tokens: int, reasoning: bool, extra: dict,
+                  model: str) -> ChatResult:
+        kwargs = self._request_kwargs(messages, max_tokens, reasoning, extra, model)
         t_start = self.clock()
         response = self._client.chat.completions.create(**kwargs)
         t_end = self.clock()
@@ -306,6 +313,7 @@ class ChatClient:
             reasoning_tokens=reasoning_tokens,
             t_start=t_start,
             t_end=t_end,
+            model=model,
         )
 
     def stream(
@@ -316,12 +324,17 @@ class ChatClient:
         reasoning: bool = True,
         trace_name: str = "chat-stream",
         trace_image: bool = False,
+        model: str | None = None,
         **extra: Any,
     ) -> ChatResult:
-        """스트리밍 호출. 기본은 reasoning 켬, max_tokens=settings.generate_max_tokens."""
+        """스트리밍 호출. 기본은 reasoning 켬, max_tokens=settings.generate_max_tokens.
+
+        model을 주면 그 모델로 부른다 (노드별 모델, 같은 endpoint). 없으면 settings.chat_model.
+        """
         max_tokens = max_tokens or self.settings.generate_max_tokens
-        with self._generation(trace_name, messages, max_tokens, reasoning, trace_image) as generation:
-            result = self._stream(messages, max_tokens, reasoning, extra)
+        model = model or self.model
+        with self._generation(trace_name, messages, max_tokens, reasoning, trace_image, model) as generation:
+            result = self._stream(messages, max_tokens, reasoning, extra, model)
             completion_start = None
             first = result.t_first_token
             if first is not None and result.t_end is not None:  # 시계(perf_counter) → 실제 시각
@@ -329,8 +342,9 @@ class ChatClient:
             _record_generation(generation, result, completion_start)
         return result
 
-    def _stream(self, messages: Sequence[dict], max_tokens: int, reasoning: bool, extra: dict) -> ChatResult:
-        kwargs = self._request_kwargs(messages, max_tokens, reasoning, extra)
+    def _stream(self, messages: Sequence[dict], max_tokens: int, reasoning: bool, extra: dict,
+                model: str) -> ChatResult:
+        kwargs = self._request_kwargs(messages, max_tokens, reasoning, extra, model)
         kwargs["stream"] = True
         kwargs["stream_options"] = {"include_usage": True}
 
@@ -388,6 +402,7 @@ class ChatClient:
             t_first_content=t_first_content,
             t_last_token=t_last_token,
             t_end=t_end,
+            model=model,
         )
 
 

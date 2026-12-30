@@ -9,3 +9,4 @@ __pycache__/
 
 # 테스트 영상 (용량 큼, GitHub 100MB 제한)
 betty_workspace/data/test_video/
+betty_workspace/tests/

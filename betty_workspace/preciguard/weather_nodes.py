@@ -252,6 +252,7 @@ class WeatherNodes:
                     max_tokens=self.chat_settings.aux_max_tokens,
                     reasoning=False,
                     trace_name="estimate-photo-depth",
+                    model=self.chat_settings.depth_model,
                 )
                 update["llm_calls"] = [llm_call_record("estimate_depth", result, False)]
                 parsed = parse_depth(result.content)
@@ -303,7 +304,8 @@ class WeatherNodes:
         if self.video_monitor_factory is not None:
             return self.video_monitor_factory(source, ptype)
         return VideoDepthMonitor.from_settings(
-            self.chat, self.chat_settings.aux_max_tokens, self.settings, source=source, ptype=ptype
+            self.chat, self.chat_settings.aux_max_tokens, self.settings, source=source, ptype=ptype,
+            model=self.chat_settings.depth_model,  # 사진 판정(estimate_depth)과 같은 모델
         )
 
     @node("watch_video")
@@ -405,6 +407,7 @@ class WeatherNodes:
                     reasoning=False,
                     trace_name="describe-scene",
                     trace_image=True,  # trace에 보내는 이미지는 이 침수 확인 화면 한 장뿐
+                    model=self.chat_settings.scene_model if self.chat_settings else None,
                 )
                 update["llm_calls"] = [llm_call_record("describe_scene", result, False)]
                 report = clean_scene_report(result.content)

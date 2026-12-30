@@ -3,6 +3,7 @@
 import base64
 import json
 import threading
+from dataclasses import replace
 from datetime import datetime
 
 import cv2
@@ -67,8 +68,10 @@ class ScriptedNpu:
         self.clock = clock
         self.lag = lag
         self.calls = 0
+        self.models = []
 
     def complete(self, messages, **kwargs):
+        self.models.append(kwargs.get("model"))
         assert messages[0]["content"] == DEPTH_SYSTEM
         assert kwargs.get("reasoning") is False
         assert messages[1]["content"][0]["image_url"]["url"].startswith("data:image/jpeg;base64,")
@@ -153,6 +156,13 @@ def test_resize_and_encode():
 def test_estimate_frame_ok():
     out = estimate_frame(ScriptedNpu([2.5]), 256, b"\xff\xd8fake", "rain")
     assert out["depth_cm"] == 2.5 and out["confidence"] == "보통" and out["seconds"] == 0.5
+
+
+def test_estimate_frame_passes_model():
+    npu = ScriptedNpu([1.0])
+    estimate_frame(npu, 256, b"\xff\xd8fake", "rain", model="test/depth")
+    estimate_frame(npu, 256, b"\xff\xd8fake", "rain")
+    assert npu.models == ["test/depth", None]  # None이면 클라이언트 기본 모델
 
 
 def test_estimate_frame_error_hides_message():
@@ -383,6 +393,15 @@ def test_monitor_from_settings(video):
     assert mon.ptype == "snow"
     assert mon.tracker.smooth_sec == 4 and mon.tracker.alert_sec == 2
     assert VideoDepthMonitor(None, 1, video, ptype="none").ptype == "rain"
+    assert mon.model is None
+    assert VideoDepthMonitor.from_settings(FrameNpu(), 256, settings, model="test/depth").model == "test/depth"
+
+
+def test_weather_nodes_use_depth_model_for_video(video):
+    settings = replace(CHAT_SETTINGS, depth_model="test/depth")
+    nodes = WeatherNodes(Rain45(), FrameNpu(), settings, WeatherSettings(api_key="x", video_source=video))
+    mon = nodes._make_monitor(video, "rain")
+    assert isinstance(mon, VideoDepthMonitor) and mon.model == "test/depth"
 
 
 def test_default_video_settings_are_realtime():
@@ -564,6 +583,14 @@ def test_describe_scene_npu_error_uses_template():
     assert "secret-key" not in u["scene_note"] and "npu.invalid" not in u["scene_note"]
     assert u["scene_report"].startswith("[침수 상황]") and "약 8.0cm" in u["scene_report"]
     assert "확인 어려움" in u["scene_report"]
+
+
+def test_describe_scene_uses_scene_model():
+    npu = SceneNpu()
+    ws = WeatherSettings(api_key="x", video_source="cctv.mp4")
+    nodes = WeatherNodes(Rain45(), npu, replace(CHAT_SETTINGS, scene_model="test/scene"), ws)
+    assert nodes.describe_scene(scene_state())["scene_source"] == "npu"
+    assert npu.kwargs["model"] == "test/scene"
 
 
 def test_describe_scene_empty_or_cut():
