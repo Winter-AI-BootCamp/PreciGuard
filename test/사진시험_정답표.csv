@@ -1,0 +1,13 @@
+﻿번호,사진파일,정답,사진에서_보여야_하는_것,이렇게_답하면_틀림,장소,출처,원본_사진ID,AI_답,맞음_틀림
+1,flood_01.jpg,침수,물이 밀려오는 경계가 보임,침수 없음,부산 동구 초량제1지하차도,https://www.koreascience.or.kr/article/JAKO202607632509455.pdf#page=6,K20200723-01-pic-02,,
+2,flood_02.jpg,침수,입구부터 안쪽까지 물이 이어짐,침수 없음,부산 동구 초량제1지하차도,https://www.koreascience.or.kr/article/JAKO202607632509455.pdf#page=6,K20200723-01-pic-05,,
+3,flood_03.jpg,침수,차로 전체가 흙탕물에 잠김,침수 없음,경기 평택시 세교동 세교지하차도,https://www.newsis.com/view/NISX20240921_0002893862,K20240920-01-img-01,,
+4,flood_04.jpg,일부 침수,"한쪽 차로에 물, 옆 차로로 차 통행",전체 침수 / 침수 없음,부산 동래구 내성지하차도,https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20200903.99099001227,K20200903-02-img-01,,
+5,flood_05.jpg,침수,승용차가 물에 잠겨 있음,침수 없음,전북 전주시 혁신도시 지하차도,https://www.newsis.com/view/NISX20200808_0001122883,K20200808-02-img-01,,
+6,wet_01.jpg,침수 아님,"물이 고이지 않은 도로, 차 통행",침수,부산 동구 동구 초량 제2지하차도,https://www.aihub.or.kr/aihubdata/data/view.do?dataSetSn=71793,BS079-20230824-03,,
+7,wet_02.jpg,침수 아님,"젖은 도로, 차선이 또렷함",침수,부산 동구 동구 초량 제1지하차도,https://www.aihub.or.kr/aihubdata/data/view.do?dataSetSn=71793,BS078-20230917-04,,
+8,wet_03.jpg,침수 아님,"밤, 젖은 도로에 빛이 비침",침수,부산 동구 동구 초량 제2지하차도,https://www.aihub.or.kr/aihubdata/data/view.do?dataSetSn=71793,BS079-20230901-03,,
+9,snow_01.jpg,도로에 눈 있음,"눈 내림, 차로에 눈과 바퀴 자국",눈 없음,경기 수원시 고색사거리,https://ngochdm.github.io/TSBOW-Scenes-Public/,SW081,,
+10,snow_02.jpg,도로에 눈 있음,"제설차, 차로에 눈과 바퀴 자국",눈 없음,경남 창원시 마산 지역 도로,https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0002901255,S03-05,,
+11,snow_03.jpg,도로에 눈 거의 없음,인도와 길가에만 눈,도로 전체에 눈 쌓임,경기 수원시 (구)도청오거리,https://ngochdm.github.io/TSBOW-Scenes-Public/,SW049,,
+12,snow_04.jpg,도로에 눈 거의 없음,"차선이 보임, 길가에만 눈",도로 전체에 눈 쌓임,경기 수원시 망포지하차도위사거리,https://ngochdm.github.io/TSBOW-Scenes-Public/,SW055,,

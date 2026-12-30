@@ -1,3 +1,8 @@
 .env
 .venv/
 CLAUDE.local.md
+
+.DS_Store
+__pycache__/
+chroma_db/
+test_images/
