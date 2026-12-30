@@ -1,3 +1,11 @@
 .env
 .venv/
 CLAUDE.local.md
+.CLAUDE
+betty_workspace/chroma_db/
+betty_workspace/results/
+__pycache__/
+.pytest_cache/
+
+# 테스트 영상 (용량 큼, GitHub 100MB 제한)
+betty_workspace/data/test_video/
