@@ -1,0 +1,19 @@
+{
+  "kst": "2026-12-30T22:02:49+09:00",
+  "files": {
+    "data/safety_tags.jsonl": "b1f8405c396c19b8437e71b5665bf8d088de6f5f2e9dfe8b98d11e5b47db72b6",
+    "data/policy_check.jsonl": "1075be83f6c1cffae026fc5689390ddb2bb1c5b5a1e1d484c7ec6ffb13851dcd",
+    "integrated7.py": "0d062bcf23b02fe142e9b0aa65901dc3d59ddc77e50ca1d6e53ac929fdb0f282",
+    "safety_view.py": "8970edec1e5f170565374d14e1661242ef2fe0e805931dab1b16a193401f3ea2",
+    "service7.py": "df36b44756724e6964016510053f6e47cf55d494bd1e0e979654759784f2d54f",
+    "final_test.py": "31bd000e9109d00c8f9c83219abb8fe4d088cb91089405a97e00d1b4826fd8a2",
+    "audit/최종판_변경근거.md": "6ee96899758d33b4c2a844df3940d51d0b3b33280bcbada8a881c7f15a694947",
+    "audit/input_lock.json": "903ee6c95096f4a05000806cbd91f7cffc67f32c9fdde04eca94f7cc01239329",
+    "phase5/bridge.py": "cab087d8a2e87211429fa9f52b3f1ab7a63bd0139ee6b56d4dd2e5b804745e37",
+    "phase5/encode.py": "86460e995026c67c65724ec96257bcb2ad12cf37735bc53d5b4102b29440b1f7",
+    "phase5/engine/embed_core.py": "390ef27cdaad1ce650f1df562754d34aec72d2c74e7688e21858fb6599bc8d3a",
+    "rank6.py": "ab20f78c050e43b4fa42f6fbc62fd3588531361f055a2b6b8c36b4c491f1a36c",
+    "lookup6.py": "96b645f9dafa913fe2a74e86ef39044ad052b905c422f748cc25775a272939ea",
+    "phase5/new_scene.py": "200f9b9c5baac0804ce84eb3d12d1721cc5b83a95d26880ec879d9f584117343"
+  }
+}

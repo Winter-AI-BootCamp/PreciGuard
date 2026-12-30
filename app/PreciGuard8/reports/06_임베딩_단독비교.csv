@@ -1,0 +1,21 @@
+﻿임베딩 모델,예측 날씨 필터,평가 날씨,평가 사진,1순위 적중,복수 기준 적중률
+jhgan/ko-sroberta-multitask,미사용,rain,327,3,0.92%
+jhgan/ko-sroberta-multitask,미사용,snow,134,12,8.96%
+jhgan/ko-sroberta-multitask,사용,rain,327,3,0.92%
+jhgan/ko-sroberta-multitask,사용,snow,134,12,8.96%
+jhgan/ko-sbert-multitask,미사용,rain,327,161,49.24%
+jhgan/ko-sbert-multitask,미사용,snow,134,4,2.99%
+jhgan/ko-sbert-multitask,사용,rain,327,162,49.54%
+jhgan/ko-sbert-multitask,사용,snow,134,4,2.99%
+BM-K/KoSimCSE-bert-multitask,미사용,rain,327,120,36.70%
+BM-K/KoSimCSE-bert-multitask,미사용,snow,134,7,5.22%
+BM-K/KoSimCSE-bert-multitask,사용,rain,327,120,36.70%
+BM-K/KoSimCSE-bert-multitask,사용,snow,134,7,5.22%
+BM-K/KoSimCSE-roberta-multitask,미사용,rain,327,35,10.70%
+BM-K/KoSimCSE-roberta-multitask,미사용,snow,134,19,14.18%
+BM-K/KoSimCSE-roberta-multitask,사용,rain,327,35,10.70%
+BM-K/KoSimCSE-roberta-multitask,사용,snow,134,19,14.18%
+snunlp/KR-SBERT-V40K-klueNLI-augSTS,미사용,rain,327,55,16.82%
+snunlp/KR-SBERT-V40K-klueNLI-augSTS,미사용,snow,134,11,8.21%
+snunlp/KR-SBERT-V40K-klueNLI-augSTS,사용,rain,327,56,17.13%
+snunlp/KR-SBERT-V40K-klueNLI-augSTS,사용,snow,134,11,8.21%

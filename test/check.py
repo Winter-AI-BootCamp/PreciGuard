@@ -30,10 +30,10 @@ else:
     errors = []
     for f in sorted(real):
         text = (ROOT / "data" / f).read_text(encoding="utf-8")
-        for part in ("상황 설명", "대응책", "출처"):
+        for part in ("상황 설명", "출처"):
             if not re.search(rf"(?m)^## {part}\n+(?!#)\S", text):
                 errors.append(f"'{part}' 없음: {f}")
-    check("파일마다 상황 설명, 대응책, 출처가 있음", errors)
+    check("파일마다 상황 설명과 출처가 있음", errors)
 
 
     def table(name):

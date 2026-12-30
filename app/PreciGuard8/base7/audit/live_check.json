@@ -1,0 +1,24 @@
+[
+ {
+  "id": "AC4465-01",
+  "category": "rain",
+  "models": [
+   "furiosa-ai/gemma-4-31B-it-FP8-block",
+   "furiosa-ai/EXAONE-4.5-33B-FP8"
+  ],
+  "status": "HOLD",
+  "reason": "피해 또는 통행 공간 불명",
+  "six_fields": true
+ },
+ {
+  "id": "J11-01",
+  "category": "snow",
+  "models": [
+   "furiosa-ai/gemma-4-31B-it-FP8-block",
+   "furiosa-ai/EXAONE-4.5-33B-FP8"
+  ],
+  "status": "HOLD",
+  "reason": "피해 또는 통행 공간 불명",
+  "six_fields": true
+ }
+]
