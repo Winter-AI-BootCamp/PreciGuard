@@ -3,7 +3,7 @@
 실행: betty_workspace 폴더에서
     uv run python -m scripts.weather_monitor            # 계속 감시 (Ctrl+C로 종료)
     uv run python -m scripts.weather_monitor --once     # 한 번만 측정
-    uv run python -m scripts.weather_monitor --no-npu   # NPU 없이 (사진·영상 판정 대신 기상청 기준표)
+    uv run python -m scripts.weather_monitor --no-npu   # NPU 없이 (사진 판정 대신 기상청 기준표, 영상 판정·상황 보고·조치 추천 생략)
     uv run python -m scripts.weather_monitor --no-rag   # 영상 감시 뒤 사례 기반 조치 추천을 만들지 않는다
     uv run python -m scripts.weather_monitor --no-mail       # 담당자 메일을 보내지 않는다
     uv run python -m scripts.weather_monitor --mail-dry-run  # 메일을 보내지 않고 results/mail_outbox/에 .eml로 저장
@@ -126,7 +126,7 @@ def build_rag_nodes(chat: ChatClient, settings: Settings) -> RAGNodes | None:
 def parse_args(argv: list[str] | None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description="날씨 자동 감시 (기상청 초단기실황 → 날씨 그래프 반복 실행)")
     p.add_argument("--once", action="store_true", help="한 번만 측정하고 끝낸다")
-    p.add_argument("--no-npu", action="store_true", help="NPU를 쓰지 않는다 (사진·영상 판정, 상황 보고 생략)")
+    p.add_argument("--no-npu", action="store_true", help="NPU를 쓰지 않는다 (사진·영상 판정, 상황 보고, 조치 추천 생략)")
     p.add_argument("--no-rag", action="store_true", help="영상 감시 뒤 사례 기반 조치 추천을 만들지 않는다")
     p.add_argument("--no-mail", action="store_true", help="담당자 메일을 보내지 않는다")
     p.add_argument("--mail-dry-run", action="store_true",

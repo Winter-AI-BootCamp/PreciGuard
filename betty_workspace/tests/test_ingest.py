@@ -67,7 +67,7 @@ def test_retriever_similarity_and_order(collection):
     add_cases(collection, [("C1", "rain", [0.0, 1.0]), ("C2", "rain", [1.0, 0.0]), ("C3", "rain", [0.6, 0.8])])
     query = format_query("물이 참")
     embedder = FakeEmbedder({query: [1.0, 0.0]})
-    docs = Retriever(embedder, collection, top_k=3).search("물이 참")
+    docs = Retriever(embedder, collection, top_k=3).search_many(["물이 참"])
     assert embedder.calls[-1] == [query]  # 질의는 Instruct 접두어를 붙여 임베딩
     assert [d.id for d in docs] == ["C2", "C3", "C1"]
     assert [round(d.similarity, 4) for d in docs] == [1.0, 0.6, 0.0]
@@ -76,8 +76,8 @@ def test_retriever_similarity_and_order(collection):
 
 def test_default_top_k_is_three(collection):
     add_cases(collection, [(f"C{i}", "rain", [1.0, i / 10]) for i in range(5)])
-    assert len(Retriever(FakeEmbedder(), collection).search("q")) == 3
-    assert len(Retriever(FakeEmbedder(), collection).search("q", top_k=4)) == 4
+    assert len(Retriever(FakeEmbedder(), collection).search_many(["q"])) == 3
+    assert len(Retriever(FakeEmbedder(), collection).search_many(["q"], top_k=4)) == 4
 
 
 def test_precip_preference_first_then_fill(collection):
@@ -86,7 +86,7 @@ def test_precip_preference_first_then_fill(collection):
         ("R1", "rain", [1.0, 0.0]), ("R2", "rain", [0.9, 0.1]),
         ("S1", "snow", [0.5, 0.5]), ("M1", "mixed", [0.1, 0.9]),
     ])
-    docs = Retriever(FakeEmbedder(), collection, top_k=3).search("q", precip_type="snow")
+    docs = Retriever(FakeEmbedder(), collection, top_k=3).search_many(["q"], precip_type="snow")
     assert [d.id for d in docs] == ["S1", "M1", "R1"]
 
 
@@ -95,13 +95,13 @@ def test_precip_preference_enough_matches(collection):
         ("S1", "snow", [1.0, 0.0]), ("R1", "rain", [0.9, 0.1]), ("R2", "rain", [0.5, 0.5]),
         ("R3", "rain", [0.1, 0.9]),
     ])
-    docs = Retriever(FakeEmbedder(), collection, top_k=3).search("q", precip_type="rain")
+    docs = Retriever(FakeEmbedder(), collection, top_k=3).search_many(["q"], precip_type="rain")
     assert [d.id for d in docs] == ["R1", "R2", "R3"]  # 비 사례가 3건 있으면 눈 사례(S1)는 안 나온다
 
 
 def test_mixed_searches_all(collection):
     add_cases(collection, [("R1", "rain", [1.0, 0.0]), ("S1", "snow", [0.9, 0.1]), ("M1", "mixed", [0.0, 1.0])])
-    docs = Retriever(FakeEmbedder(), collection, top_k=2).search("q", precip_type="mixed")
+    docs = Retriever(FakeEmbedder(), collection, top_k=2).search_many(["q"], precip_type="mixed")
     assert [d.id for d in docs] == ["R1", "S1"]
 
 

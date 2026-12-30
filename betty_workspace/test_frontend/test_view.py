@@ -8,7 +8,8 @@ import pytest
 
 from preciguard.clients import ChatResult
 from preciguard.config import WeatherSettings
-from preciguard.weather_graph import build_weather_graph, run_weather_check
+from preciguard.state import initial_weather_state
+from preciguard.weather_graph import build_weather_graph, invoke_traced
 from preciguard.weather_nodes import WeatherNodes
 from test_frontend.view import (
     COLORS,
@@ -20,6 +21,9 @@ from test_frontend.view import (
     graph_dot,
     graph_edges,
     interval_text,
+    monitor_schedule_view,
+    replay_state,
+    schedule_view,
     verdict_view,
 )
 
@@ -45,7 +49,7 @@ def run_sim(pty, rn1, chat=None, image_dir=None, photo=None):
     nodes = WeatherNodes(SimulatedWeather(pty, rn1), chat, settings, ws, rng=FixedImageChoice(photo, random.Random(0)),
                          video_monitor_factory=lambda source, ptype: NoVideo())
     app = build_weather_graph(nodes)
-    return app, run_weather_check(app, NOW)
+    return app, invoke_traced(app, initial_weather_state(NOW))
 
 
 class NoVideo:
@@ -426,3 +430,91 @@ def test_video_notice():
     assert "NPU" in video_notice({"alert": True}, False, "")
     text = video_notice({"alert": True}, True, "감시 중 (watch_video) · 판정 3장")
     assert "판정 3장" in text and VIDEO_NAV in text
+
+
+# ---------------------------------------------------------------------------
+# 앞으로의 조회 일정 4회
+# ---------------------------------------------------------------------------
+
+WS = WeatherSettings(api_key="x")
+
+
+def test_schedule_view_interval_and_slot_reasons():
+    state = {"checked_at": datetime(2026, 12, 30, 13, 25), "interval_min": 180,
+             "next_check_at": datetime(2026, 12, 30, 16, 10)}
+    v = schedule_view(state, WS, datetime(2026, 12, 30, 13, 25))
+    assert v["state"] == "주의 · 3시간 간격"
+    assert [i["time"] for i in v["items"]] == ["12-30 16:10", "12-30 18:10", "12-30 21:10", "12-31 00:10"]
+    assert [i["reason"] for i in v["items"]] == ["그래프가 정함", "예상 · 정시", "예상 · 3시간 간격", "예상 · 3시간 간격"]
+    assert v["items"][0]["left"] == "2시간 45분 후"
+
+
+def test_schedule_view_alert_error_normal():
+    now = datetime(2026, 12, 30, 13, 25)
+    alert = schedule_view({"alert": True, "interval_min": None, "next_check_at": datetime(2026, 12, 30, 14, 10)}, WS, now)
+    assert alert["state"] == "경고 · 1시간마다 다시 측정"
+    assert [i["time"] for i in alert["items"]] == ["12-30 14:10", "12-30 15:10", "12-30 16:10", "12-30 17:10"]
+    assert alert["items"][1]["reason"] == "예상 · 경고 1시간"
+
+    err = schedule_view({"error": "KmaApiError", "next_check_at": datetime(2026, 12, 30, 13, 55)}, WS, now)
+    assert err["state"] == "조회 오류 · 30분 뒤 재시도"
+    assert [i["reason"] for i in err["items"]][1:] == ["예상 · 재시도 30분"] * 3
+
+    normal = schedule_view({"next_check_at": datetime(2026, 12, 30, 18, 10)}, WS, now)
+    assert normal["state"] == "정상 · 정시 조회"
+    assert [i["time"] for i in normal["items"]] == ["12-30 18:10", "12-31 00:10", "12-31 06:10", "12-31 12:10"]
+    assert schedule_view({"checked_at": now}, WS, now) is None  # 아직 다음 시각이 없음 (측정 중)
+
+
+def test_schedule_view_follows_simulated_rain():
+    """시뮬레이션 강수량을 바꿔 측정하면 그래프 판정이 바뀌고 일정도 따라 바뀐다."""
+    def run_sim(rn1):
+        app = build_weather_graph(WeatherNodes(SimulatedWeather(1, rn1), None, None, WS))
+        return invoke_traced(app, initial_weather_state(NOW))
+    light, heavy, alert = run_sim(5.0), run_sim(25.0), run_sim(45.0)
+    assert schedule_view(light, WS, NOW)["state"] == "정상 · 정시 조회"
+    assert schedule_view(heavy, WS, NOW)["state"] == "주의 · 2시간 간격"
+    assert schedule_view(alert, WS, NOW)["state"] == "경고 · 1시간마다 다시 측정"
+    assert [i["time"] for i in schedule_view(heavy, WS, NOW)["items"]][:2] == ["12-30 15:10", "12-30 17:10"]
+
+
+def test_monitor_schedule_view():
+    now = datetime(2026, 12, 30, 13, 25)
+    status = {"next_check_at": "2026-12-30T14:10:00", "last_level": "60m", "last_alert": False}
+    v = monitor_schedule_view(status, WS, now)
+    assert v["state"] == "주의 · 1시간 간격"
+    assert [i["time"] for i in v["items"]] == ["12-30 14:10", "12-30 15:10", "12-30 16:10", "12-30 17:10"]
+    assert v["items"][0]["reason"] == "자동 감시가 정함"
+    assert monitor_schedule_view({**status, "last_alert": True}, WS, now)["state"].startswith("경고")
+    assert monitor_schedule_view({**status, "last_error": "KmaApiError"}, WS, now)["state"].startswith("조회 오류")
+    assert monitor_schedule_view({"next_check_at": None}, WS, now) is None
+    assert monitor_schedule_view(None, WS, now) is None
+
+
+# ---------------------------------------------------------------------------
+# 다시 보기 시작 State
+# ---------------------------------------------------------------------------
+
+
+def test_replay_state_keeps_alert_and_clears_video_results():
+    prev = {
+        "checked_at": NOW, "precip_type": "rain", "rn1_mm": 45.0, "alert": True, "alert_reason": "45mm",
+        "depth_cm": 6.0, "next_check_at": datetime(2026, 12, 30, 14, 10), "video_source": "old.mp4",
+        "video_status": "confirmed", "video_samples": [{"t": 1}], "scene_report": "보고", "scene_frame": b"x",
+        "documents": ["CASE-001"], "search_query": "q", "question": "상황", "answer": "추천",
+        "final_answer": "최종", "recommend_error": "", "rag_error": None,
+        "route": ["get_weather", "assess_rain", "estimate_depth", "alert", "watch_video", "describe_scene",
+                  "retrieve", "generate", "finalize"],
+        "timings": [{"node": "estimate_depth", "seconds": 1.0}, {"node": "watch_video", "seconds": 9.0}],
+        "llm_calls": [{"node": "estimate_depth"}, {"node": "describe_scene"}, {"node": "generate"}],
+    }
+    s = replay_state(prev, "new.mp4")
+    assert s["alert"] is True and s["depth_cm"] == 6.0 and s["next_check_at"] == prev["next_check_at"]
+    assert s["video_source"] == "new.mp4"
+    for key in ("video_status", "video_samples", "scene_report", "scene_frame", "answer", "final_answer"):
+        assert key not in s
+    assert s["documents"] == [] and s["search_query"] == "" and s["question"] == ""
+    assert s["route"] == ["get_weather", "assess_rain", "estimate_depth", "alert"]
+    assert [t["node"] for t in s["timings"]] == ["estimate_depth"]
+    assert [c["node"] for c in s["llm_calls"]] == ["estimate_depth"]
+    assert prev["video_status"] == "confirmed"  # 이전 실행 State는 건드리지 않는다

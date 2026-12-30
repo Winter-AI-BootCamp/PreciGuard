@@ -175,6 +175,22 @@ def next_check_at(
     return min(aligned, slot)
 
 
+def upcoming_checks(
+    first: datetime | None, level: Level, settings: WeatherSettings, n: int = 4, *, error: bool = False
+) -> list[datetime]:
+    """앞으로의 측정 시각 n개 (화면 표시용).
+
+    첫 시각은 그래프가 정한 next_check_at, 그 뒤는 지금 판정(level·error)이 이어진다고 보고
+    next_check_at을 반복 적용한 예상 시각이다. 실제 일정은 측정할 때마다 그 날씨로 다시 정해진다.
+    """
+    if first is None:
+        return []
+    times = [first]
+    while len(times) < n:
+        times.append(next_check_at(times[-1], level, settings, error=error))
+    return times
+
+
 def ncst_base(now: datetime, data_minute: int = 10) -> datetime:
     """요청할 초단기실황 기준 시각(정시). 아직 제공 전(정시+data_minute 전)이면 한 시간 전."""
     base = now.replace(minute=0, second=0, microsecond=0)

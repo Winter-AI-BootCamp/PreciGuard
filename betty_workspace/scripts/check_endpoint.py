@@ -1,4 +1,4 @@
-"""RNGD endpoint 확인 스크립트 (작업 1.6/1.7).
+"""RNGD endpoint 확인 스크립트 (채팅·스트리밍·reasoning 끄기·임베딩·이미지 입력).
 
 실행: betty_workspace 폴더에서
     uv run python -m scripts.check_endpoint

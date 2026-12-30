@@ -26,7 +26,7 @@ PREFERRED_PRECIP = {
 
 
 class Embedder(Protocol):
-    def embed(self, texts: Sequence[str]) -> list[list[float]]: ...
+    def embed(self, texts: Sequence[str], *, trace_name: str = ...) -> list[list[float]]: ...
 
 
 @dataclass(frozen=True)
@@ -75,10 +75,6 @@ class Retriever:
         self.embedder = embedder
         self.collection = collection
         self.top_k = top_k
-
-    def search(self, query: str, top_k: int | None = None, precip_type: str | None = None) -> list[RetrievedDoc]:
-        """상황 문장으로 top-k 검색. 유사도가 높은 순서로 돌려준다."""
-        return self.search_many([query], top_k=top_k, precip_type=precip_type)
 
     def search_many(
         self, queries: Sequence[str], top_k: int | None = None, precip_type: str | None = None

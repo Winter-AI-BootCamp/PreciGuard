@@ -1,10 +1,12 @@
 """LangGraph 사례 검색·추천 노드 (retrieve → generate → finalize).
 
 RAGNodes가 채팅 클라이언트·검색기·설정을 받아 노드를 메서드로 가진다.
+node 데코레이터와 llm_call_record는 날씨 노드(weather_nodes.WeatherNodes)도 같이 쓴다.
 모든 노드는 공통으로:
 - 실행 시간을 재서 route, timings에 기록한다 (reducer로 덧붙여짐)
 - LLM을 호출하면 측정값을 llm_calls에 기록한다
-- 예외가 나도 그래프를 멈추지 않고 error에 저장한다 (키·URL은 가림)
+- 예외가 나도 그래프를 멈추지 않고 error에 저장한다 (키·URL은 가림).
+  날씨 그래프는 RAG 노드(retrieve·generate·finalize)의 error를 rag_error로 옮긴다
 - Langfuse 트레이싱이 켜져 있으면 노드마다 관측(span)을 하나 남긴다 (입력=State 요약, 출력=다듬은 update)
 """
 

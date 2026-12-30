@@ -1,4 +1,5 @@
-"""담당자 메일 알림 (SMTP). 자동 감시(monitor.WeatherMonitor)가 부른다. 대시보드는 보내지 않는다.
+"""담당자 메일 알림 (SMTP). 자동 감시(monitor.WeatherMonitor)와 대시보드(test_frontend/runner.GraphRun)가 부른다.
+대시보드는 경고 발생·판독 결과·경고 해제만 보내고, 시뮬레이션 메일은 test_tag로 제목에 [시험]을 붙인다.
 
 보내는 메일:
 1. 경고 발생 (즉시): 그래프가 경고를 내자마자, 영상 판독 전. 강수량·경고 근거.
@@ -35,6 +36,8 @@ from .config import find_dotenv_upward
 from .tracing import mask_text, secret_values
 
 PREFIX = "[PreciGuard]"
+TEST_TAG = "[시험]"
+TEST_NOTICE = "※ 대시보드 시뮬레이션 시험 메일입니다. 실제 상황이 아닙니다."
 PTYPE_TEXT = {"rain": "비", "snow": "눈", "mixed": "진눈깨비", "none": "맑음"}
 VIDEO_TEXT = {
     "confirmed": "침수 확인",
@@ -310,13 +313,16 @@ def build_system_error(errors: list[SystemFault], state: Mapping[str, Any], plac
 
 
 class Notifier:
-    def __init__(self, sender: Sender, settings: MailSettings, place: str = "-") -> None:
+    def __init__(self, sender: Sender, settings: MailSettings, place: str = "-", *, test_tag: bool = False) -> None:
         self.sender = sender
         self.settings = settings
         self.place = place
+        self.test_tag = test_tag  # 시뮬레이션 메일: 제목 앞 [시험], 본문 첫 줄 안내
         self._secrets = secret_values() + [settings.password]
 
     def _message(self, subject: str, body: str, attachment: bytes | None = None) -> EmailMessage:
+        if self.test_tag:
+            subject, body = f"{TEST_TAG} {subject}", f"{TEST_NOTICE}\n\n{body}"
         msg = EmailMessage()
         msg["Subject"] = mask_text(subject, self._secrets)
         msg["From"] = self.settings.sender

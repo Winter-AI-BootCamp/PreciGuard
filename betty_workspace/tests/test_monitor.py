@@ -49,7 +49,7 @@ def weather_state(now, *, alert=False, error=None, next_in=60, ptype="rain", rn1
 
 
 class FakeApp:
-    """invoke마다 scripts의 다음 함수(now → State)를 부른다."""
+    """stream(안에서 invoke)마다 scripts의 다음 함수(now → State)를 부른다."""
 
     def __init__(self, *scripts):
         self.scripts = list(scripts)
