@@ -1,0 +1,83 @@
+"""config.py 테스트. 실제 .env는 읽지 않는다(use_dotenv=False)."""
+
+import pytest
+
+from preciguard import config
+from preciguard.config import MissingEnvError, Settings, load_settings
+
+FAKE_ENV = {
+    "FURIOSA_RNGD_API": "sk-test-secret-key",
+    "RNGD_BASE_URL": "https://chat.example.invalid/v1",
+    "RNGD_CHAT_MODEL": "test/chat-model",
+    "RNGD_EMBED_BASE_URL": "https://embed.example.invalid/v1",
+    "RNGD_EMBED_MODEL": "test/embed-model",
+}
+
+
+@pytest.fixture
+def fake_env(monkeypatch):
+    for name, value in FAKE_ENV.items():
+        monkeypatch.setenv(name, value)
+    return monkeypatch
+
+
+def test_load_settings_reads_env(fake_env):
+    s = load_settings(use_dotenv=False)
+    assert isinstance(s, Settings)
+    assert s.api_key == FAKE_ENV["FURIOSA_RNGD_API"]
+    assert s.chat_base_url == FAKE_ENV["RNGD_BASE_URL"]
+    assert s.embed_base_url == FAKE_ENV["RNGD_EMBED_BASE_URL"]
+    assert s.chat_model == "test/chat-model"
+    assert s.embed_model == "test/embed-model"
+
+
+def test_defaults(fake_env):
+    s = load_settings(use_dotenv=False)
+    assert s.top_k == 3  # 관리자에게 보여줄 비슷한 사례 수
+    assert s.generate_max_tokens == 2048
+
+
+def test_overrides(fake_env):
+    s = load_settings(use_dotenv=False, top_k=5, generate_reasoning=False)
+    assert s.top_k == 5
+    assert s.generate_reasoning is False
+
+
+@pytest.mark.parametrize("missing", config.REQUIRED_ENV_VARS)
+def test_missing_env_names_variable(fake_env, missing):
+    fake_env.delenv(missing)
+    with pytest.raises(MissingEnvError) as exc:
+        load_settings(use_dotenv=False)
+    message = str(exc.value)
+    assert missing in message
+    for value in FAKE_ENV.values():
+        assert value not in message
+
+
+def test_repr_hides_secrets(fake_env):
+    text = repr(load_settings(use_dotenv=False))
+    assert FAKE_ENV["FURIOSA_RNGD_API"] not in text
+    assert FAKE_ENV["RNGD_BASE_URL"] not in text
+    assert FAKE_ENV["RNGD_EMBED_BASE_URL"] not in text
+    assert "test/chat-model" in text
+
+
+def test_paths_are_absolute_under_workspace():
+    ws = config.WORKSPACE_DIR
+    assert ws.is_absolute()
+    assert ws.name == "betty_workspace"
+    for path in (
+        config.CASES_PATH,
+        config.SCENARIOS_PATH,
+        config.CHROMA_DIR,
+        config.RESULTS_DIR,
+    ):
+        assert path.is_absolute()
+        assert ws in path.parents
+
+
+def test_find_dotenv_upward(tmp_path):
+    (tmp_path / ".env").write_text("X=1", encoding="utf-8")
+    nested = tmp_path / "a" / "b"
+    nested.mkdir(parents=True)
+    assert config.find_dotenv_upward(nested) == tmp_path / ".env"
