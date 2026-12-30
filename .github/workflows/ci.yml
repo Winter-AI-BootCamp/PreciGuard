@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [test, develop, main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 코드 가져오기
+        uses: actions/checkout@v7
+      - name: uv 준비
+        uses: astral-sh/setup-uv@v10.4.2
+      - name: 자료와 코드 검사
+        run: uv run --no-project python test/check.py
+      - name: 설치 확인
+        run: uv sync --locked
+      - name: 주요 라이브러리 확인
+        run: uv run --locked python -c "import streamlit, chromadb, langchain_openai; print('OK')"
