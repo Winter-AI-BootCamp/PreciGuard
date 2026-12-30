@@ -37,6 +37,13 @@ REQUIRED_ENV_VARS = (
     "RNGD_EMBED_MODEL",
 )
 
+# 선택 환경 변수 → Settings 필드 (노드별 채팅 모델, 비우면 RNGD_CHAT_MODEL)
+NODE_MODEL_ENV_VARS = {
+    "RNGD_DEPTH_MODEL": "depth_model",
+    "RNGD_SCENE_MODEL": "scene_model",
+    "RNGD_GENERATE_MODEL": "generate_model",
+}
+
 
 def find_dotenv_upward(start: Path = WORKSPACE_DIR) -> Path | None:
     """start부터 상위 폴더로 올라가며 처음 만나는 .env 경로를 돌려준다."""
@@ -60,6 +67,11 @@ class Settings:
     chat_model: str
     embed_model: str
 
+    # 노드별 채팅 모델 (같은 RNGD endpoint). 비우면 chat_model을 쓴다 (__post_init__에서 채움)
+    depth_model: str = ""  # estimate_depth·watch_video (사진·영상 깊이 판정은 같은 모델이어야 한다)
+    scene_model: str = ""  # describe_scene
+    generate_model: str = ""  # generate (추천 조치)
+
     # 사례 검색 (retrieve → generate → finalize, 유사도로 거르지 않는다)
     top_k: int = 3  # 관리자에게 보여줄 비슷한 사례 수
 
@@ -70,6 +82,11 @@ class Settings:
     generate_reasoning: bool = False
     aux_max_tokens: int = 256
     request_timeout: float = 60.0
+
+    def __post_init__(self) -> None:
+        for name in NODE_MODEL_ENV_VARS.values():
+            if not getattr(self, name):
+                object.__setattr__(self, name, self.chat_model)
 
 
 def load_settings(*, use_dotenv: bool = True, **overrides) -> Settings:
@@ -89,13 +106,15 @@ def load_settings(*, use_dotenv: bool = True, **overrides) -> Settings:
             "필수 환경 변수가 없습니다: " + ", ".join(missing) + " (루트 .env.example 참고)"
         )
 
+    node_models = {field_name: os.environ.get(env_name, "").strip()
+                   for env_name, field_name in NODE_MODEL_ENV_VARS.items()}
     return Settings(
         api_key=os.environ["FURIOSA_RNGD_API"],
         chat_base_url=os.environ["RNGD_BASE_URL"],
         embed_base_url=os.environ["RNGD_EMBED_BASE_URL"],
         chat_model=os.environ["RNGD_CHAT_MODEL"],
         embed_model=os.environ["RNGD_EMBED_MODEL"],
-        **overrides,
+        **{**node_models, **overrides},
     )
 
 

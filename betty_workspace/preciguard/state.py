@@ -23,6 +23,7 @@ class LLMCall(TypedDict, total=False):
     """LLM 호출 1회의 측정값 (시간 단위: 초, 네트워크 포함)."""
 
     node: str
+    model: str | None  # 호출에 쓴 모델 (노드별 모델)
     reasoning: bool  # reasoning을 켜고 호출했는지
     total_time: float | None
     ttft_reasoning: float | None

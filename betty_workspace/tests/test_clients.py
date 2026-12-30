@@ -182,6 +182,22 @@ def test_complete_reasoning_off_by_default():
     assert result.completion_tokens == 7
 
 
+def test_complete_model_override():
+    client, completions = fake_chat_client(make_response("ok"))
+    chat = ChatClient(SETTINGS, client=client, clock=fake_clock([0, 1, 2, 3]))
+    assert chat.complete([]).model == "test/chat"  # 기본: settings.chat_model
+    result = chat.complete([], model="test/depth")
+    assert [c["model"] for c in completions.calls] == ["test/chat", "test/depth"]
+    assert result.model == "test/depth"
+
+
+def test_stream_model_override():
+    client, completions = fake_chat_client(iter([usage_chunk()]))
+    result = ChatClient(SETTINGS, client=client, clock=fake_clock([0, 1, 2])).stream([], model="test/gen")
+    assert completions.calls[0]["model"] == "test/gen"
+    assert result.model == "test/gen"
+
+
 def test_complete_merges_extra_body():
     client, completions = fake_chat_client(make_response("ok"))
     ChatClient(SETTINGS, client=client, clock=fake_clock([0, 1])).complete(

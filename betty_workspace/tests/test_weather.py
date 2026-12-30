@@ -2,6 +2,7 @@
 
 import json
 import random
+from dataclasses import replace
 from datetime import datetime
 
 import pytest
@@ -351,8 +352,10 @@ class FakeNpu:
         self.exc = exc
         self.images = []
         self.texts = []
+        self.models = []
 
     def complete(self, messages, **kwargs):
+        self.models.append(kwargs.get("model"))
         assert messages[0]["content"] == DEPTH_SYSTEM
         assert kwargs.get("reasoning") is False
         parts = messages[1]["content"]
@@ -367,11 +370,11 @@ class FakeNpu:
 NOW = dt("2026-12-30 13:25")
 
 
-def run(weather, chat=None, now=NOW, weather_settings=WEATHER, image_dir=None):
+def run(weather, chat=None, now=NOW, weather_settings=WEATHER, image_dir=None, chat_settings=CHAT_SETTINGS):
     if image_dir is not None:
         weather_settings = WeatherSettings(**{**weather_settings.__dict__, "image_dir": image_dir})
     nodes = WeatherNodes(
-        weather, chat, CHAT_SETTINGS if chat else None, weather_settings, rng=random.Random(0),
+        weather, chat, chat_settings if chat else None, weather_settings, rng=random.Random(0),
         video_monitor_factory=lambda source, ptype: NoVideo(),  # 실제 영상을 열지 않는다
     )
     return run_weather_check(build_weather_graph(nodes), now)
@@ -429,6 +432,14 @@ def test_photo_4cm_alerts(tmp_path):
     assert s["depth_cm"] == 4.0 and s["depth_confidence"] == "보통"
     assert s["alert_reason"] == "사진 추정 깊이 4cm (4cm 이상)"
     assert [c["node"] for c in s["llm_calls"]] == ["estimate_depth"]
+    assert npu.models == ["test/chat"]  # 깊이 판정 모델을 따로 정하지 않으면 채팅 모델
+
+
+def test_photo_uses_depth_model(tmp_path):
+    npu = FakeNpu(depth=4)
+    settings = replace(CHAT_SETTINGS, depth_model="test/depth")
+    run(obs(1, 12.0), chat=npu, image_dir=make_image_dir(tmp_path), chat_settings=settings)
+    assert npu.models == ["test/depth"]
 
 
 @pytest.mark.parametrize(

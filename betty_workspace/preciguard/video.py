@@ -111,13 +111,17 @@ def encode_jpeg(frame: np.ndarray, quality: int = 85) -> bytes:
 # ---------------------------------------------------------------------------
 
 
-def estimate_frame(chat: Any, max_tokens: int, jpeg: bytes, ptype: str) -> dict[str, Any]:
-    """프레임 한 장 깊이 추정. 예외를 내지 않고 note에 적는다 (키·주소가 섞일 수 있어 예외 종류만)."""
+def estimate_frame(chat: Any, max_tokens: int, jpeg: bytes, ptype: str,
+                   model: str | None = None) -> dict[str, Any]:
+    """프레임 한 장 깊이 추정. 예외를 내지 않고 note에 적는다 (키·주소가 섞일 수 있어 예외 종류만).
+
+    model이 None이면 채팅 클라이언트의 기본 모델(settings.chat_model).
+    """
     out: dict[str, Any] = {"depth_cm": None, "confidence": None, "reason": "", "note": "", "seconds": None}
     try:
         result = chat.complete(
             build_depth_messages(ptype, jpeg, "frame.jpg"), max_tokens=max_tokens, reasoning=False,
-            trace_name="judge-video-frame",
+            trace_name="judge-video-frame", model=model,
         )
     except Exception as exc:
         out["note"] = f"NPU 오류: {type(exc).__name__}"
@@ -295,6 +299,7 @@ class VideoDepthMonitor:
         sleep: Callable[[float], None] = time.sleep,
         executor_factory: Callable[[int], Executor] | None = None,  # 테스트에서 가짜 실행기
         poll_sec: float = 0.02,
+        model: str | None = None,  # 깊이 판정 모델 (None이면 채팅 클라이언트 기본 모델)
     ) -> None:
         if interval_sec <= 0:
             raise ValueError("interval_sec는 0보다 커야 합니다")
@@ -312,6 +317,7 @@ class VideoDepthMonitor:
         self.sleep = sleep
         self.executor_factory = executor_factory or (lambda n: ThreadPoolExecutor(max_workers=n))
         self.poll = poll_sec
+        self.model = model
         self.skipped = 0  # 동시 요청이 꽉 차 건너뛴 프레임 수 (realtime)
 
     @classmethod
@@ -330,7 +336,7 @@ class VideoDepthMonitor:
         )
 
     def _estimate(self, small: np.ndarray) -> dict[str, Any]:
-        return estimate_frame(self.chat, self.max_tokens, encode_jpeg(small), self.ptype)
+        return estimate_frame(self.chat, self.max_tokens, encode_jpeg(small), self.ptype, self.model)
 
     def _finish(self, item: _Pending) -> VideoStep:
         est = item.future.result()  # _estimate는 예외를 내지 않는다

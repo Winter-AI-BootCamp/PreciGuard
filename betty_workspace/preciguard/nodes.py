@@ -36,6 +36,7 @@ RECOMMEND_ERROR_MESSAGE = "- 추천 조치를 만들지 못했습니다. 위 사
 def llm_call_record(node: str, result: ChatResult, reasoning: bool) -> LLMCall:
     return {
         "node": node,
+        "model": result.model,
         "reasoning": reasoning,
         "total_time": result.total_time,
         "ttft_reasoning": result.ttft_reasoning,
@@ -192,6 +193,7 @@ class RAGNodes:
             max_tokens=self.settings.generate_max_tokens,
             reasoning=reasoning,
             trace_name="generate-recommendation",
+            model=self.settings.generate_model,
         )
         return {
             "question": situation,
