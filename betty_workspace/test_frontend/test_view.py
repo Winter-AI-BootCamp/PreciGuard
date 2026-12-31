@@ -256,7 +256,16 @@ def test_scene_report_markdown():
     assert "**[주변 구조물]**" in md and "- 옹벽\n- 가로등" in md
 
 
-from test_frontend.view import alert_brief, release_view  # noqa: E402
+from test_frontend.view import alert_brief, carry_prev_alert, release_view  # noqa: E402
+
+
+def test_carry_prev_alert_skips_error_runs():
+    brief = {"alert_reason": "기상청 강수량 45mm", "checked_at": NOW}
+    alert_run = {"alert": True, "alert_reason": "기상청 강수량 45mm", "checked_at": NOW}
+    assert carry_prev_alert(None, None) is None  # 첫 측정
+    assert carry_prev_alert(alert_run, None) == brief
+    assert carry_prev_alert({"alert": False, "error": "get_weather: X"}, brief) == brief  # 오류면 앞의 경고를 이어받는다
+    assert carry_prev_alert({"alert": False}, brief) is None  # 정상 측정 뒤에는 넘기지 않는다
 
 
 def test_alert_brief_only_for_alert_states():
@@ -343,7 +352,7 @@ def test_monitor_view_alert_release_error():
 # ---------------------------------------------------------------------------
 
 from preciguard.cases import compose_final_answer  # noqa: E402
-from preciguard.config import NO_EVIDENCE_MESSAGE  # noqa: E402
+from preciguard.cases import unsourced_notice  # noqa: E402
 from preciguard.ingest import RetrievedDoc  # noqa: E402
 from preciguard.nodes import RECOMMEND_ERROR_MESSAGE  # noqa: E402
 from test_frontend.view import case_rows, guide_view, rule_rows  # noqa: E402
@@ -403,11 +412,20 @@ def test_guide_view_generate_error_keeps_cases():
     assert "추천 조치를 만들지 못했습니다" in v["recommendation"]
 
 
-def test_guide_view_no_cases_and_error():
-    nc = guide_view({"route": RAG_ROUTE + ["guide_fallback"], "final_answer": NO_EVIDENCE_MESSAGE,
-                     "no_evidence": True, "search_query": "측정값 문장", "documents": []})
-    assert nc["status"] == "no_cases" and nc["message"] == NO_EVIDENCE_MESSAGE
-    assert nc["caption"] == "검색 문장: 측정값 문장"
+def test_guide_view_unsourced_rejected_and_error():
+    final = compose_final_answer([], f"{unsourced_notice(0.55)}\n{RECOMMEND}")
+    nc = guide_view({"route": RAG_ROUTE + ["generate", "finalize"], "final_answer": final, "no_evidence": True,
+                     "search_query": "측정값 문장", "documents": [], "rules": [], "top_similarity": 0.41,
+                     "rejected": [{"doc_id": "CASE-001", "kind": "case", "similarity": 0.41},
+                                  {"doc_id": "홍수_039", "kind": "rule", "similarity": 0.38}]})
+    assert nc["status"] == "ok" and nc["unsourced"] is True and nc["cases"] == [] and nc["rules"] == []
+    assert nc["rejected"] == [{"번호": "CASE-001", "종류": "사례", "유사도": 0.41},
+                              {"번호": "홍수_039", "종류": "규정", "유사도": 0.38}]
+    assert "출처 없이 만든 일반 권고" in nc["recommendation"]
+    assert nc["caption"] == "검색 문장: 측정값 문장 · 최고 유사도 0.41"
+    ok = guide_view({"route": RAG_ROUTE + ["generate", "finalize"], "final_answer": GUIDE_FINAL, "documents": [DOC],
+                     "unsourced_items": 2})
+    assert ok["unsourced"] is False and ok["unsourced_items"] == 2 and ok["rejected"] == []
     err = guide_view({"route": RAG_ROUTE + ["guide_fallback"], "final_answer": "오류 안내",
                       "rag_error": "retrieve: RuntimeError", "no_evidence": False})
     assert err["status"] == "error" and err["message"] == "오류 안내 (retrieve: RuntimeError)"

@@ -637,12 +637,11 @@ def test_video_max_sec_from_env(monkeypatch):
 # watch_video 뒤 사례 기반 조치 추천 (retrieve → generate → finalize | guide_fallback)
 # ---------------------------------------------------------------------------
 
-from preciguard.cases import CASES_HEADING, RECOMMEND_HEADING, split_final_answer  # noqa: E402
-from preciguard.config import NO_EVIDENCE_MESSAGE  # noqa: E402
+from preciguard.cases import CASES_HEADING, RECOMMEND_HEADING, split_final_answer, unsourced_notice  # noqa: E402
 from preciguard.ingest import RetrievedDoc  # noqa: E402
 from preciguard.monitor import WeatherMonitor  # noqa: E402
 from preciguard.nodes import RECOMMEND_ERROR_MESSAGE, RAGNodes  # noqa: E402
-from preciguard.prompts import GUIDE_INTRO, GUIDE_SYSTEM  # noqa: E402
+from preciguard.prompts import GUIDE_INTRO, GUIDE_SYSTEM, GUIDE_SYSTEM_UNSOURCED  # noqa: E402
 from preciguard.situation import case_query  # noqa: E402
 from preciguard.weather_nodes import GUIDE_ERROR_MESSAGE  # noqa: E402
 
@@ -723,9 +722,10 @@ def test_graph_confirmed_flood_recommends_from_cases():
     assert s["question"].startswith("[상황] ") and "[영상 감시] 침수 확인" in s["question"]
     assert retriever.calls == [([query], CHAT_SETTINGS.top_k, "rain")]  # 검색 문장 + 강수형태로 검색
     cases, recommendation = split_final_answer(s["final_answer"])
-    assert cases.startswith(CASES_HEADING) and all(c in cases for c in ("CASE-001", "CASE-004", "CASE-003"))
-    assert "유사도 0.40" in cases  # 유사도가 낮아도 거르지 않고 보여준다
-    assert recommendation == GUIDE_ANSWER
+    assert cases.startswith(CASES_HEADING) and all(c in cases for c in ("CASE-001", "CASE-004"))
+    assert "CASE-003" not in cases  # 유사도 0.40 < 0.55 → 근거로 쓰지 않는다
+    assert s["rejected"] == [{"doc_id": "CASE-003", "kind": "case", "similarity": 0.4}]
+    assert recommendation == GUIDE_ANSWER and s["unsourced_items"] == 0
     assert s.get("rag_error") is None and s["error"] is None and s["no_evidence"] is False
 
 
@@ -750,11 +750,18 @@ def test_graph_not_confirmed_still_recommends():
     assert RECOMMEND_HEADING in s["final_answer"]
 
 
-def test_graph_no_cases_goes_to_fallback():
-    s = run_rag(CONFIRMED, FakeRetriever(docs=[]))
-    assert s["route"][-3:] == ["describe_scene", "retrieve", "guide_fallback"]
-    assert s["final_answer"] == NO_EVIDENCE_MESSAGE and s["no_evidence"] is True
-    assert s.get("rag_error") is None
+@pytest.mark.parametrize("docs", [[], [case("CASE-003", 0.40)]])
+def test_graph_without_evidence_generates_unsourced(docs):
+    chat = GuideChat()  # 모델이 그래도 번호(CASE-001)를 붙여도 지운다
+    s = run_rag(CONFIRMED, FakeRetriever(docs=docs), chat)
+    assert s["route"][-3:] == ["retrieve", "generate", "finalize"]  # 근거 0건이어도 생성한다
+    assert chat.generate_messages[0][0]["content"] == GUIDE_SYSTEM_UNSOURCED
+    assert chat.generate_messages[0][1]["content"].startswith("[현재 상황]\n")
+    cases, recommendation = split_final_answer(s["final_answer"])
+    assert cases == ""  # 사례·규정 블록 없음
+    assert recommendation.startswith(unsourced_notice(0.55) + "\n" + GUIDE_INTRO)
+    assert "CASE-001" not in recommendation and "(출처 없음)" not in recommendation  # 맨 위 안내로 밝힌다
+    assert s["no_evidence"] is True and s.get("rag_error") is None
 
 
 def test_graph_retrieve_error_goes_to_fallback():
@@ -787,7 +794,9 @@ def test_monitor_records_recommendation(tmp_path):
     assert r["search_query"] and r.get("rag_error") is None
     assert r["documents"][0] == {"case_id": "CASE-001", "precip_type": "rain", "similarity": 0.81}
     assert r["rules"] == []  # 규정·지침 요약도 함께 남긴다 (이 가짜 검색기는 규정 0건)
-    assert [d["case_id"] for d in r["documents"]] == ["CASE-001", "CASE-004", "CASE-003"]
+    assert [d["case_id"] for d in r["documents"]] == ["CASE-001", "CASE-004"]
+    assert r["rejected"] == [{"doc_id": "CASE-003", "kind": "case", "similarity": 0.4}]
+    assert r["no_evidence"] is False and r["unsourced_items"] == 0
     assert r["final_answer"].startswith(CASES_HEADING) and r["recommend_error"] == ""
     for removed in ("doc_sufficient", "answer_sufficient", "retry_count", "grade_reason", "query_source"):
         assert removed not in r

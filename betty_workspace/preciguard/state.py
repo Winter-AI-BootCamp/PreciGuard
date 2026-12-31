@@ -43,7 +43,8 @@ class GraphState(TypedDict, total=False):
     # 문서 검색 (flood_knowledge)
     documents: list[RetrievedDoc]  # 비슷한 실제 사례 (kind=case, 유사도 순, 최대 top_k)
     rules: list[RetrievedDoc]  # 관련 규정·지침 (kind=rule, 유사도 순, 최대 rule_top_k)
-    top_similarity: float | None  # 사례 중 최고 유사도
+    rejected: list[dict[str, Any]]  # 유사도 기준(min_similarity) 미달로 버린 문서 {doc_id, kind, similarity}
+    top_similarity: float | None  # 검색된 사례 중 최고 유사도 (버린 것 포함)
 
     # 추천 조치 생성
     answer: str  # LLM이 쓴 추천 조치 (reasoning 제외)
@@ -52,7 +53,8 @@ class GraphState(TypedDict, total=False):
 
     # 최종
     final_answer: str  # 관리자에게 보여줄 최종 문자열 ([비슷한 과거 사례] + [관련 규정·지침] + [추천 조치])
-    no_evidence: bool  # 비슷한 사례를 하나도 찾지 못해 끝났는지
+    no_evidence: bool  # 기준을 넘는 사례·규정이 하나도 없어 출처 없이 생성했는지
+    unsourced_items: int  # 추천 조치 중 근거 번호가 맞지 않아 '(출처 없음)'을 붙인 항목 수
     recommend_error: str  # 추천 조치를 만들지 못한 이유 (생성 오류·토큰 한도·빈 답변). 성공이면 ""
 
     # 기록

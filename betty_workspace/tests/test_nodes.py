@@ -6,6 +6,7 @@ import pytest
 
 from preciguard.cases import (
     CASES_HEADING,
+    NO_SOURCE_MARK,
     RECOMMEND_HEADING,
     RULES_HEADING,
     case_label,
@@ -15,12 +16,13 @@ from preciguard.cases import (
     rule_label,
     short_source,
     split_final_answer,
+    unsourced_notice,
 )
 from preciguard.clients import ChatResult
 from preciguard.config import Settings
 from preciguard.ingest import RetrievedDoc
-from preciguard.nodes import RECOMMEND_ERROR_MESSAGE, RAGNodes
-from preciguard.prompts import GUIDE_HEADINGS, GUIDE_INTRO, GUIDE_SYSTEM, build_guide_messages
+from preciguard.nodes import RECOMMEND_ERROR_MESSAGE, RECOMMEND_ERROR_NO_SOURCE, RAGNodes, check_citations
+from preciguard.prompts import GUIDE_HEADINGS, GUIDE_INTRO, GUIDE_SYSTEM, GUIDE_SYSTEM_UNSOURCED, build_guide_messages
 from preciguard.state import initial_state
 
 SETTINGS = Settings(
@@ -231,8 +233,11 @@ def test_guide_messages_contain_rules():
     assert "콜론(:)" in system and "- - " not in system
     assert "지어내지 않는다" in system
     assert "[CASE-009 · 눈 · 침수심 4cm · 유사도 0.61]" in user
-    empty = build_guide_messages("q", [])[1]["content"]
-    assert "(제공된 사례 없음)" in empty and "(제공된 규정 없음)" in empty
+    assert "(제공된 사례 없음)" in build_guide_messages("q", [], [R1])[1]["content"]  # 있는 근거만 넘긴다
+    assert "(제공된 규정 없음)" in build_guide_messages("q", [C1])[1]["content"]
+    system, user = (m["content"] for m in build_guide_messages("q", []))  # 근거 0건 → 출처 없는 일반 권고
+    assert system == GUIDE_SYSTEM_UNSOURCED and user == "[현재 상황]\nq"
+    assert "번호를 쓰지 않는다" in system and "지어내지 않는다" in system
 
 
 # ---------------------------------------------------------------------------
@@ -338,3 +343,58 @@ def test_rule_label_rules_block_and_short_source():
     assert short_source(SOURCE) == SHORT  # 대목·비고는 빼고 기관·제목, 날짜, 주소만
     assert short_source("") == "" and short_source("기관 · 제목") == "기관 · 제목"
     assert case_label({"doc_id": "CASE-002", "precip_type": "rain"}) == "CASE-002 · 비"  # 합친 데이터는 doc_id
+
+
+
+# ---------------------------------------------------------------------------
+# 유사도 기준(min_similarity)과 출처 없는 생성·항목 출처 검사
+# ---------------------------------------------------------------------------
+
+
+def test_retrieve_drops_below_threshold_and_records_rejected():
+    low_case, low_rule = make_case("CASE-009", 0.54), make_rule("홍수_100", 0.31)
+    u = nodes(retriever=FakeRetriever([C1, low_case], rules=[R1, low_rule])).retrieve(state(precip_type="rain"))
+    assert SETTINGS.min_similarity == 0.55
+    assert u["documents"] == [C1] and u["rules"] == [R1]  # 0.55 미만은 근거로 쓰지 않는다
+    assert u["rejected"] == [{"doc_id": "CASE-009", "kind": "case", "similarity": 0.54},
+                             {"doc_id": "홍수_100", "kind": "rule", "similarity": 0.31}]
+    assert u["top_similarity"] == pytest.approx(0.82)
+    strict = RAGNodes(FakeChat(), FakeRetriever([C1], rules=[R1]), replace(SETTINGS, min_similarity=0.9))
+    v = strict.retrieve(state())
+    assert v["documents"] == [] and v["rules"] == [] and len(v["rejected"]) == 2
+
+
+def test_check_citations_marks_unsourced_items():
+    text = ("지금 상황에서는 다음과 같이 대응하기를 추천합니다.\n[통제 여부]\n"
+            "- 진입 통제 (CASE-001, 홍수_039)\n"      # 둘 다 넘겨준 문서
+            "- 우회 안내 (CASE-001, CASE-777)\n"      # 없는 번호는 지운다
+            "- 해제 조건 확인 (홍수_999)\n"            # 남는 번호가 없으면 출처 없음
+            "- 현장 순찰\n"                            # 번호 괄호가 없으면 출처 없음
+            "- 약 10분 간격 확인 (현장 판단)\n"         # 번호가 아닌 괄호는 그대로 두고 출처 없음
+            "[보고·전파]\n- 참고할 사례·규정 없음")
+    fixed, marked = check_citations(text, {"CASE-001", "홍수_039"})
+    assert fixed.splitlines()[2:] == [
+        "- 진입 통제 (CASE-001, 홍수_039)", "- 우회 안내 (CASE-001)", f"- 해제 조건 확인 {NO_SOURCE_MARK}",
+        f"- 현장 순찰 {NO_SOURCE_MARK}", f"- 약 10분 간격 확인 (현장 판단) {NO_SOURCE_MARK}",
+        "[보고·전파]", "- 참고할 사례·규정 없음"]
+    assert marked == 3
+
+
+def test_finalize_marks_unsourced_items():
+    answer = f"{GUIDE_INTRO}\n[통제 여부]\n- 진입 통제 (CASE-001)\n- 해제 조건 확인 (홍수_041)\n[즉시 조치]\n- 배수 (CASE-005)\n[보고·전파]\n- 참고할 사례·규정 없음"
+    u = nodes().finalize(state(documents=[C1], rules=[R1], answer=answer, finish_reason="stop"))
+    rec = split_final_answer(u["final_answer"])[1]
+    assert "- 진입 통제 (CASE-001)" in rec and f"- 해제 조건 확인 {NO_SOURCE_MARK}" in rec
+    assert f"- 배수 {NO_SOURCE_MARK}" in rec  # CASE-005는 넘겨준 문서가 아니다
+    assert u["unsourced_items"] == 2 and u["no_evidence"] is False
+
+
+def test_finalize_without_evidence_says_so():
+    answer = f"{GUIDE_INTRO}\n[통제 여부]\n- 진입 통제 (CASE-001)\n[즉시 조치]\n- 배수 확인\n[보고·전파]\n- 재난상황실 보고"
+    u = nodes().finalize(state(documents=[], rules=[], answer=answer, finish_reason="stop"))
+    cases, rec = split_final_answer(u["final_answer"])
+    assert cases == "" and u["no_evidence"] is True and u["unsourced_items"] == 0
+    assert rec.splitlines()[0] == unsourced_notice(0.55) and "0.55 이상인 사례·규정이 없어 출처 없이" in rec
+    assert "- 진입 통제\n" in rec + "\n" and NO_SOURCE_MARK not in rec  # 번호는 지우고 맨 위 안내로 밝힌다
+    failed = nodes().finalize(state(documents=[], rules=[], answer="", finish_reason="stop"))
+    assert split_final_answer(failed["final_answer"])[1].endswith(RECOMMEND_ERROR_NO_SOURCE)

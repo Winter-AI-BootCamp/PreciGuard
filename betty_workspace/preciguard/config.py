@@ -28,8 +28,10 @@ KNOWLEDGE_COLLECTION = "flood_knowledge"
 KIND_CASE = "case"
 KIND_RULE = "rule"
 
-# 검색된 사례가 하나도 없을 때(색인이 비었거나 검색 결과 0건)의 최종 문장
-NO_EVIDENCE_MESSAGE = "비슷한 과거 사례를 찾지 못해 조치 안내를 만들지 못했습니다. 재난상황실에 확인하시기 바랍니다."
+# 근거로 채택할 최소 유사도 (사례·규정 공통). 이보다 낮은 문서는 버리고, 하나도 남지 않으면 출처 없이 생성한다.
+# 2026-12-31 측정(로컬 ko-sbert): 지하차도 상황 문장 0.573~0.770, 무관한 문장 최고 0.517 → 0.55
+# .env의 RAG_MIN_SIMILARITY로 바꿀 수 있다
+DEFAULT_MIN_SIMILARITY = 0.55
 
 REQUIRED_ENV_VARS = (
     "FURIOSA_RNGD_API",
@@ -83,6 +85,7 @@ class Settings:
     # 문서 검색 (retrieve → generate → finalize, 유사도로 거르지 않는다)
     top_k: int = 3  # 관리자에게 보여줄 비슷한 사례 수 (kind=case)
     rule_top_k: int = 2  # 함께 보여줄 관련 규정·지침 수 (kind=rule)
+    min_similarity: float = DEFAULT_MIN_SIMILARITY  # 이 미만은 근거로 쓰지 않는다 (RAG_MIN_SIMILARITY)
 
     # LLM 호출
     generate_max_tokens: int = 2048
@@ -117,6 +120,12 @@ def load_settings(*, use_dotenv: bool = True, **overrides) -> Settings:
 
     node_models = {field_name: os.environ.get(env_name, "").strip()
                    for env_name, field_name in NODE_MODEL_ENV_VARS.items()}
+    min_sim_text = os.environ.get("RAG_MIN_SIMILARITY", "").strip()
+    if min_sim_text:
+        try:
+            node_models["min_similarity"] = float(min_sim_text)
+        except ValueError:
+            raise MissingEnvError("RAG_MIN_SIMILARITY는 숫자여야 합니다 (예: 0.55)") from None
     return Settings(
         api_key=os.environ["FURIOSA_RNGD_API"],
         chat_base_url=os.environ["RNGD_BASE_URL"],

@@ -21,7 +21,17 @@ def fake_env(monkeypatch):
     for name in config.NODE_MODEL_ENV_VARS:  # 실제 환경의 노드별 모델 값이 섞이지 않게
         monkeypatch.delenv(name, raising=False)
     monkeypatch.delenv("RNGD_EMBED_MODEL", raising=False)
+    monkeypatch.delenv("RAG_MIN_SIMILARITY", raising=False)
     return monkeypatch
+
+
+def test_min_similarity_default_and_env(fake_env):
+    assert load_settings(use_dotenv=False).min_similarity == config.DEFAULT_MIN_SIMILARITY == 0.55
+    fake_env.setenv("RAG_MIN_SIMILARITY", "0.6")
+    assert load_settings(use_dotenv=False).min_similarity == 0.6
+    fake_env.setenv("RAG_MIN_SIMILARITY", "높음")
+    with pytest.raises(MissingEnvError, match="RAG_MIN_SIMILARITY"):
+        load_settings(use_dotenv=False)
 
 
 def test_embed_model_is_local_and_rngd_embed_is_optional(fake_env):
