@@ -6,7 +6,7 @@
 ## 출력
 - **형식**: Markdown
 - **위치**: `betty_workspace/tasks/`
-- **파일 이름**: `tasks-<PRD 파일 이름>.md` (예: `prd-langgraph-rag.md` → `tasks-prd-langgraph-rag.md`)
+- **파일 이름**: `tasks-<PRD 파일 이름>.md` (예: `prd-weather-graph.md` → `tasks-prd-weather-graph.md`)
 
 ## 절차
 1. **PRD 받기**: 사용자가 PRD 파일을 지정한다.
@@ -28,17 +28,17 @@
 ```markdown
 ## Relevant Files
 
-- `betty_workspace/preciguard/graph.py` - LangGraph StateGraph 조립, 조건부 분기
-- `betty_workspace/tests/test_graph_routing.py` - graph.py 분기 테스트
-- `betty_workspace/preciguard/ingest.py` - 문서 청킹, 임베딩, Chroma 저장
+- `betty_workspace/preciguard/weather_graph.py` - LangGraph 날씨 그래프 조립, 조건부 분기
+- `betty_workspace/tests/test_video.py` - 그래프 분기·영상·RAG 흐름 테스트
+- `betty_workspace/preciguard/ingest.py` - Chroma `flood_knowledge` 검색 (`Retriever.search_knowledge`)
 - `betty_workspace/tests/test_ingest.py` - ingest.py 테스트
 
 ### Notes
 
-- 테스트는 해당 코드와 짝을 맞춰 `betty_workspace/tests/`에 둔다.
+- 테스트는 해당 코드와 짝을 맞춰 `betty_workspace/tests/`에 둔다. 대시보드 테스트는 `betty_workspace/test_frontend/`에 있다.
 - 테스트 실행: `betty_workspace` 폴더에서 `uv run pytest` (특정 파일만: `uv run pytest tests/test_ingest.py`)
 - `.env`는 저장소 루트에 있다. 값은 읽지 않고, 코드가 실행할 때 불러온다.
-- 환경 변수: `FURIOSA_RNGD_API`, `RNGD_BASE_URL`, `RNGD_CHAT_MODEL`, `RNGD_EMBED_BASE_URL`, `RNGD_EMBED_MODEL` (루트 `.env.example` 참고)
+- 환경 변수: 필수 `FURIOSA_RNGD_API`, `RNGD_BASE_URL`, `RNGD_CHAT_MODEL`, `KMA_API_KEY`. 선택 `RNGD_DEPTH_MODEL`, `RNGD_SCENE_MODEL`, `RNGD_GENERATE_MODEL`, `LOCAL_EMBED_MODEL`, `RAG_MIN_SIMILARITY`, `WEATHER_*`, `ALERT_*`, `LANGFUSE_*` (루트 `.env.example` 참고)
 
 ## Tasks
 
@@ -53,13 +53,12 @@
 - **위치**: 새로 만드는 모든 파일은 `betty_workspace/` 아래에 둔다. 루트의 `pyproject.toml`, `uv.lock`, `.env`는 공용이다.
 - **패키지 설치**: `uv add <패키지>`로 적고, 저장소 루트에서 실행한다. 이 작업에는 **(승인 필요)**라고 표시한다.
 - **승인 필요 표시**: 패키지 설치, `.gitignore` 수정, 루트 파일 수정, 외부 endpoint를 호출하는 실행(비용·시간이 드는 작업)에는 **(승인 필요)**라고 표시한다.
-- **측정 작업**: NPU 측정 작업에는 측정 항목(그래프 전체 시간, 첫 토큰 시간, 초당 토큰 수, p95)과 반복 횟수(질문별 5회)를 하위 작업에 구체적으로 적는다.
-- **reasoning 모델**: 생성 모델 `furiosa-ai/EXAONE-4.5-33B-FP8`은 reasoning 모델이다. 아래 작업을 빠뜨리지 않는다.
-  - 노드별로 reasoning을 켜고 끄는 설정 (답변 생성만 켬, 질문 분석·평가는 끔)
-  - 응답에서 생각 내용과 최종 답변을 분리하는 처리 (생각 내용이 답변·출처 판정에 섞이지 않게)
-  - 첫 토큰 시간을 reasoning 첫 토큰과 답변 첫 토큰으로 나눠 기록
-- **엔드포인트 확인 작업**: 구현 초기에 RNGD 채팅·임베딩 endpoint 연결, 스트리밍 지원, reasoning 끄는 방법을 확인하는 작은 작업을 먼저 둔다. **(승인 필요)**
-- **이미지 입력**: PRD에서 범위에 넣은 경우에만 작업으로 만든다.
+- **측정 작업**: NPU 실행 작업에는 호출 횟수, 측정 항목(노드별 시간 등)과 반복 횟수를 하위 작업에 구체적으로 적는다.
+- **reasoning 모델**: `furiosa-ai/EXAONE-4.5-33B-FP8`은 reasoning 모델이다. 현재 기본은 끔(`generate_reasoning=False`)이다. 켜는 작업이 있으면 생각 내용이 최종 답·출처 판정에 섞이지 않게 분리하는 처리를 함께 넣는다.
+- **노드별 모델**: 새 LLM 노드는 어떤 모델 변수를 쓰는지 정한다. 비우면 `RNGD_CHAT_MODEL`로 돌아가게 한다.
+- **RAG 데이터 변경**: `knowledge.jsonl`이나 임베딩 모델을 바꾸는 작업 뒤에는 색인 재생성(`uv run python -m scripts.build_case_index --reset`) 작업을 둔다. `chroma_db`에는 `flood_knowledge` 하나만 남아야 한다.
+- **엔드포인트 확인 작업**: RNGD 연결이 바뀌면 `scripts/check_endpoint.py`로 먼저 확인하는 작은 작업을 둔다. **(승인 필요)**
+- **메일**: 메일 동작이 바뀌면 메일 정책(경고 발생·판독 결과·경고 해제·시스템 오류만, 대시보드 시뮬레이션은 `[시험]`)을 지키는지 테스트를 넣는다.
 
 ## 독자
 작업 목록의 주 독자는 주니어 개발자다. 각 하위 작업만 읽어도 무엇을 해야 하는지 알 수 있게 쓴다.

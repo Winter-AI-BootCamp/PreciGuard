@@ -9,7 +9,7 @@
    - 질문에는 번호를 붙이고, 가능하면 보기(a/b/c)를 함께 준다. 사용자가 `1a, 2c`처럼 짧게 답할 수 있게 한다.
    - 질문 없이 PRD 작성이나 구현을 시작하지 않는다.
 3. **PRD 작성**: 사용자의 답을 반영해 아래 목차대로 작성한다.
-4. **저장**: `betty_workspace/tasks/prd-<기능이름>.md`로 저장한다. (예: `prd-langgraph-rag.md`)
+4. **저장**: `betty_workspace/tasks/prd-<기능이름>.md`로 저장한다. (예: `prd-weather-graph.md`)
 5. **멈추기**: PRD 저장 후 구현을 시작하지 않는다. 사용자가 PRD를 검토하고 다음 단계(`generate-tasks.md`)를 요청할 때까지 기다린다.
 
 ## 이 프로젝트에서 이미 확정된 사항
@@ -17,29 +17,27 @@
 
 | 항목 | 결정 |
 |---|---|
-| 오케스트레이션 | LangGraph 기반 Modular RAG (질문 분석 → 검색 필요? → 문서 검색 → 관련성 평가 → 문서 충분? → 답변 생성 → 답변 평가 → 답변 충분?, 부족하면 질문 재작성 루프) |
-| 생성 모델 | `furiosa-ai/EXAONE-4.5-33B-FP8` (RNGD, `/v1/chat/completions`, reasoning 모델, 이미지 입력 지원, 컨텍스트 262,144) |
-| reasoning 사용 | 답변 생성 노드만 켬. 질문 분석·평가 노드는 끔 |
-| 임베딩 모델 | `furiosa-ai/Qwen3-Embedding-8B`, RNGD `/v1/embeddings` API 호출 (로컬 실행 아님) |
-| 벡터 DB | Chroma |
-| 실행 형태 | CLI + Streamlit 화면 |
-| 문서 | 임의 작성한 가상 지침 1개, 조항 15~20개 |
-| 시험 질문 | 20개 모두 AI가 초안 작성 → 사용자 검토 (Q1~Q3은 사용자가 준 내용 그대로 포함) |
-| 검색 필요? 판단 | LLM 분류 (질문 분석 노드) |
-| 문서 충분? / 답변 충분? 판단 | 유사도 점수 임계값 + 규칙 (출처·조항 포함 여부 등) |
-| 재작성 최대 재시도 | 2회. 넘기면 근거 없음 응답으로 종료 |
-| 근거 없음 응답 | 모든 경우 "문서에서 확인되지 않음. 재난상황실에 확인하시기 바랍니다." |
-| 출처 표시 형식 | `근거: ① 지하차도 침수 대응지침(2025) 2.1.7 (8)항 ②호, 25쪽` |
-| 품질 채점 | 자동 채점(정답 핵심어·근거 조항 비교) + 사람이 결과표로 최종 확인 |
-| 응답 시간 측정 범위 | 그래프 전체 (분석·평가 노드의 LLM 호출 포함) |
-| 첫 토큰 시간 | 생각(reasoning) 토큰의 첫 토큰과 실제 답변의 첫 토큰을 모두 기록 |
-| 결과 저장 | JSON + CSV + Markdown 요약 보고서 |
-| 환경 변수 | `FURIOSA_RNGD_API`, `RNGD_BASE_URL`, `RNGD_CHAT_MODEL`, `RNGD_EMBED_BASE_URL`, `RNGD_EMBED_MODEL` (`.env.example` 참고) |
+| 오케스트레이션 | LangGraph 날씨 감시 그래프 하나 (`preciguard/weather_graph.py`). 사용자 질문을 받지 않고 `get_weather`에서 시작한다. 날씨 조회 → 강수형태별 판정 → 사진 깊이 추정 → 경고 → 영상 감시 → 상황 보고 → 사례·규정 RAG → 추천 조치 |
+| 날씨 데이터 | 기상청 초단기실황 (`KMA_API_KEY`). 감시 지점 격자 기본 62, 124 (성남시 가천대학교). 정시 측정 기본 00:10·06:10·12:10·18:10 |
+| 경고 기준 | 시간당 강수량(RN1) 40mm 이상이면 바로 경고. 그 미만이면 사진 깊이 4cm 이상 경고, 3cm 1시간·2cm 2시간·1cm 3시간 뒤 재측정, 그 미만 정시. 사진 판정을 못 쓰면 기상청 기준표로 대신 판정 |
+| 채팅 모델 | RNGD `/v1/chat/completions` (OpenAI 호환). 기본 `RNGD_CHAT_MODEL`(`furiosa-ai/EXAONE-4.5-33B-FP8`), 노드별로 바꿀 수 있다: 깊이 판정 `RNGD_DEPTH_MODEL`(사진·영상 같은 모델), 상황 보고 `RNGD_SCENE_MODEL`(이미지 입력), 추천 조치 `RNGD_GENERATE_MODEL` |
+| reasoning 사용 | 기본 끔 (`generate_reasoning=False`) |
+| 임베딩 모델 | 로컬 `jhgan/ko-sbert-multitask` (sentence-transformers, 768차원, 정규화). 내려받은 모델을 로컬에서 실행하고 API로 호출하지 않는다. 바꾸면 색인을 다시 만든다 |
+| 벡터 DB | Chroma (`chroma_db/`). 컬렉션은 `flood_knowledge` **하나만** 둔다. 컬렉션을 바꿀 때는 `chroma_db` 폴더째 지우고 다시 만든다 |
+| RAG 데이터 | `data/cases/knowledge.jsonl` 하나. 실제 사례(`kind: case`)와 규정·지침(`kind: rule`)을 함께 담는다. 가상 데이터는 쓰지 않는다 |
+| 검색 | 상황 보고로 한 번 임베딩해 사례 3건 + 규정 2건. 같은 강수형태 문서 우선. 유사도 0.55(`RAG_MIN_SIMILARITY`) 미만은 근거로 쓰지 않는다 |
+| LLM 호출 (RAG) | `generate` 한 번. 검색 문장·상황 설명·최종 답 조립은 코드가 한다 |
+| 출처 표시 | 사례·규정마다 짧은 출처. 추천 항목마다 근거 번호 `(CASE-001, 홍수_039)`. 맞지 않는 번호는 지우고 `(출처 없음)` 표시 |
+| 근거 없음 | 남은 근거가 0건이면 출처 없는 일반 권고를 만들고, 출처 없이 만들었다고 밝힌다 |
+| 메일 | 경고 발생·판독 결과·경고 해제·시스템 오류만. 경고가 이어질 때와 복구 때는 보내지 않는다. 대시보드 시뮬레이션 메일은 제목에 `[시험]` |
+| 실행 형태 | 자동 감시 CLI(`scripts/weather_monitor.py`) + Streamlit 대시보드(`test_frontend/app.py`) |
+| 트레이싱 | Langfuse (선택). 측정 1회 = trace 1개. 테스트에서는 끈다 |
+| 환경 변수 | 필수: `FURIOSA_RNGD_API`, `RNGD_BASE_URL`, `RNGD_CHAT_MODEL`, `KMA_API_KEY`. 선택: 노드별 모델, `LOCAL_EMBED_MODEL`, `RAG_MIN_SIMILARITY`, `WEATHER_*`, `ALERT_*`, `LANGFUSE_*` (루트 `.env.example` 참고) |
 
 PRD 질문 단계에서 아직 확인할 것:
-- 이미지 입력을 이번 범위에 넣을지 (모델은 지원함. 사용자가 정하지 않으면 "범위 밖"으로 두고 미해결 질문에 적는다)
-- Chroma에 저장할 원본 범위 (사용자가 정하지 않으면 "조항 단위 원문 + 메타데이터, 원본 파일은 `data/docs/`에 두고 경로만 저장")
-- `/v1/chat/completions` 스트리밍 지원 여부 (첫 토큰 시간 측정에 필요)
+- 새 기능이 그래프의 어느 노드(또는 새 노드)에 들어가는지, 자동 감시와 대시보드 중 어디에 보여야 하는지
+- 새 데이터가 필요하면 그 출처 (실제 자료만 쓴다. 출처를 정하지 않았으면 "미해결 질문"에 적는다)
+- RNGD 호출이 늘어나는지 (늘면 호출 횟수와 시간을 PRD에 적는다)
 
 ## 질문 항목 예시
 기능 설명에 따라 필요한 항목을 골라 질문한다. 위의 "이미 확정된 사항"에 있는 항목은 묻지 않는다.
@@ -63,14 +61,15 @@ PRD 질문 단계에서 아직 확인할 것:
 5. **범위 밖 (Non-Goals)**: 이번에 포함하지 않는 것
 6. **설계 고려사항** (선택): 처리 흐름, 그래프 구조, 화면 등
 7. **기술 고려사항** (선택): 이 프로젝트에서는 아래 항목을 확인해 적는다
-   - 오케스트레이션: LangGraph (노드, 조건부 분기, 루프, 공유 State)
-   - 생성 모델: `furiosa-ai/EXAONE-4.5-33B-FP8` (모델명은 `RNGD_CHAT_MODEL`에서 읽음), reasoning 켜고 끄는 방법
-   - 임베딩: `furiosa-ai/Qwen3-Embedding-8B` (RNGD `/v1/embeddings`, `RNGD_EMBED_MODEL`)
-   - 벡터 DB: Chroma (저장하는 필드와 메타데이터)
+   - 오케스트레이션: LangGraph 날씨 그래프 (바뀌는 노드, 조건부 분기, `WeatherGraphState` 필드)
+   - 채팅 모델: 어느 노드가 어떤 모델 변수(`RNGD_CHAT_MODEL`, `RNGD_DEPTH_MODEL`, `RNGD_SCENE_MODEL`, `RNGD_GENERATE_MODEL`)를 쓰는지, 이미지 입력 여부
+   - 임베딩: 로컬 `jhgan/ko-sbert-multitask` (`LOCAL_EMBED_MODEL`), 최대 128토큰
+   - 벡터 DB: Chroma `flood_knowledge` (저장하는 필드와 메타데이터, 색인을 다시 만들어야 하는지)
+   - 메일·대시보드·자동 감시에 미치는 영향
    - 환경: Python 3.11, uv, 새로 필요한 패키지
 8. **성공 지표**: 이 프로젝트에서는 아래 항목을 확인해 적는다
-   - 답변 품질: 예) 시험 질문 20개 중 18개 이상에서 정답과 근거 조항이 모두 맞음, 근거 없는 질문은 모두 "문서에서 확인되지 않음", 모든 답변에 출처 표시
-   - NPU 추론: 예) 시험 질문 20개를 RNGD endpoint로 보내 오류 없이 답변하는지 기록, 질문별 5회 반복, 그래프 전체 시간 p95 10초 이내(목표), 첫 토큰 시간(reasoning 첫 토큰과 답변 첫 토큰)·초당 토큰 수 함께 측정 (네트워크 시간 포함임을 명시)
+   - 동작: 예) 경고·해제 판단이 맞는지, 근거 없는 경우 출처 없음 안내가 붙는지, 메일이 정책대로 가는지 (가짜 클라이언트로 단위 테스트)
+   - NPU 추론: 예) 실제 RNGD로 1회 실행해 오류 없이 끝나는지, 노드별 시간 (네트워크 시간 포함임을 명시)
 9. **미해결 질문**: 아직 정해지지 않은 사항
 
 ## 독자

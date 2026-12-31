@@ -2,9 +2,12 @@
 
 > **⚠ 폐기됨 (2026-12-31)**: 이 PRD가 설명하는 질문 답변용 RAG(analyze_query → retrieve → grade_documents → generate → grade_answer → finalize, 재작성 루프, 지침 조항 출처 표시)는 더 이상 코드에 없다. 기록용으로만 남긴다.
 > 현재 구조는 아래를 참고한다.
-> - 그래프 흐름과 노드 역할: `betty_workspace/preciguard/weather_graph.py` 맨 위 설명 (기상청 날씨 → 사진·영상 침수 감지 → 상황 보고 → 침수 사례 RAG로 조치 추천)
+> - 현재 시스템 PRD·작업 목록: [prd-weather-graph.md](prd-weather-graph.md), [tasks-prd-weather-graph.md](tasks-prd-weather-graph.md)
+> - 그래프 흐름과 노드 역할: `betty_workspace/preciguard/weather_graph.py` 맨 위 설명 (기상청 날씨 → 사진·영상 침수 감지 → 상황 보고 → 사례·규정 RAG로 조치 추천)
 > - 화면: `betty_workspace/test_frontend/app.py` 맨 위 설명
-> - 평가: `betty_workspace/scripts/evaluate.py`, `betty_workspace/data/scenarios.json`
+> - RAG 데이터: `betty_workspace/data/cases/knowledge.jsonl` (실제 사례 + 규정·지침) → Chroma 컬렉션 `flood_knowledge`
+> - 사용법: 저장소 루트 `README.md`
+> - 이 문서의 평가 파이프라인(`evaluate.py`, `scoring.py`, `metrics.py`, `report.py`, 시험 질문)과 `scenarios.json`은 삭제되었다.
 
 - 작성일: 2026-12-28
 - 상태: 초안 (사용자 검토 대기)
