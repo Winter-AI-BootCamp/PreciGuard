@@ -26,6 +26,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Callable
 
+from .cases import case_id
 from .notify import MailResult, Notifier, classify_errors
 from .state import initial_weather_state
 from .weather_graph import stream_traced
@@ -167,11 +168,13 @@ class WeatherMonitor:
             record["level"] = "alert" if state.get("alert") else "normal"
         if "retrieve" in (state.get("route") or []):
             record.update({k: _jsonable(state.get(k)) for k in _RAG_RECORD_FIELDS if k in state})
-            record["documents"] = [  # RetrievedDoc은 JSON으로 못 남기므로 요약만
-                {"case_id": d.metadata.get("case_id") or d.id, "precip_type": d.metadata.get("precip_type"),
-                 "depth_cm": d.metadata.get("depth_cm"), "similarity": round(d.similarity, 3)}
-                for d in state.get("documents") or []
-            ]
+            # RetrievedDoc은 JSON으로 못 남기므로 요약만 (documents=사례, rules=규정·지침)
+            for key in ("documents", "rules"):
+                record[key] = [
+                    {"case_id": case_id(d), "precip_type": d.metadata.get("precip_type"),
+                     "similarity": round(d.similarity, 3)}
+                    for d in state.get(key) or []
+                ]
         record["event"] = decide_event(self.prev_alert, state)
         record["duration_sec"] = round(seconds, 2)
         frame = state.get("scene_frame")

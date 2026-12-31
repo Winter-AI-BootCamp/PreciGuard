@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from preciguard import tracing
-from preciguard.cases import case_sources, split_final_answer
+from preciguard.cases import case_id, rule_kind, short_source, split_final_answer
 from preciguard.situation import situation_text
 from preciguard.prompts import build_depth_messages
 from preciguard.config import WeatherSettings
@@ -371,17 +371,34 @@ def scene_report_markdown(report: str) -> str:
 
 
 def case_rows(docs: Iterable[Any]) -> list[dict[str, Any]]:
-    """검색 사례 → 화면 표 행 (사례 번호·강수·수위·유사도·상황·대응)."""
+    """검색 사례 → 화면 표 행 (사례 번호·강수·유사도·상황·대응·출처)."""
     rows = []
     for d in docs:
         m = getattr(d, "metadata", {}) or {}
         rows.append({
-            "사례": m.get("case_id") or getattr(d, "id", ""),
+            "사례": case_id(d),
             "강수": PTYPE_LABEL.get(m.get("precip_type"), m.get("precip_type") or "-"),
-            "침수심(cm)": m.get("depth_cm"),
             "유사도": round(getattr(d, "similarity", 0.0), 3),
             "상황": getattr(d, "content", ""),
             "대응": m.get("response", ""),
+            "출처": short_source(m.get("source", "")),
+        })
+    return rows
+
+
+def rule_rows(docs: Iterable[Any]) -> list[dict[str, Any]]:
+    """검색 규정·지침 → 화면 표 행 (규정 번호·구분·유사도·내용·적용 범위·출처)."""
+    rows = []
+    for d in docs:
+        m = getattr(d, "metadata", {}) or {}
+        scope = str(m.get("scope") or "").split(" · ", 1)
+        rows.append({
+            "규정": case_id(d),
+            "구분": rule_kind(d) or "-",
+            "유사도": round(getattr(d, "similarity", 0.0), 3),
+            "내용": getattr(d, "content", ""),
+            "적용 범위": scope[1].strip() if len(scope) > 1 else "",
+            "출처": short_source(m.get("source", "")),
         })
     return rows
 
@@ -400,7 +417,7 @@ def guide_view(state: dict[str, Any]) -> dict[str, Any] | None:
         "status": "running",
         "situation": state.get("question") or situation_text(state),
         "cases": case_rows(docs),
-        "sources": case_sources(docs),
+        "rules": rule_rows(state.get("rules") or []),
         "recommendation": "",
         "message": "",
         "caption": "",
@@ -527,7 +544,7 @@ def replay_state(state: dict[str, Any], video_source: str) -> dict[str, Any]:
     """'다시 보기' 시작 State: 경고까지의 결과(관측·판정·사진·경고)는 그대로 두고, 영상 감시 이후 값과
     그 노드들의 경로·시간·LLM 기록만 지운다. 감시할 영상은 video_source로 바꾼다."""
     out = {k: v for k, v in state.items() if k not in REPLAY_KEYS}
-    out.update(question="", search_query="", documents=[], video_source=video_source)
+    out.update(question="", search_query="", documents=[], rules=[], video_source=video_source)
     out["route"] = [n for n in state.get("route", []) if n not in REPLAY_NODES]
     out["timings"] = [t for t in state.get("timings", []) if t.get("node") not in REPLAY_NODES]
     out["llm_calls"] = [c for c in state.get("llm_calls", []) if c.get("node") not in REPLAY_NODES]

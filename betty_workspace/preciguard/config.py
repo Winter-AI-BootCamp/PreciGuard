@@ -13,7 +13,6 @@ from dotenv import load_dotenv
 WORKSPACE_DIR = Path(__file__).resolve().parent.parent
 
 DATA_DIR = WORKSPACE_DIR / "data"
-SCENARIOS_PATH = DATA_DIR / "scenarios.json"  # 날씨 경고 시나리오 평가 (scripts/evaluate.py)
 IMAGES_DIR = DATA_DIR / "images"
 CHROMA_DIR = WORKSPACE_DIR / "chroma_db"
 RESULTS_DIR = WORKSPACE_DIR / "results"
@@ -22,9 +21,12 @@ MONITOR_LOG_PATH = RESULTS_DIR / "weather_log.jsonl"
 MONITOR_STATUS_PATH = RESULTS_DIR / "weather_monitor_status.json"
 MONITOR_SCENE_DIR = RESULTS_DIR / "scenes"
 
-# 침수 사례 (비슷한 상황의 대응 + 출처). 지금은 시연용 가상 사례. 색인: scripts/build_case_index.py
-CASES_PATH = DATA_DIR / "cases" / "flood_cases.json"
-CASES_COLLECTION = "flood_cases"
+# 검색 문서: 실제 사례(kind=case, 상황·대응) + 규정·지침(kind=rule, 내용·적용 범위)을 한 파일·한 컬렉션에 둔다.
+# 색인: scripts/build_case_index.py (로컬 임베딩 모델 LOCAL_EMBED_MODEL)
+KNOWLEDGE_PATH = DATA_DIR / "cases" / "knowledge.jsonl"
+KNOWLEDGE_COLLECTION = "flood_knowledge"
+KIND_CASE = "case"
+KIND_RULE = "rule"
 
 # 검색된 사례가 하나도 없을 때(색인이 비었거나 검색 결과 0건)의 최종 문장
 NO_EVIDENCE_MESSAGE = "비슷한 과거 사례를 찾지 못해 조치 안내를 만들지 못했습니다. 재난상황실에 확인하시기 바랍니다."
@@ -33,9 +35,15 @@ REQUIRED_ENV_VARS = (
     "FURIOSA_RNGD_API",
     "RNGD_BASE_URL",
     "RNGD_CHAT_MODEL",
-    "RNGD_EMBED_BASE_URL",
-    "RNGD_EMBED_MODEL",
+    # 임베딩은 로컬 모델로 바꿔 RNGD 임베딩 값은 필수가 아니다 (clients.EmbeddingClient는 주석 처리)
+    # "RNGD_EMBED_BASE_URL",
+    # "RNGD_EMBED_MODEL",
 )
+
+# 로컬 임베딩 모델 (sentence-transformers). LOCAL_EMBED_MODEL에 허깅페이스 이름이나 내려받은 폴더 경로를 쓴다.
+# 기본: jhgan/ko-sbert-multitask (klue/bert-base를 KorNLI·KorSTS로 학습, 768차원, 최대 128토큰)
+# 모델을 바꾸면 사례 색인을 다시 만든다: uv run python -m scripts.build_case_index --reset
+DEFAULT_EMBED_MODEL = "jhgan/ko-sbert-multitask"
 
 # 선택 환경 변수 → Settings 필드 (노드별 채팅 모델, 비우면 RNGD_CHAT_MODEL)
 NODE_MODEL_ENV_VARS = {
@@ -63,17 +71,18 @@ class Settings:
     # 환경 변수 (repr에서 숨김)
     api_key: str = field(repr=False)
     chat_base_url: str = field(repr=False)
-    embed_base_url: str = field(repr=False)
     chat_model: str
-    embed_model: str
+    embed_model: str = DEFAULT_EMBED_MODEL  # 로컬 임베딩 모델 (LOCAL_EMBED_MODEL)
+    embed_base_url: str = field(default="", repr=False)  # RNGD 임베딩 endpoint (지금은 안 씀, 주석 처리한 API 클라이언트용)
 
     # 노드별 채팅 모델 (같은 RNGD endpoint). 비우면 chat_model을 쓴다 (__post_init__에서 채움)
     depth_model: str = ""  # estimate_depth·watch_video (사진·영상 깊이 판정은 같은 모델이어야 한다)
     scene_model: str = ""  # describe_scene
     generate_model: str = ""  # generate (추천 조치)
 
-    # 사례 검색 (retrieve → generate → finalize, 유사도로 거르지 않는다)
-    top_k: int = 3  # 관리자에게 보여줄 비슷한 사례 수
+    # 문서 검색 (retrieve → generate → finalize, 유사도로 거르지 않는다)
+    top_k: int = 3  # 관리자에게 보여줄 비슷한 사례 수 (kind=case)
+    rule_top_k: int = 2  # 함께 보여줄 관련 규정·지침 수 (kind=rule)
 
     # LLM 호출
     generate_max_tokens: int = 2048
@@ -111,9 +120,10 @@ def load_settings(*, use_dotenv: bool = True, **overrides) -> Settings:
     return Settings(
         api_key=os.environ["FURIOSA_RNGD_API"],
         chat_base_url=os.environ["RNGD_BASE_URL"],
-        embed_base_url=os.environ["RNGD_EMBED_BASE_URL"],
+        embed_base_url=os.environ.get("RNGD_EMBED_BASE_URL", ""),
         chat_model=os.environ["RNGD_CHAT_MODEL"],
-        embed_model=os.environ["RNGD_EMBED_MODEL"],
+        # embed_model=os.environ["RNGD_EMBED_MODEL"],  # RNGD API 임베딩 (주석 처리)
+        embed_model=os.environ.get("LOCAL_EMBED_MODEL", "").strip() or DEFAULT_EMBED_MODEL,
         **{**node_models, **overrides},
     )
 

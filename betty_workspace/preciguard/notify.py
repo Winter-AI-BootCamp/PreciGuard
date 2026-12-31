@@ -3,7 +3,7 @@
 
 보내는 메일:
 1. 경고 발생 (즉시): 그래프가 경고를 내자마자, 영상 판독 전. 강수량·경고 근거.
-2. 판독 결과: 측정이 끝난 뒤. 영상 판정, 상황 보고, 비슷한 사례와 추천 조치, 침수 확인 화면(JPEG) 첨부.
+2. 판독 결과: 측정이 끝난 뒤. 영상 판정, 상황 보고, 비슷한 사례·관련 규정과 추천 조치, 침수 확인 화면(JPEG) 첨부.
 3. 경고 해제: 경고였다가 정상이 되면.
 4. 시스템 오류: 연결·시스템 오류(기상청 관측, NPU 호출, 영상 감시, 사례 검색, 그래프 실행 예외).
    Langfuse trace id와 링크를 함께 보낸다. 같은 종류의 오류는 한 번만 보내고, 그 오류가 없는 측정이
@@ -263,7 +263,7 @@ def build_alert_result(state: Mapping[str, Any], place: str) -> tuple[str, str]:
     if final:
         cases, recommendation = split_final_answer(final)
         if cases:
-            lines += ["", "■ 비슷한 과거 사례", cases.strip()]
+            lines += ["", "■ 비슷한 과거 사례·관련 규정", cases.strip()]
         if recommendation:
             lines += ["", "■ 추천 조치", recommendation.strip()]
     if state.get("recommend_error"):

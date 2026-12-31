@@ -1,13 +1,13 @@
-"""RNGD endpoint 확인 스크립트 (채팅·스트리밍·reasoning 끄기·임베딩·이미지 입력).
+"""RNGD endpoint 확인 스크립트 (채팅·스트리밍·reasoning 끄기·이미지 입력) + 로컬 임베딩 모델 확인.
 
 실행: betty_workspace 폴더에서
     uv run python -m scripts.check_endpoint
 
-확인 항목 (실제 호출 5회):
+확인 항목 (RNGD 실제 호출 4회 + 로컬 임베딩 1회):
   1. 채팅 일반 호출 + reasoning 필드 이름
   2. 채팅 스트리밍 + usage 수신 + 첫 토큰 시간
   3. reasoning 끄기 (chat_template_kwargs.enable_thinking=False)
-  4. 임베딩 + 벡터 차원 + 유사도
+  4. 임베딩 (로컬 모델, LOCAL_EMBED_MODEL) + 벡터 차원 + 유사도
   5. 이미지 입력
 
 API 키와 endpoint URL은 출력하지 않는다.
@@ -28,7 +28,7 @@ from preciguard.clients import (
     REASONING_FIELDS,
     ChatClient,
     ChatResult,
-    EmbeddingClient,
+    LocalEmbeddingClient,
     build_user_message,
 )
 from preciguard.config import Settings, load_settings
@@ -221,8 +221,8 @@ def check_thinking_off(chat: ChatClient, baseline: ChatResult | None) -> CheckRe
     return res
 
 
-def check_embedding(embed: EmbeddingClient) -> CheckResult:
-    res = CheckResult("4. 임베딩")
+def check_embedding(embed: LocalEmbeddingClient) -> CheckResult:
+    res = CheckResult("4. 임베딩 (로컬 모델)")
     texts = [
         "하천 범람 우려가 있으면 지하차도를 즉시 통제한다.",
         "강물이 넘칠 위험이 있을 때 지하차도 진입을 막아야 한다.",
@@ -277,14 +277,19 @@ def main() -> int:
     print("RNGD endpoint 확인")
     print(f"  채팅 모델  : {settings.chat_model}")
     print(f"    깊이 판정: {settings.depth_model} / 상황 설명: {settings.scene_model} / 추천 생성: {settings.generate_model}")
-    print(f"  임베딩 모델: {settings.embed_model}")
+    print(f"  임베딩 모델: {settings.embed_model} (로컬)")
     print("  (API 키와 URL은 출력하지 않습니다)\n")
 
     base_chat = ChatClient(settings)
     recording = RecordingClient(base_chat._client)
     chat = ChatClient(settings, client=recording)
     recorder = recording.chat.completions
-    embed = EmbeddingClient(settings)
+    embed: LocalEmbeddingClient | None = None
+
+    def check_local_embedding() -> CheckResult:
+        nonlocal embed
+        embed = embed or LocalEmbeddingClient(settings)  # 모델 여는 실패도 이 항목의 실패로 남긴다
+        return check_embedding(embed)
 
     results: list[CheckResult] = []
     baseline_holder: dict[str, ChatResult] = {}
@@ -299,7 +304,7 @@ def main() -> int:
             "3. reasoning 끄기 (enable_thinking=False)",
             lambda: check_thinking_off(chat, baseline_holder.get("r")),
         ),
-        ("4. 임베딩", lambda: check_embedding(embed)),
+        ("4. 임베딩 (로컬 모델)", check_local_embedding),
         ("5. 이미지 입력", lambda: check_image(chat)),
     ]
 

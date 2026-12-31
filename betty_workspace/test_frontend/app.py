@@ -21,8 +21,8 @@
   경고가 나면 watch_video 노드가 영상을 실시간으로 보며 판정 한 장마다 진행 상황을 보내고,
   침수가 확인되면 describe_scene 노드가 확인 시점의 상황 보고(침수·주변 상황·구조물)를 만든다.
   비디오 판독 화면의 '정지'를 누르면 프레임 판정을 멈추고 그 뒤 노드는 실행하지 않는다.
-- 'NPU 사용'과 '사례 기반 조치 추천'이 켜져 있고 사례 색인(flood_cases)이 있으면, 영상 감시 뒤 그래프가
-  비슷한 과거 침수 사례 3건을 찾아 사례(상황·대응)와 추천 조치([통제 여부] [즉시 조치] [보고·전파])를 만든다.
+- 'NPU 사용'과 '사례 기반 조치 추천'이 켜져 있고 문서 색인(flood_knowledge)이 있으면, 영상 감시 뒤 그래프가
+  비슷한 실제 사례 3건과 관련 규정·지침 2건을 찾아 추천 조치([통제 여부] [즉시 조치] [보고·전파])를 만든다.
   사이드바 '자동 감시' 창에는 자동 감시가 마지막으로 만든 조치 추천을 보여준다.
 """
 
@@ -40,7 +40,7 @@ if str(WORKSPACE) not in sys.path:
     sys.path.insert(0, str(WORKSPACE))
 
 from preciguard.cases import split_final_answer  # noqa: E402
-from preciguard.clients import ChatClient, EmbeddingClient  # noqa: E402
+from preciguard.clients import ChatClient, LocalEmbeddingClient  # noqa: E402
 from preciguard.config import (  # noqa: E402
     MONITOR_LOG_PATH,
     MONITOR_STATUS_PATH,
@@ -133,15 +133,15 @@ def make_notifier(mode: str, ws) -> Notifier | None:
 
 @st.cache_resource(show_spinner=False)
 def get_rag():
-    """사례 기반 조치 추천용 RAG 노드 (임베딩 클라이언트 + Chroma 사례 검색기). 쓸 수 없으면 (None, 이유)."""
+    """사례 기반 조치 추천용 RAG 노드 (로컬 임베딩 모델 + Chroma 문서 검색기). 쓸 수 없으면 (None, 이유)."""
     chat_, settings_, problem = get_npu()
     if chat_ is None:
         return None, f"NPU 설정 없음 ({problem})"
     try:
         collection = get_collection()
         if collection.count() == 0:
-            return None, "사례 색인이 비어 있음 (`uv run python -m scripts.build_case_index` 먼저 실행)"
-        retriever = Retriever(EmbeddingClient(settings_), collection, top_k=settings_.top_k)
+            return None, "문서 색인이 비어 있음 (`uv run python -m scripts.build_case_index` 먼저 실행)"
+        retriever = Retriever(LocalEmbeddingClient(settings_), collection, top_k=settings_.top_k)
         return RAGNodes(chat_, retriever, settings_), ""
     except Exception as exc:
         return None, f"{type(exc).__name__}: {exc}"
@@ -294,14 +294,14 @@ def render_scene(box, state: dict) -> None:
 
 
 def render_guide(box, state: dict) -> None:
-    """사례 기반 조치 추천: 비슷한 과거 사례 3건(상황·대응) + 추천 조치."""
+    """사례 기반 조치 추천: 비슷한 과거 사례 3건(상황·대응) + 관련 규정·지침 2건 + 추천 조치."""
     view = guide_view(state)
     with box.container():
         if view is None:
             return
-        st.subheader("📋 비슷한 과거 사례와 추천 조치")
+        st.subheader("📋 비슷한 과거 사례·관련 규정과 추천 조치")
         if view["status"] == "running":
-            st.info("비슷한 사례를 찾고 추천 조치를 만드는 중...")
+            st.info("비슷한 사례·규정을 찾고 추천 조치를 만드는 중...")
             if view["cases"]:
                 st.dataframe(view["cases"], hide_index=True, width="stretch")
             return
@@ -312,13 +312,23 @@ def render_guide(box, state: dict) -> None:
         if view["status"] == "no_cases":
             st.info(view["message"])
             return
+        st.markdown("**비슷한 과거 사례**")
         for i, case in enumerate(view["cases"], 1):
             st.markdown(
-                f"**{i}. {case['사례']}** · {case['강수']} · 침수심 {case['침수심(cm)']}cm · 유사도 {case['유사도']:.2f}  \n"
+                f"**{i}. {case['사례']}** · {case['강수']} · 유사도 {case['유사도']:.2f}  \n"
                 f"상황: {case['상황']}  \n대응: {case['대응']}"
             )
-        if view["sources"]:
-            st.caption("출처: " + ", ".join(view["sources"]))
+            if case["출처"]:
+                st.caption(f"출처: {case['출처']}")
+        if view["rules"]:
+            st.markdown("**관련 규정·지침**")
+            for i, rule in enumerate(view["rules"], 1):
+                st.markdown(
+                    f"**{i}. {rule['규정']}** · {rule['구분']} · 유사도 {rule['유사도']:.2f}  \n"
+                    f"내용: {rule['내용']}" + (f"  \n적용 범위: {rule['적용 범위']}" if rule["적용 범위"] else "")
+                )
+                if rule["출처"]:
+                    st.caption(f"출처: {rule['출처']}")
         st.markdown("**추천 조치**")
         st.markdown(view["recommendation"])
         if view["recommend_error"]:
@@ -340,7 +350,7 @@ def render_graph(box, state: dict) -> None:
             st.json(
                 {k: (v.isoformat() if isinstance(v, datetime) else v)
                  for k, v in state.items()
-                 if k not in ("route", "timings", "llm_calls", "documents", "scene_frame", "video_samples")},
+                 if k not in ("route", "timings", "llm_calls", "documents", "rules", "scene_frame", "video_samples")},
                 expanded=False,
             )
 

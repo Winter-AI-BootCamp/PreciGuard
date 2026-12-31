@@ -38,11 +38,12 @@ class LLMCall(TypedDict, total=False):
 class GraphState(TypedDict, total=False):
     # 사례 검색·생성 입력 (retrieve·generate가 situation.py로 만들어 남긴다)
     question: str  # generate에 넘긴 현재 상황 설명 (상황 보고 포함)
-    search_query: str  # 사례 검색에 쓴 문장 (상황 보고의 [침수 상황] + [주변 상황])
+    search_query: str  # 문서 검색에 쓴 문장 (상황 보고의 [침수 상황] + [주변 상황])
 
-    # 사례 검색
-    documents: list[RetrievedDoc]  # 비슷한 사례 (유사도 순, 최대 top_k)
-    top_similarity: float | None
+    # 문서 검색 (flood_knowledge)
+    documents: list[RetrievedDoc]  # 비슷한 실제 사례 (kind=case, 유사도 순, 최대 top_k)
+    rules: list[RetrievedDoc]  # 관련 규정·지침 (kind=rule, 유사도 순, 최대 rule_top_k)
+    top_similarity: float | None  # 사례 중 최고 유사도
 
     # 추천 조치 생성
     answer: str  # LLM이 쓴 추천 조치 (reasoning 제외)
@@ -50,7 +51,7 @@ class GraphState(TypedDict, total=False):
     finish_reason: str | None
 
     # 최종
-    final_answer: str  # 관리자에게 보여줄 최종 문자열 ([비슷한 과거 사례] + [추천 조치])
+    final_answer: str  # 관리자에게 보여줄 최종 문자열 ([비슷한 과거 사례] + [관련 규정·지침] + [추천 조치])
     no_evidence: bool  # 비슷한 사례를 하나도 찾지 못해 끝났는지
     recommend_error: str  # 추천 조치를 만들지 못한 이유 (생성 오류·토큰 한도·빈 답변). 성공이면 ""
 
@@ -67,6 +68,7 @@ def initial_state(question: str = "") -> dict[str, Any]:
         "question": question,
         "search_query": question,
         "documents": [],
+        "rules": [],
         "route": [],
         "timings": [],
         "llm_calls": [],

@@ -346,13 +346,18 @@ from preciguard.cases import compose_final_answer  # noqa: E402
 from preciguard.config import NO_EVIDENCE_MESSAGE  # noqa: E402
 from preciguard.ingest import RetrievedDoc  # noqa: E402
 from preciguard.nodes import RECOMMEND_ERROR_MESSAGE  # noqa: E402
-from test_frontend.view import case_rows, guide_view  # noqa: E402
+from test_frontend.view import case_rows, guide_view, rule_rows  # noqa: E402
 
 DOC = RetrievedDoc(id="CASE-005", content="하천 범람 우려 통보", similarity=0.8123,
-                   metadata={"case_id": "CASE-005", "precip_type": "rain", "depth_cm": 5.0,
-                             "response": "사전 통제, 우회도로 안내", "source": "가상 사례(시연용) · 실제 사건 아님"})
-RECOMMEND = "지금 상황에서는 다음과 같이 대응하기를 추천합니다.\n[통제 여부]\n- 진입차단설비 작동 (CASE-005)"
-GUIDE_FINAL = compose_final_answer([DOC], RECOMMEND)
+                   metadata={"doc_id": "CASE-005", "kind": "case", "precip_type": "rain",
+                             "response": "사전 통제, 우회도로 안내",
+                             "source": "시청 · 보도자료 | 자료일 2025-07-17 | 대목 | https://city.example/1 | 과거 시행 · 비고"})
+RULE = RetrievedDoc(id="홍수_039", content="침수심 15cm 상한", similarity=0.7012,
+                    metadata={"doc_id": "홍수_039", "kind": "rule", "precip_type": "rain",
+                              "scope": "법령·공식 지침 · 상한으로만 쓴다",
+                              "source": "국토교통부 · 지침 | 시행일 2026-04-30 | 4.9.3 | https://law.example/1"})
+RECOMMEND = "지금 상황에서는 다음과 같이 대응하기를 추천합니다.\n[통제 여부]\n- 진입차단설비 작동 (CASE-005, 홍수_039)"
+GUIDE_FINAL = compose_final_answer([DOC], RECOMMEND, [RULE])
 RAG_ROUTE = ["get_weather", "assess_rain", "alert", "watch_video", "retrieve"]
 
 
@@ -369,19 +374,23 @@ def test_guide_view_running_shows_cases_early():
     assert early["situation"] == "[상황] 집중호우, 시간당 강수량 45mm"  # generate 전에는 코드로 만들어 보여준다
 
 
-def test_case_rows():
-    assert case_rows([DOC]) == [{"사례": "CASE-005", "강수": "비", "침수심(cm)": 5.0, "유사도": 0.812,
-                                 "상황": "하천 범람 우려 통보", "대응": "사전 통제, 우회도로 안내"}]
+def test_case_and_rule_rows():
+    assert case_rows([DOC]) == [{"사례": "CASE-005", "강수": "비", "유사도": 0.812,
+                                 "상황": "하천 범람 우려 통보", "대응": "사전 통제, 우회도로 안내",
+                                 "출처": "시청 · 보도자료 · 자료일 2025-07-17 · https://city.example/1"}]
+    assert rule_rows([RULE]) == [{"규정": "홍수_039", "구분": "법령·공식 지침", "유사도": 0.701,
+                                  "내용": "침수심 15cm 상한", "적용 범위": "상한으로만 쓴다",
+                                  "출처": "국토교통부 · 지침 · 시행일 2026-04-30 · https://law.example/1"}]
 
 
 def test_guide_view_ok():
     v = guide_view({"route": RAG_ROUTE + ["generate", "finalize"], "final_answer": GUIDE_FINAL,
                     "search_query": "하천 범람 우려로 물이 고임",
-                    "top_similarity": 0.8123, "documents": [DOC], "no_evidence": False})
+                    "top_similarity": 0.8123, "documents": [DOC], "rules": [RULE], "no_evidence": False})
     assert v["status"] == "ok"
     assert v["recommendation"].startswith("지금 상황에서는") and "**[통제 여부]**" in v["recommendation"]
-    assert "[비슷한 과거 사례]" not in v["recommendation"]
-    assert v["sources"] == ["가상 사례(시연용) · 실제 사건 아님"]
+    assert "[비슷한 과거 사례]" not in v["recommendation"] and "[관련 규정·지침]" not in v["recommendation"]
+    assert [r["규정"] for r in v["rules"]] == ["홍수_039"]
     assert v["caption"] == "검색 문장: 하천 범람 우려로 물이 고임 · 최고 유사도 0.81"
     assert v["recommend_error"] == ""
 

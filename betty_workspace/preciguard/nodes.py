@@ -165,33 +165,35 @@ class RAGNodes:
 
     @node("retrieve")
     def retrieve(self, state: GraphState) -> dict[str, Any]:
-        """상황 보고로 비슷한 사례 top_k건 (LLM 호출 없음, 유사도로 거르지 않음).
+        """상황 보고로 비슷한 사례 top_k(3)건 + 관련 규정·지침 rule_top_k(2)건 (LLM 호출 없음, 유사도로 거르지 않음).
 
         검색 문장은 situation.case_query: 상황 보고의 [침수 상황] + [주변 상황], 없으면 측정값 문장.
-        쓴 문장은 search_query에 남긴다. 강수형태(precip_type)가 맞는 사례를 먼저 고르고,
-        모자라면 나머지로 채운다 (ingest.Retriever).
+        쓴 문장은 search_query에 남긴다. 문장은 한 번만 임베딩하고(로컬 모델), 사례와 규정을 따로 찾는다.
+        둘 다 강수형태(precip_type)가 맞는 문서를 먼저 고르고, 모자라면 나머지로 채운다 (ingest.Retriever).
         """
         query = case_query(state)
         tracing.update_current(input={"query": query, "precip_type": state.get("precip_type")})
-        docs = self.retriever.search_many(
-            [query], top_k=self.settings.top_k, precip_type=state.get("precip_type")
+        docs, rules = self.retriever.search_knowledge(
+            query, precip_type=state.get("precip_type"),
+            case_k=self.settings.top_k, rule_k=self.settings.rule_top_k,
         )
         top = max((d.similarity for d in docs), default=None)
-        return {"search_query": query, "documents": docs, "top_similarity": top}
+        return {"search_query": query, "documents": docs, "rules": rules, "top_similarity": top}
 
     # -- 추천 조치 생성 -------------------------------------------------------
 
     @node("generate")
     def generate(self, state: GraphState) -> dict[str, Any]:
-        """사례 대응을 참고해 추천 조치 생성 (스트리밍, reasoning은 settings.generate_reasoning).
+        """사례 대응과 규정·지침을 참고해 추천 조치 생성 (스트리밍, reasoning은 settings.generate_reasoning).
 
         현재 상황 설명은 situation.situation_text로 코드에서 만들고 question에 남긴다.
         """
         reasoning = self.settings.generate_reasoning
         situation = situation_text(state)
-        tracing.update_current(input={"situation": situation, "cases": len(state.get("documents") or [])})
+        tracing.update_current(input={"situation": situation, "cases": len(state.get("documents") or []),
+                                      "rules": len(state.get("rules") or [])})
         result = self.chat.stream(
-            build_guide_messages(situation, state.get("documents") or []),
+            build_guide_messages(situation, state.get("documents") or [], state.get("rules") or []),
             max_tokens=self.settings.generate_max_tokens,
             reasoning=reasoning,
             trace_name="generate-recommendation",
@@ -209,7 +211,7 @@ class RAGNodes:
 
     @node("finalize")
     def finalize(self, state: GraphState) -> dict[str, Any]:
-        """[비슷한 과거 사례](검색 결과로 코드에서 만듦) + [추천 조치](LLM).
+        """[비슷한 과거 사례]·[관련 규정·지침](검색 결과로 코드에서 만듦) + [추천 조치](LLM).
 
         추천 조치는 clean_recommendation으로 형식을 정리한다 (answer에는 원문이 남는다).
         생성 오류(rag_error)·max_tokens 잘림·빈 답변이면 추천 자리에 RECOMMEND_ERROR_MESSAGE를 넣고
@@ -217,5 +219,5 @@ class RAGNodes:
         """
         reason = recommend_failure(state)
         recommendation = RECOMMEND_ERROR_MESSAGE if reason else clean_recommendation(state.get("answer") or "")
-        final = compose_final_answer(state.get("documents") or [], recommendation)
+        final = compose_final_answer(state.get("documents") or [], recommendation, state.get("rules") or [])
         return {"final_answer": final, "no_evidence": False, "recommend_error": reason}

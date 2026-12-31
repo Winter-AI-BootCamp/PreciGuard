@@ -1,4 +1,4 @@
-"""clients.py 테스트. RNGD는 호출하지 않고 가짜 응답을 쓴다."""
+"""clients.py 테스트. RNGD는 호출하지 않고 가짜 응답을 쓴다. 로컬 임베딩도 가짜 모델을 쓴다 (내려받지 않음)."""
 
 import base64
 from types import SimpleNamespace as NS
@@ -8,7 +8,7 @@ import pytest
 from preciguard.clients import (
     THINKING_OFF_EXTRA_BODY,
     ChatClient,
-    EmbeddingClient,
+    LocalEmbeddingClient,
     build_user_message,
     image_to_data_url,
     split_think_tags,
@@ -243,32 +243,53 @@ def test_image_to_data_url_from_path(tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# EmbeddingClient
+# LocalEmbeddingClient (가짜 sentence-transformers 모델)
 # ---------------------------------------------------------------------------
 
 
-class FakeEmbeddings:
+class FakeEncoder:
     def __init__(self):
         self.calls = []
 
-    def create(self, model, input):
-        self.calls.append((model, list(input)))
-        # 순서를 뒤집어 돌려줘도 index로 정렬되는지 확인
-        data = [NS(index=i, embedding=[float(len(t)), float(i)]) for i, t in enumerate(input)]
-        return NS(data=list(reversed(data)))
+    def encode(self, texts, batch_size, normalize_embeddings):
+        self.calls.append((list(texts), batch_size, normalize_embeddings))
+        return [[float(len(t)), 0.5] for t in texts]
 
 
-def test_embed_batches_and_order():
-    fake = FakeEmbeddings()
-    client = EmbeddingClient(SETTINGS, client=NS(embeddings=fake), batch_size=2)
-    vectors = client.embed(["a", "bb", "ccc", "dddd", "eeeee"])
-    assert [len(batch) for _, batch in fake.calls] == [2, 2, 1]
-    assert all(model == "test/embed" for model, _ in fake.calls)
-    assert [v[0] for v in vectors] == [1.0, 2.0, 3.0, 4.0, 5.0]
+def test_local_embed_keeps_order_and_normalizes():
+    fake = FakeEncoder()
+    client = LocalEmbeddingClient(SETTINGS, encoder=fake, batch_size=2)
+    vectors = client.embed(["a", "bb", "ccc"])
+    assert client.model == "test/embed"
+    assert fake.calls == [(["a", "bb", "ccc"], 2, True)]  # 정규화해서 받는다 (코사인 거리 기준)
+    assert vectors == [[1.0, 0.5], [2.0, 0.5], [3.0, 0.5]]
+    assert all(isinstance(x, float) for v in vectors for x in v)
+    assert client.embed([]) == [] and len(fake.calls) == 1  # 빈 목록은 모델을 부르지 않는다
 
 
-def test_embed_count_mismatch():
-    bad = NS(create=lambda model, input: NS(data=[NS(index=0, embedding=[0.0])]))
-    client = EmbeddingClient(SETTINGS, client=NS(embeddings=bad))
+def test_local_embed_count_mismatch():
+    bad = NS(encode=lambda texts, **kwargs: [[0.0]])
+    client = LocalEmbeddingClient(SETTINGS, encoder=bad)
     with pytest.raises(RuntimeError, match="불일치"):
         client.embed(["a", "b"])
+
+
+def test_local_encoder_prefers_cache_then_downloads(monkeypatch):
+    import sys
+    from types import ModuleType
+
+    from preciguard import clients
+
+    calls = []
+
+    def fake_st(model, **kwargs):
+        calls.append(kwargs)
+        if kwargs.get("local_files_only"):
+            raise OSError("not cached")
+        return "model"
+
+    module = ModuleType("sentence_transformers")
+    module.SentenceTransformer = fake_st
+    monkeypatch.setitem(sys.modules, "sentence_transformers", module)
+    assert clients.load_local_encoder("x/y") == "model"
+    assert calls == [{"local_files_only": True}, {}]  # 캐시 먼저, 없으면 내려받기
