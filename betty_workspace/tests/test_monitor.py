@@ -120,9 +120,34 @@ def test_event_sequence_alert_continue_release(tmp_path):
     for i in range(5):
         clock.now = dt(60 * i)
         events.append(mon.run_once()["event"])
-    assert events == [None, EVENT_ALERT, EVENT_CONTINUE, None, None]
-    # 오류 측정 뒤에는 직전 경고 여부가 False가 되어 맑음에서도 해제가 나오지 않는다
+    assert events == [None, EVENT_ALERT, EVENT_CONTINUE, None, EVENT_RELEASE]
+    # 오류 측정은 날씨를 모르므로 직전 경고 상태를 그대로 두고, 다음 정상 측정에서 해제를 알린다
     assert read_status(tmp_path / "status.json")["last_alert"] is False
+
+
+def test_error_keeps_alert_state_and_status(tmp_path):
+    app = FakeApp(lambda now: weather_state(now, alert=True),
+                  lambda now: weather_state(now, error="get_weather: KmaApiError"),
+                  lambda now: weather_state(now, error="get_weather: KmaApiError"),
+                  lambda now: weather_state(now, alert=True))
+    mon, clock = make(tmp_path, app)
+    mon.run_once()
+    for i in (1, 2):
+        clock.now = dt(30 * i)
+        assert mon.run_once()["event"] is None
+        assert mon.prev_alert is True and read_status(tmp_path / "status.json")["last_alert"] is True
+    clock.now = dt(90)
+    assert mon.run_once()["event"] == EVENT_CONTINUE  # 오류 뒤 다시 경고면 '지속' (발생 메일이 또 가지 않음)
+
+
+def test_prev_alert_restored_past_error_records(tmp_path):
+    lines = [{"checked_at": "2026-12-30T12:10:00", "alert": True, "level": "alert"},
+             {"checked_at": "2026-12-30T12:40:00", "alert": False, "error": "get_weather: KmaApiError"}]
+    (tmp_path / "log.jsonl").write_text("".join(json.dumps(x) + "\n" for x in lines), encoding="utf-8")
+    mon, _ = make(tmp_path, FakeApp(lambda now: weather_state(now)))
+    assert mon.prev_alert is True  # 마지막 기록이 오류여도 그 앞의 경고를 이어받는다
+    assert mon.status["last_checked_at"] == "2026-12-30T12:40:00"  # 마지막 조회 시각은 오류 기록 그대로
+    assert mon.run_once()["event"] == EVENT_RELEASE
 
 
 def test_release_right_after_alert(tmp_path):

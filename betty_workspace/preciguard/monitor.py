@@ -48,7 +48,8 @@ _RECORD_FIELDS = (
 
 # 사례 기반 조치 추천(retrieve → generate → finalize | guide_fallback)을 거쳤을 때만 남기는 필드
 _RAG_RECORD_FIELDS = (
-    "search_query", "top_similarity", "rag_error", "recommend_error", "no_evidence", "final_answer",
+    "search_query", "top_similarity", "rejected", "rag_error", "recommend_error", "no_evidence", "unsourced_items",
+    "final_answer",
 )
 
 
@@ -135,8 +136,11 @@ class WeatherMonitor:
         self.notifier = notifier
         self.mail_wait_sec = mail_wait_sec
         previous = read_status(self.status_path) or {}
-        last = read_records(self.log_path, limit=1)
-        self.prev_alert = bool(last and last[-1].get("alert"))
+        recent = read_records(self.log_path, limit=50)
+        last = recent[-1:]
+        # 직전 경고 여부는 관측 오류가 아닌 마지막 기록으로 (오류 측정은 날씨를 모른다)
+        known = next((r for r in reversed(recent) if r.get("alert") or not r.get("error")), None)
+        self.prev_alert = bool(known and known.get("alert"))
         self.status: dict[str, Any] = {
             "state": "starting",
             "pid": os.getpid(),
@@ -261,7 +265,10 @@ class WeatherMonitor:
         self.log_path.parent.mkdir(parents=True, exist_ok=True)
         with self.log_path.open("a", encoding="utf-8") as f:
             f.write(json.dumps(record, ensure_ascii=False) + "\n")
-        self.prev_alert = bool(state.get("alert"))
+        # 관측 오류 측정은 날씨를 모르므로 직전 경고 상태를 그대로 둔다
+        # (경고 → 오류 → 정상이면 정상 측정에서 '경고 해제'를 알린다)
+        if state.get("alert") or not state.get("error"):
+            self.prev_alert = bool(state.get("alert"))
         self._set_status(
             state="waiting",
             last_checked_at=record["checked_at"],

@@ -32,6 +32,7 @@ CIRCLED = "①②③④⑤⑥⑦⑧⑨⑩"
 CASES_HEADING = "[비슷한 과거 사례]"
 RULES_HEADING = "[관련 규정·지침]"
 RECOMMEND_HEADING = "[추천 조치]"
+NO_SOURCE_MARK = "(출처 없음)"
 CASE_INDENT = "   "
 PRECIP_LABELS = {"rain": "비", "snow": "눈", "mixed": "진눈깨비"}
 
@@ -124,6 +125,12 @@ def format_rules(rules: Sequence[Any]) -> str:
         if short_source(m.get("source", "")):
             lines.append(f"{CASE_INDENT}출처: {short_source(m['source'])}")
     return "\n".join(lines)
+
+
+def unsourced_notice(threshold: float) -> str:
+    """출처 없이 만든 추천 조치의 첫 줄."""
+    return (f"※ 유사도 {threshold:.2f} 이상인 사례·규정이 없어 출처 없이 만든 일반 권고입니다. "
+            "재난상황실 판단을 우선하세요.")
 
 
 def compose_final_answer(docs: Sequence[Any], recommendation: str, rules: Sequence[Any] = ()) -> str:

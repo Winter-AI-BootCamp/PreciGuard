@@ -50,6 +50,24 @@ GUIDE_SYSTEM = f"""\
 8. 위 형식 밖의 설명, 머리말, 맺음말은 쓰지 않는다."""
 
 
+# 근거로 채택한 사례·규정이 하나도 없을 때 (유사도 기준 미달·색인 비었음): 출처 없이 일반 권고
+GUIDE_SYSTEM_UNSOURCED = f"""\
+너는 재난상황실 관제 보조다. 지하차도 침수 경고가 발생했다. 참고할 과거 사례나 규정·지침이 없다.
+[현재 상황]만 보고 관리자에게 지금 할 수 있는 일반적이고 보수적인 조치를 추천한다. 아래 규칙을 반드시 지킨다.
+
+1. 첫 줄은 정확히 다음 문장으로 쓴다: {GUIDE_INTRO}
+2. 이어서 아래 세 제목을 순서대로 한 줄에 하나씩 그대로 쓰고, 각 제목 아래에 "- " 목록으로 쓴다.
+   제목 줄에는 콜론(:) 같은 다른 글자를 붙이지 않는다.
+{chr(10).join(GUIDE_HEADINGS)}
+{chr(10).join(f"   - {h[1:-1]} 제목 아래: {m}" for h, m in zip(GUIDE_HEADINGS, GUIDE_HEADING_MEANINGS))}
+3. 근거 문서가 없으므로 사례·규정 번호를 쓰지 않는다. 법령 조항, 기준 수심·수치, 특정 기관·부서 이름, 장비 수량은 지어내지 않는다.
+4. [현재 상황]에 있는 조건에 맞는 조치만 쓴다. 차량·보행자가 없으면 인명 구조 조치는 쓰지 않는다.
+5. 확실하지 않은 조치는 '현장 확인 후' 같은 조건을 붙인다. 항목은 제목마다 3개 이하로 짧게 쓴다.
+6. 어떤 제목 아래 쓸 조치가 하나도 없을 때만, 그 제목 아래에 다음 한 줄만 쓴다: {GUIDE_NONE_ITEM}
+7. 현재 상황의 측정값은 [현재 상황]에 주어진 숫자만 쓰고 새로 추정하지 않는다.
+8. 위 형식 밖의 설명, 머리말, 맺음말은 쓰지 않는다."""
+
+
 def format_case_block(doc: Any) -> str:
     """`[CASE-012 · 비 · 유사도 0.82]` + 상황 + 대응."""
     m = doc.metadata if hasattr(doc, "metadata") else doc
@@ -65,7 +83,15 @@ def format_rule_block(doc: Any) -> str:
 
 
 def build_guide_messages(situation: str, docs: Sequence[Any], rules: Sequence[Any] = ()) -> list[dict[str, Any]]:
-    """RAGNodes.generate의 메시지: 시스템 프롬프트 + [과거 사례] + [관련 규정·지침] + [현재 상황] (이미지 없음)."""
+    """RAGNodes.generate의 메시지: 시스템 프롬프트 + [과거 사례] + [관련 규정·지침] + [현재 상황] (이미지 없음).
+
+    사례·규정이 모두 없으면 출처 없는 일반 권고용 프롬프트(GUIDE_SYSTEM_UNSOURCED)와 [현재 상황]만 보낸다.
+    """
+    if not docs and not rules:
+        return [
+            {"role": "system", "content": GUIDE_SYSTEM_UNSOURCED},
+            {"role": "user", "content": f"[현재 상황]\n{situation}"},
+        ]
     cases = "\n\n".join(format_case_block(d) for d in docs) or "(제공된 사례 없음)"
     rule_text = "\n\n".join(format_rule_block(d) for d in rules) or "(제공된 규정 없음)"
     return [

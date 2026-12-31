@@ -74,7 +74,7 @@ from test_frontend.view import (  # noqa: E402
     graph_edges,
     list_images,
     list_videos,
-    alert_brief,
+    carry_prev_alert,
     mask_key,
     monitor_schedule_view,
     monitor_view,
@@ -309,10 +309,10 @@ def render_guide(box, state: dict) -> None:
         if view["status"] == "error":
             st.warning(view["message"])
             return
-        if view["status"] == "no_cases":
-            st.info(view["message"])
-            return
-        st.markdown("**비슷한 과거 사례**")
+        if view["unsourced"]:
+            st.warning("유사도 기준을 넘는 사례·규정이 없어 **출처 없이 만든 일반 권고**입니다. 재난상황실 판단을 우선하세요.")
+        if view["cases"]:
+            st.markdown("**비슷한 과거 사례**")
         for i, case in enumerate(view["cases"], 1):
             st.markdown(
                 f"**{i}. {case['사례']}** · {case['강수']} · 유사도 {case['유사도']:.2f}  \n"
@@ -329,8 +329,13 @@ def render_guide(box, state: dict) -> None:
                 )
                 if rule["출처"]:
                     st.caption(f"출처: {rule['출처']}")
+        if view["rejected"]:
+            with st.expander(f"유사도 기준 미달로 제외한 문서 ({len(view['rejected'])}건)"):
+                st.dataframe(view["rejected"], hide_index=True, width="stretch")
         st.markdown("**추천 조치**")
         st.markdown(view["recommendation"])
+        if view["unsourced_items"]:
+            st.caption(f"근거 번호가 맞지 않아 '(출처 없음)'을 붙인 항목 {view['unsourced_items']}개")
         if view["recommend_error"]:
             st.warning(f"추천 조치를 만들지 못한 이유: {view['recommend_error']}")
         with st.expander("생성에 넘긴 현재 상황"):
@@ -628,7 +633,8 @@ if start_run:
         initial_weather_state(now),
         inputs=inputs,
         # 직전 측정이 경고였으면 요약을 남겨 두고, 이번 측정이 경고 없이 끝나면 '경고 해제'를 띄운다
-        prev_alert=alert_brief(RUN.state) if RUN else None,
+        # 직전 측정이 경고였으면 요약을 넘긴다. 직전이 관측 오류였으면 그 앞의 경고를 이어받는다
+        prev_alert=carry_prev_alert(RUN.state, RUN.prev_alert) if RUN else None,
         settings=ws,
         notifier=make_notifier(MODE, ws),  # 경고 발생·판독 결과·경고 해제 메일 (시뮬레이션은 [시험])
     )

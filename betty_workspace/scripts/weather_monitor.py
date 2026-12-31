@@ -98,6 +98,12 @@ def format_record(r: dict[str, Any]) -> str:
         rules = [f"{d.get('case_id')}({d.get('similarity', 0):.2f})" for d in r.get("rules") or []]
         line += f"\n    사례 검색: {r.get('search_query', '')} → {', '.join(cases) or '없음'}"
         line += f"\n    관련 규정: {', '.join(rules) or '없음'}"
+        if r.get("rejected"):
+            line += "\n    유사도 미달 제외: " + ", ".join(f"{d['doc_id']}({d['similarity']:.2f})" for d in r["rejected"])
+        if r.get("no_evidence"):
+            line += "\n    ※ 근거 문서 없이 만든 일반 권고"
+        if r.get("unsourced_items"):
+            line += f"\n    출처 없음 항목: {r['unsourced_items']}개"
     if r.get("recommend_error"):
         line += f"\n    추천 조치 실패 이유: {r['recommend_error']}"
     if r.get("final_answer"):

@@ -15,12 +15,13 @@ alert → watch_video ─(침수 확인: 4cm 이상 3초 지속, 즉시 멈춤)�
 
 RAG 노드를 넘기면 영상 침수 확인 여부와 상관없이 비슷한 침수 사례로 조치를 추천한다:
 alert → watch_video ─(침수 확인)→ describe_scene ─┐
-                    └(그 외)──────────────────────┴→ retrieve ─(사례 있음)→ generate → finalize → END
-                                                           └(오류 / 사례 0건)→ guide_fallback → END
+                    └(그 외)──────────────────────┴→ retrieve ─(정상)→ generate → finalize → END
+                                                           └(검색 오류)→ guide_fallback → END
 
 retrieve: 상황 보고의 [침수 상황] + [주변 상황](상황 보고가 없으면 측정값 문장)을 로컬 임베딩 모델로 한 번 임베딩해
   flood_knowledge에서 비슷한 실제 사례 top_k(3)건(documents)과 관련 규정·지침 rule_top_k(2)건(rules)을 찾는다.
-  강수형태가 맞는 문서를 먼저, 유사도로 거르지 않는다. 검색 문장은 search_query에 남긴다.
+  강수형태가 맞는 문서를 먼저, 유사도 min_similarity(0.55) 미만은 버린다(rejected). 검색 문장은 search_query에 남긴다.
+  남은 근거가 0건이면 generate가 출처 없는 일반 권고를 만들고 finalize가 그렇다고 밝힌다 (no_evidence).
 generate: 사례 3건의 대응과 규정 2건을 참고한 추천 조치 (현재 상황 설명은 코드로 만들어 question에 남긴다).
 finalize: [비슷한 과거 사례] + [관련 규정·지침](코드) + [추천 조치](LLM).
 LLM 호출은 generate 한 번뿐이다 (검색 문장·상황 설명은 situation.py가 코드로 만든다).
@@ -114,10 +115,10 @@ def isolate_rag_error(fn: Callable) -> Callable:
 
 
 def route_after_retrieve(state: WeatherGraphState) -> str:
-    """검색 오류이거나 사례가 하나도 없으면 fallback, 아니면 바로 추천 생성."""
-    if state.get("rag_error") or not state.get("documents"):
-        return FALLBACK
-    return GENERATE
+    """검색 오류면 fallback(오류 문장), 아니면 추천 생성.
+
+    기준을 넘는 사례·규정이 0건이어도 generate로 간다 (출처 없는 일반 권고를 만들고 그렇다고 밝힌다)."""
+    return FALLBACK if state.get("rag_error") else GENERATE
 
 
 # ---------------------------------------------------------------------------

@@ -19,15 +19,20 @@ from typing import Any, Callable
 from urllib.parse import urlparse
 
 from . import tracing
-from .cases import compose_final_answer
+from .cases import NO_SOURCE_MARK, case_id, compose_final_answer, unsourced_notice
 from .clients import ChatResult
 from .config import Settings
 from .prompts import GUIDE_HEADINGS, GUIDE_NONE_ITEM, GUIDE_NONE_TEXT, build_guide_messages
 from .situation import case_query, situation_text
 from .state import GraphState, LLMCall
 
-# 생성 오류·빈 답변·잘림일 때 [추천 조치] 자리에 넣는 문장 (사례 블록은 그대로 보여준다)
-RECOMMEND_ERROR_MESSAGE = "- 추천 조치를 만들지 못했습니다. 위 사례의 대응을 직접 확인하시기 바랍니다."
+# 생성 오류·빈 답변·잘림일 때 [추천 조치] 자리에 넣는 문장 (사례·규정 블록은 그대로 보여준다)
+RECOMMEND_ERROR_MESSAGE = "- 추천 조치를 만들지 못했습니다. 위 사례·규정을 직접 확인하시기 바랍니다."
+RECOMMEND_ERROR_NO_SOURCE = "- 추천 조치를 만들지 못했습니다. 재난상황실에 확인하시기 바랍니다."  # 근거 문서도 없을 때
+
+# 항목 끝 괄호 안의 문서 번호 (CASE-012, 홍수_039, 대설_152)
+_DOC_ID = re.compile(r"CASE-\d+|[가-힣]+_\d+")
+_TRAILING_PAREN = re.compile(r"\s*[(（]([^()（）]*)[)）]\s*$")
 
 
 # ---------------------------------------------------------------------------
@@ -78,6 +83,39 @@ def clean_recommendation(text: str) -> str:
             sec.insert(1, GUIDE_NONE_ITEM)  # 제목만 있고 항목이 없으면 제목 바로 아래 '없음'
         out += sec
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+
+
+def check_citations(text: str, allowed: set[str]) -> tuple[str, int]:
+    """추천 조치 항목의 근거 번호 검사. (고친 글, '(출처 없음)'을 붙인 항목 수).
+
+    항목('- '로 시작, '없음' 줄 제외) 끝 괄호의 번호 중 넘겨준 문서(allowed)가 아닌 번호는 지우고,
+    남은 번호가 없거나 번호 괄호가 아예 없으면 '(출처 없음)'을 붙인다.
+    번호가 맞는지만 본다 (그 문서에 실제로 그 내용이 있는지는 확인하지 못한다).
+    """
+    out, marked = [], 0
+    for line in text.splitlines():
+        if not line.startswith("- ") or GUIDE_NONE_TEXT in line:
+            out.append(line)
+            continue
+        m = _TRAILING_PAREN.search(line)
+        ids = _DOC_ID.findall(m.group(1)) if m else []
+        body = line[: m.start()] if m and ids else line
+        valid = list(dict.fromkeys(i for i in ids if i in allowed))
+        if valid:
+            out.append(f"{body} ({', '.join(valid)})")
+        else:
+            out.append(f"{body} {NO_SOURCE_MARK}")
+            marked += 1
+    return "\n".join(out), marked
+
+
+def strip_citations(text: str) -> str:
+    """출처 없이 만든 추천 조치: 모델이 그래도 붙인 번호 괄호를 지운다 (근거 문서가 없으므로)."""
+    out = []
+    for line in text.splitlines():
+        m = _TRAILING_PAREN.search(line)
+        out.append(line[: m.start()] if line.startswith("- ") and m and _DOC_ID.search(m.group(1)) else line)
+    return "\n".join(out)
 
 
 def recommend_failure(state: GraphState) -> str:
@@ -165,26 +203,36 @@ class RAGNodes:
 
     @node("retrieve")
     def retrieve(self, state: GraphState) -> dict[str, Any]:
-        """상황 보고로 비슷한 사례 top_k(3)건 + 관련 규정·지침 rule_top_k(2)건 (LLM 호출 없음, 유사도로 거르지 않음).
+        """상황 보고로 비슷한 사례 top_k(3)건 + 관련 규정·지침 rule_top_k(2)건 (LLM 호출 없음).
 
         검색 문장은 situation.case_query: 상황 보고의 [침수 상황] + [주변 상황], 없으면 측정값 문장.
         쓴 문장은 search_query에 남긴다. 문장은 한 번만 임베딩하고(로컬 모델), 사례와 규정을 따로 찾는다.
         둘 다 강수형태(precip_type)가 맞는 문서를 먼저 고르고, 모자라면 나머지로 채운다 (ingest.Retriever).
+        유사도가 settings.min_similarity(기본 0.55) 미만인 문서는 근거로 쓰지 않고 rejected에 남긴다.
         """
         query = case_query(state)
         tracing.update_current(input={"query": query, "precip_type": state.get("precip_type")})
-        docs, rules = self.retriever.search_knowledge(
+        found_cases, found_rules = self.retriever.search_knowledge(
             query, precip_type=state.get("precip_type"),
             case_k=self.settings.top_k, rule_k=self.settings.rule_top_k,
         )
-        top = max((d.similarity for d in docs), default=None)
-        return {"search_query": query, "documents": docs, "rules": rules, "top_similarity": top}
+        threshold = self.settings.min_similarity
+        docs = [d for d in found_cases if d.similarity >= threshold]
+        rules = [d for d in found_rules if d.similarity >= threshold]
+        rejected = [{"doc_id": case_id(d), "kind": kind, "similarity": round(d.similarity, 3)}
+                    for kind, found in (("case", found_cases), ("rule", found_rules))
+                    for d in found if d.similarity < threshold]
+        top = max((d.similarity for d in found_cases), default=None)
+        return {"search_query": query, "documents": docs, "rules": rules, "rejected": rejected,
+                "top_similarity": top}
 
     # -- 추천 조치 생성 -------------------------------------------------------
 
     @node("generate")
     def generate(self, state: GraphState) -> dict[str, Any]:
         """사례 대응과 규정·지침을 참고해 추천 조치 생성 (스트리밍, reasoning은 settings.generate_reasoning).
+
+        채택된 사례·규정이 하나도 없으면 출처 없는 일반 권고를 만든다 (prompts.GUIDE_SYSTEM_UNSOURCED).
 
         현재 상황 설명은 situation.situation_text로 코드에서 만들고 question에 남긴다.
         """
@@ -213,11 +261,26 @@ class RAGNodes:
     def finalize(self, state: GraphState) -> dict[str, Any]:
         """[비슷한 과거 사례]·[관련 규정·지침](검색 결과로 코드에서 만듦) + [추천 조치](LLM).
 
+        추천 조치 항목의 근거 번호를 검사해 맞지 않으면 '(출처 없음)'을 붙인다 (check_citations).
+        근거 문서가 하나도 없으면 첫 줄에 '출처 없이 만든 일반 권고' 안내를 넣고 no_evidence=True.
+
         추천 조치는 clean_recommendation으로 형식을 정리한다 (answer에는 원문이 남는다).
         생성 오류(rag_error)·max_tokens 잘림·빈 답변이면 추천 자리에 RECOMMEND_ERROR_MESSAGE를 넣고
         이유를 recommend_error에 남긴다 (화면·기록에 표시).
         """
+        docs, rules = state.get("documents") or [], state.get("rules") or []
+        unsourced = not docs and not rules
         reason = recommend_failure(state)
-        recommendation = RECOMMEND_ERROR_MESSAGE if reason else clean_recommendation(state.get("answer") or "")
-        final = compose_final_answer(state.get("documents") or [], recommendation, state.get("rules") or [])
-        return {"final_answer": final, "no_evidence": False, "recommend_error": reason}
+        marked = 0
+        if reason:
+            recommendation = RECOMMEND_ERROR_NO_SOURCE if unsourced else RECOMMEND_ERROR_MESSAGE
+        elif unsourced:
+            recommendation = strip_citations(clean_recommendation(state.get("answer") or ""))
+        else:
+            recommendation, marked = check_citations(clean_recommendation(state.get("answer") or ""),
+                                                     {case_id(d) for d in [*docs, *rules]})
+        if unsourced:
+            recommendation = f"{unsourced_notice(self.settings.min_similarity)}\n{recommendation}"
+        final = compose_final_answer(docs, recommendation, rules)
+        return {"final_answer": final, "no_evidence": unsourced, "recommend_error": reason,
+                "unsourced_items": marked}

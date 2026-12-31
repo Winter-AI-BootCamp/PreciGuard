@@ -160,6 +160,14 @@ def alert_brief(state: dict[str, Any] | None) -> dict[str, Any] | None:
     return {"alert_reason": state.get("alert_reason") or "-", "checked_at": state.get("checked_at")}
 
 
+def carry_prev_alert(prev_state: dict[str, Any] | None, prev_prev_alert: dict[str, Any] | None) -> dict[str, Any] | None:
+    """새 측정에 넘길 '직전 경고' 요약. 직전 측정이 관측 오류였으면 그 앞의 경고 요약을 이어받는다
+    (경고 → 오류 → 정상이어도 정상 측정에서 해제를 알린다)."""
+    if prev_state is None:
+        return None
+    return alert_brief(prev_state) or (prev_prev_alert if prev_state.get("error") else None)
+
+
 def release_view(prev_alert: dict[str, Any] | None, state: dict[str, Any]) -> dict[str, str] | None:
     """직전 측정이 경고였고 이번 측정이 끝까지 경고 없이 끝났으면 '경고 해제' 배너 정보.
 
@@ -406,8 +414,9 @@ def rule_rows(docs: Iterable[Any]) -> list[dict[str, Any]]:
 def guide_view(state: dict[str, Any]) -> dict[str, Any] | None:
     """사례 기반 조치 추천 화면 값. 사례 검색이 끝나지 않았으면(retrieve 전) None.
 
-    status: running(진행 중) | ok(사례 + 추천) | no_cases(사례 0건) | error(검색 오류)
+    status: running(진행 중) | ok(사례·규정 + 추천) | error(검색 오류)
     ok여도 추천 생성에 실패했으면 recommendation 자리에 오류 문장, recommend_error에 이유가 있다 (사례는 보여준다).
+    unsourced: 기준을 넘는 사례·규정이 없어 출처 없이 만든 권고. rejected: 유사도 미달로 버린 문서.
     """
     route = state.get("route") or []
     if "retrieve" not in route:
@@ -418,6 +427,10 @@ def guide_view(state: dict[str, Any]) -> dict[str, Any] | None:
         "situation": state.get("question") or situation_text(state),
         "cases": case_rows(docs),
         "rules": rule_rows(state.get("rules") or []),
+        "rejected": [{"번호": r["doc_id"], "종류": "사례" if r["kind"] == "case" else "규정", "유사도": r["similarity"]}
+                     for r in state.get("rejected") or []],
+        "unsourced": bool(state.get("no_evidence")),
+        "unsourced_items": state.get("unsourced_items") or 0,
         "recommendation": "",
         "message": "",
         "caption": "",
@@ -432,10 +445,8 @@ def guide_view(state: dict[str, Any]) -> dict[str, Any] | None:
         parts.append(f"최고 유사도 {state['top_similarity']:.2f}")
     view["caption"] = " · ".join(parts)
 
-    if not docs and state.get("rag_error"):
-        view.update(status="error", message=f"{final} ({state['rag_error']})")
-    elif not docs:
-        view.update(status="no_cases", message=final)
+    if "guide_fallback" in route:
+        view.update(status="error", message=f"{final} ({state.get('rag_error') or '검색 오류'})")
     else:
         _, recommendation = split_final_answer(final)
         view.update(status="ok", recommendation=scene_report_markdown(recommendation))
@@ -524,7 +535,8 @@ REPLAY_KEYS = (
     "video_status", "video_confirmed", "video_confirmed_at", "video_depth_cm", "video_max_depth_cm",
     "video_rate_cm_per_min", "video_samples", "video_skipped", "video_note",
     "scene_frame", "scene_report", "scene_source", "scene_note",
-    "top_similarity", "answer", "reasoning", "finish_reason", "final_answer", "no_evidence",
+    "top_similarity", "rejected", "answer", "reasoning", "finish_reason", "final_answer", "no_evidence",
+    "unsourced_items",
     "recommend_error", "rag_error",
 )
 

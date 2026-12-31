@@ -16,7 +16,8 @@ nodes.py의 @node 데코레이터를 그대로 써서 시간·경로 기록, 예
    실패하면 측정값만으로 만든 기본 문장을 남긴다.
 5. (RAG 노드가 있을 때, 영상 침수 확인 여부와 상관없이) retrieve: 상황 보고의 [침수 상황] + [주변 상황]
    (없으면 측정값 문장)으로 비슷한 사례 3건 + 관련 규정·지침 2건 → generate(추천 조치) → finalize로
-   [비슷한 과거 사례] + [관련 규정·지침] + [추천 조치]를 만든다. 검색 오류이거나 사례가 0건이면 guide_fallback.
+   [비슷한 과거 사례] + [관련 규정·지침] + [추천 조치]를 만든다. 유사도 0.55 미만 문서는 버리고, 근거가 0건이면
+   출처 없는 일반 권고를 만들어 그렇다고 밝힌다. 검색 오류면 guide_fallback.
 """
 
 from __future__ import annotations
@@ -27,7 +28,7 @@ import time
 from typing import Any, Callable
 from urllib.parse import quote, quote_plus
 
-from .config import NO_EVIDENCE_MESSAGE, Settings, WeatherSettings
+from .config import Settings, WeatherSettings
 from .nodes import RAGNodes, llm_call_record, node
 from .prompts import (
     SCENE_HEADINGS,
@@ -425,14 +426,12 @@ class WeatherNodes:
                           scene_note=note)
         return update
 
-    # -- 사례 검색 결과가 없을 때 --------------------------------------------------
+    # -- 문서 검색 오류 ------------------------------------------------------------
 
     @node("guide_fallback")
     def guide_fallback(self, state: WeatherGraphState) -> dict[str, Any]:
-        """검색 오류(rag_error)와 사례 0건(색인이 비었음 등)을 구분한 최종 문장."""
-        if state.get("rag_error"):
-            return {"final_answer": GUIDE_ERROR_MESSAGE, "no_evidence": False}
-        return {"final_answer": NO_EVIDENCE_MESSAGE, "no_evidence": True}
+        """문서 검색 오류(rag_error)일 때의 최종 문장. 근거 0건은 여기로 오지 않는다 (출처 없이 생성)."""
+        return {"final_answer": GUIDE_ERROR_MESSAGE, "no_evidence": False}
 
     # -- 다음 측정 ------------------------------------------------------------
 
