@@ -12,7 +12,7 @@
 - 시작하자마자 한 번 측정하고, 이후 그래프가 정한 다음 측정 시각(next_check_at)마다 측정한다
   (정시 WEATHER_CHECK_TIMES, 강수 간격 3·2·1시간, 경고 뒤 1시간, 기상청 오류 30분).
 - 경고면 그래프가 영상 감시(watch_video)와 상황 보고(describe_scene)까지 실행한다.
-  NPU를 쓰고 사례 색인(Chroma flood_cases)이 있으면 영상 감시 뒤 비슷한 사례 3건과 추천 조치도 만든다.
+  NPU를 쓰고 문서 색인(Chroma flood_knowledge)이 있으면 영상 감시 뒤 비슷한 사례 3건·관련 규정 2건과 추천 조치도 만든다.
   경고가 이어지면 측정마다 다시 만든다.
 - 기록: results/weather_log.jsonl, 상태: results/weather_monitor_status.json, 상황 보고 화면: results/scenes/
   대시보드(test_frontend/app.py) 사이드바의 '자동 감시' 창이 이 파일들을 읽는다.
@@ -27,7 +27,7 @@ import argparse
 import sys
 from typing import Any
 
-from preciguard.clients import ChatClient, EmbeddingClient
+from preciguard.clients import ChatClient, LocalEmbeddingClient
 from preciguard.config import (
     MONITOR_LOG_PATH,
     MONITOR_SCENE_DIR,
@@ -95,7 +95,9 @@ def format_record(r: dict[str, Any]) -> str:
         line += f"\n    사례 검색·추천 오류: {r['rag_error']}"
     if "search_query" in r:
         cases = [f"{d.get('case_id')}({d.get('similarity', 0):.2f})" for d in r.get("documents") or []]
+        rules = [f"{d.get('case_id')}({d.get('similarity', 0):.2f})" for d in r.get("rules") or []]
         line += f"\n    사례 검색: {r.get('search_query', '')} → {', '.join(cases) or '없음'}"
+        line += f"\n    관련 규정: {', '.join(rules) or '없음'}"
     if r.get("recommend_error"):
         line += f"\n    추천 조치 실패 이유: {r['recommend_error']}"
     if r.get("final_answer"):
@@ -116,7 +118,7 @@ def build_rag_nodes(chat: ChatClient, settings: Settings) -> RAGNodes | None:
         if collection.count() == 0:
             print("사례 색인이 비어 있어 검색 없이 감시합니다 (scripts.build_case_index 먼저 실행)", file=sys.stderr)
             return None
-        retriever = Retriever(EmbeddingClient(settings), collection, top_k=settings.top_k)
+        retriever = Retriever(LocalEmbeddingClient(settings), collection, top_k=settings.top_k)
         return RAGNodes(chat, retriever, settings)
     except Exception as exc:
         print(f"사례 검색을 준비하지 못해 검색 없이 감시합니다: {type(exc).__name__}", file=sys.stderr)

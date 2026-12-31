@@ -18,14 +18,14 @@ alert → watch_video ─(침수 확인)→ describe_scene ─┐
                     └(그 외)──────────────────────┴→ retrieve ─(사례 있음)→ generate → finalize → END
                                                            └(오류 / 사례 0건)→ guide_fallback → END
 
-retrieve: 상황 보고의 [침수 상황] + [주변 상황](상황 보고가 없으면 측정값 문장)으로 flood_cases에서
-  비슷한 사례 top_k(3)건. 강수형태가 맞는 사례를 먼저, 유사도로 거르지 않는다. 검색 문장은 search_query에 남긴다.
-generate: 사례 3건의 대응을 참고한 추천 조치 (현재 상황 설명은 코드로 만들어 question에 남긴다).
-finalize: [비슷한 과거 사례](코드) + [추천 조치](LLM).
+retrieve: 상황 보고의 [침수 상황] + [주변 상황](상황 보고가 없으면 측정값 문장)을 로컬 임베딩 모델로 한 번 임베딩해
+  flood_knowledge에서 비슷한 실제 사례 top_k(3)건(documents)과 관련 규정·지침 rule_top_k(2)건(rules)을 찾는다.
+  강수형태가 맞는 문서를 먼저, 유사도로 거르지 않는다. 검색 문장은 search_query에 남긴다.
+generate: 사례 3건의 대응과 규정 2건을 참고한 추천 조치 (현재 상황 설명은 코드로 만들어 question에 남긴다).
+finalize: [비슷한 과거 사례] + [관련 규정·지침](코드) + [추천 조치](LLM).
 LLM 호출은 generate 한 번뿐이다 (검색 문장·상황 설명은 situation.py가 코드로 만든다).
   generate가 실패해도 finalize로 가서 사례 3건은 보여준다 (추천 자리에 오류 문장).
 RAG 단계 오류는 error(관측 실패 전용)가 아니라 rag_error에 남긴다.
-평가(scripts/evaluate.py)는 build_guide_graph로 이 부분만 실행한다.
 대시보드의 '다시 보기'는 build_video_graph로 watch_video부터 다시 실행한다.
 
 watch_video: 영상(CCTV)을 0.5초 간격·동시 4개로 NPU에 보내 차오르는 높이를 추정한다.
@@ -192,18 +192,6 @@ def build_video_graph(weather_nodes: Any, rag_nodes: Any | None = None):
     g = StateGraph(WeatherGraphState)
     _add_video_nodes(g, weather_nodes, rag_nodes)
     g.add_edge(START, WATCH)
-    return g.compile()
-
-
-def build_guide_graph(weather_nodes: Any, rag_nodes: Any):
-    """평가용: 사례 기반 조치 추천 부분만 (START → retrieve → generate → finalize | guide_fallback).
-
-    영상 감시까지 끝난 상황(precip_type, rn1_mm, video_*, scene_report 등)을 State에 넣고 실행한다.
-    노드·분기는 build_weather_graph와 같은 코드(_add_guide_nodes)를 쓴다.
-    """
-    g = StateGraph(WeatherGraphState)
-    _add_guide_nodes(g, weather_nodes, rag_nodes)
-    g.add_edge(START, RETRIEVE)
     return g.compile()
 
 

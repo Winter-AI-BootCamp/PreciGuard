@@ -1,8 +1,9 @@
-"""RNGD(OpenAI 호환) 채팅·임베딩 클라이언트.
+"""RNGD(OpenAI 호환) 채팅 클라이언트와 로컬 임베딩 클라이언트.
 
 - ChatClient.complete(): 일반 호출 (사진·영상 깊이 추정, 상황 보고)
 - ChatClient.stream():   스트리밍 호출 (추천 조치 생성) + 시간 측정
-- EmbeddingClient.embed(): 배치 임베딩
+- LocalEmbeddingClient.embed(): 내려받은 로컬 모델(sentence-transformers)로 배치 임베딩
+- EmbeddingClient: 예전 RNGD API 임베딩. 로컬 모델로 바꾸면서 주석 처리했다 (되돌릴 때 주석을 푼다)
 
 reasoning(생각) 내용은 답변과 분리해서 돌려준다.
 
@@ -14,6 +15,7 @@ from __future__ import annotations
 
 import base64
 import mimetypes
+import os
 import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
@@ -406,33 +408,77 @@ class ChatClient:
         )
 
 
-class EmbeddingClient:
-    def __init__(self, settings: Settings, client: Any | None = None, batch_size: int = 16) -> None:
+class LocalEmbeddingClient:
+    """내려받은 로컬 임베딩 모델 (sentence-transformers). 모델 이름·경로는 settings.embed_model (LOCAL_EMBED_MODEL).
+
+    처음 한 번은 허깅페이스에서 내려받아 캐시(~/.cache/huggingface)에 두고, 그 뒤로는 캐시에서만 읽는다
+    (인터넷 없이도 동작). 벡터는 길이 1로 정규화한다 (Chroma 코사인 거리와 같은 기준).
+    encoder: 테스트용 가짜 모델 (encode(texts, batch_size=..., normalize_embeddings=...)만 있으면 된다).
+    """
+
+    def __init__(self, settings: Settings, encoder: Any | None = None, batch_size: int = 16) -> None:
         self.model = settings.embed_model
         self.batch_size = batch_size
-        self._client = client or OpenAI(
-            base_url=settings.embed_base_url,
-            api_key=settings.api_key,
-            timeout=settings.request_timeout,
-        )
+        self._encoder = encoder if encoder is not None else load_local_encoder(self.model)
 
     def embed(self, texts: Sequence[str], *, trace_name: str = "embed-texts") -> list[list[float]]:
-        """문장 목록을 배치로 나눠 임베딩하고, 입력 순서대로 벡터를 돌려준다."""
-        vectors: list[list[float]] = []
-        for i in range(0, len(texts), self.batch_size):
-            batch = list(texts[i : i + self.batch_size])
-            with tracing.observe(trace_name, as_type="embedding", model=self.model,
-                                 input=batch) as observation:
-                response = self._client.embeddings.create(model=self.model, input=batch)
-                data = sorted(response.data, key=lambda d: d.index)
-                if len(data) != len(batch):
-                    raise RuntimeError(
-                        f"임베딩 개수 불일치: 입력 {len(batch)}개, 응답 {len(data)}개"
-                    )
-                prompt_tokens = getattr(getattr(response, "usage", None), "prompt_tokens", None)
-                observation.update(
-                    output={"vectors": len(data), "dimension": len(data[0].embedding) if data else 0},
-                    usage_details={"input": prompt_tokens} if isinstance(prompt_tokens, int) else None,
-                )
-            vectors.extend(list(d.embedding) for d in data)
+        """문장 목록을 임베딩하고, 입력 순서대로 벡터를 돌려준다."""
+        texts = list(texts)
+        if not texts:
+            return []
+        with tracing.observe(trace_name, as_type="embedding", model=self.model, input=texts) as observation:
+            vectors = [list(map(float, v)) for v in self._encoder.encode(
+                texts, batch_size=self.batch_size, normalize_embeddings=True)]
+            if len(vectors) != len(texts):
+                raise RuntimeError(f"임베딩 개수 불일치: 입력 {len(texts)}개, 결과 {len(vectors)}개")
+            observation.update(output={"vectors": len(vectors), "dimension": len(vectors[0])})
         return vectors
+
+
+def load_local_encoder(model: str) -> Any:
+    """로컬 모델을 연다. 캐시에 있으면 인터넷 없이 열고, 없으면 처음 한 번 내려받는다."""
+    os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")  # Windows: 심볼릭 링크 대신 복사 (경고만 끔)
+    from sentence_transformers import SentenceTransformer  # torch를 불러와 느리다 → 쓸 때만 import
+
+    try:
+        return SentenceTransformer(model, local_files_only=True)
+    except Exception:  # 캐시에 없음 → 내려받기
+        return SentenceTransformer(model)
+
+
+# ---------------------------------------------------------------------------
+# 예전 RNGD API 임베딩 (furiosa-ai/Qwen3-Embedding-8B). 로컬 모델로 바꾸면서 주석 처리했다.
+# 되돌리려면: 아래 주석을 풀고, config의 RNGD_EMBED_* 필수 값·embed_model, ingest.format_query(Instruct 접두어)를
+# 함께 되돌린 뒤 LocalEmbeddingClient를 쓰는 곳을 EmbeddingClient로 바꾸고 사례 색인을 다시 만든다.
+# ---------------------------------------------------------------------------
+
+# class EmbeddingClient:
+#     def __init__(self, settings: Settings, client: Any | None = None, batch_size: int = 16) -> None:
+#         self.model = settings.embed_model
+#         self.batch_size = batch_size
+#         self._client = client or OpenAI(
+#             base_url=settings.embed_base_url,
+#             api_key=settings.api_key,
+#             timeout=settings.request_timeout,
+#         )
+#
+#     def embed(self, texts: Sequence[str], *, trace_name: str = "embed-texts") -> list[list[float]]:
+#         """문장 목록을 배치로 나눠 임베딩하고, 입력 순서대로 벡터를 돌려준다."""
+#         vectors: list[list[float]] = []
+#         for i in range(0, len(texts), self.batch_size):
+#             batch = list(texts[i : i + self.batch_size])
+#             with tracing.observe(trace_name, as_type="embedding", model=self.model,
+#                                  input=batch) as observation:
+#                 response = self._client.embeddings.create(model=self.model, input=batch)
+#                 data = sorted(response.data, key=lambda d: d.index)
+#                 if len(data) != len(batch):
+#                     raise RuntimeError(
+#                         f"임베딩 개수 불일치: 입력 {len(batch)}개, 응답 {len(data)}개"
+#                     )
+#                 prompt_tokens = getattr(getattr(response, "usage", None), "prompt_tokens", None)
+#                 observation.update(
+#                     output={"vectors": len(data), "dimension": len(data[0].embedding) if data else 0},
+#                     usage_details={"input": prompt_tokens} if isinstance(prompt_tokens, int) else None,
+#                 )
+#             vectors.extend(list(d.embedding) for d in data)
+#         return vectors

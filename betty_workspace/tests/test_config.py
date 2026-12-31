@@ -10,7 +10,7 @@ FAKE_ENV = {
     "RNGD_BASE_URL": "https://chat.example.invalid/v1",
     "RNGD_CHAT_MODEL": "test/chat-model",
     "RNGD_EMBED_BASE_URL": "https://embed.example.invalid/v1",
-    "RNGD_EMBED_MODEL": "test/embed-model",
+    "LOCAL_EMBED_MODEL": "test/embed-model",
 }
 
 
@@ -20,7 +20,18 @@ def fake_env(monkeypatch):
         monkeypatch.setenv(name, value)
     for name in config.NODE_MODEL_ENV_VARS:  # 실제 환경의 노드별 모델 값이 섞이지 않게
         monkeypatch.delenv(name, raising=False)
+    monkeypatch.delenv("RNGD_EMBED_MODEL", raising=False)
     return monkeypatch
+
+
+def test_embed_model_is_local_and_rngd_embed_is_optional(fake_env):
+    fake_env.delenv("LOCAL_EMBED_MODEL")
+    fake_env.delenv("RNGD_EMBED_BASE_URL")
+    fake_env.setenv("RNGD_EMBED_MODEL", "furiosa-ai/Qwen3-Embedding-8B")  # 예전 값이 남아 있어도 쓰지 않는다
+    s = load_settings(use_dotenv=False)
+    assert s.embed_model == config.DEFAULT_EMBED_MODEL == "jhgan/ko-sbert-multitask"
+    assert s.embed_base_url == ""
+    assert "RNGD_EMBED_MODEL" not in config.REQUIRED_ENV_VARS
 
 
 def test_load_settings_reads_env(fake_env):
@@ -69,8 +80,7 @@ def test_paths_are_absolute_under_workspace():
     assert ws.is_absolute()
     assert ws.name == "betty_workspace"
     for path in (
-        config.CASES_PATH,
-        config.SCENARIOS_PATH,
+        config.KNOWLEDGE_PATH,
         config.CHROMA_DIR,
         config.RESULTS_DIR,
     ):

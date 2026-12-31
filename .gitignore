@@ -2,7 +2,6 @@
 .venv/
 CLAUDE.local.md
 .CLAUDE
-betty_workspace/chroma_db/
 betty_workspace/results/
 __pycache__/
 .pytest_cache/

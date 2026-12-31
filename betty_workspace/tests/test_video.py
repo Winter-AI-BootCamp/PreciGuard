@@ -696,11 +696,11 @@ class FakeRetriever:
         self.docs, self.exc = list(docs), exc
         self.calls = []
 
-    def search_many(self, queries, top_k=None, precip_type=None):
-        self.calls.append((list(queries), top_k, precip_type))
+    def search_knowledge(self, query, precip_type=None, case_k=None, rule_k=2):
+        self.calls.append(([query], case_k, precip_type))
         if self.exc:
             raise self.exc
-        return list(self.docs)
+        return list(self.docs), []
 
 
 def rag_graph(depths, retriever, guide_chat=None, npu=None):
@@ -785,7 +785,8 @@ def test_monitor_records_recommendation(tmp_path):
                              tmp_path / "status.json", tmp_path / "scenes")
     r = monitor.run_once(NOW)
     assert r["search_query"] and r.get("rag_error") is None
-    assert r["documents"][0] == {"case_id": "CASE-001", "precip_type": "rain", "depth_cm": 5.0, "similarity": 0.81}
+    assert r["documents"][0] == {"case_id": "CASE-001", "precip_type": "rain", "similarity": 0.81}
+    assert r["rules"] == []  # 규정·지침 요약도 함께 남긴다 (이 가짜 검색기는 규정 0건)
     assert [d["case_id"] for d in r["documents"]] == ["CASE-001", "CASE-004", "CASE-003"]
     assert r["final_answer"].startswith(CASES_HEADING) and r["recommend_error"] == ""
     for removed in ("doc_sufficient", "answer_sufficient", "retry_count", "grade_reason", "query_source"):

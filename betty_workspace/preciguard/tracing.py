@@ -11,7 +11,7 @@ trace 구조 (측정 1회 = trace 1개):
     ├── retrieve (retriever) ─ embed-case-query (embedding)
     └── generate (span) ─ generate-recommendation (generation)
 
-- 노드 span은 nodes.node 데코레이터가, generation은 clients.ChatClient가, embedding은 EmbeddingClient가 만든다.
+- 노드 span은 nodes.node 데코레이터가, generation은 clients.ChatClient가, embedding은 clients.LocalEmbeddingClient가 만든다.
 - 이미지는 describe-scene 한 장만 보낸다 (사용자 결정 2026-12-31). 나머지 호출은 이미지 자리를 글자로 바꾼다.
 - 노드 입력·출력은 State 전체가 아니라 요약이다. bytes(이미지)는 크기만, 긴 목록은 개수와 마지막 몇 개만 남긴다.
 - RNGD·기상청 키와 endpoint 주소는 내보내기 직전에 가린다 (mask_otel_spans). 사용자 폴더 경로(계정 이름 포함)는 ~로 바꾼다.
