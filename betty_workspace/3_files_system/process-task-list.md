@@ -21,7 +21,7 @@
       - 상위 작업 번호와 PRD 문맥을 함께 적는다
       ```
       git add <파일들>
-      git commit -m "feat: LangGraph 검색·관련성 평가 노드 추가" -m "- retrieve 노드: Qwen3-Embedding-8B + Chroma top-k 검색" -m "- grade_documents 노드: 문서 충분 여부 판정" -m "Task 2.0 (prd-langgraph-rag)"
+      git commit -m "feat: 사례·규정 검색에 유사도 기준 추가" -m "- retrieve 노드: 로컬 ko-sbert + flood_knowledge에서 사례 3건·규정 2건, 유사도 0.55 미만 제외" -m "- finalize: 근거가 없으면 출처 없이 만든 권고라고 표시" -m "Task 2.0 (prd-weather-graph)"
       ```
    6. 상위 작업을 `[x]`로 바꾼다.
 3. 사용자가 다음 상위 작업을 진행하라고 할 때까지 멈춘다.
@@ -38,11 +38,13 @@
 - **push 금지**: 사용자가 따로 요청하지 않으면 push하지 않는다.
 - **위치**: 새 파일은 모두 `betty_workspace/` 아래에 만든다. 루트의 `pyproject.toml`, `uv.lock`, `.env`는 공용이다.
 - **`.env`**: 읽거나 수정하지 않는다. 필요한 변수가 있으면 이름과 용도를 사용자에게 알리고 `.env.example` 수정은 승인을 받는다.
-  - 현재 변수: `FURIOSA_RNGD_API`, `RNGD_BASE_URL`, `RNGD_CHAT_MODEL`, `RNGD_EMBED_BASE_URL`, `RNGD_EMBED_MODEL`
+  - 현재 필수 변수: `FURIOSA_RNGD_API`, `RNGD_BASE_URL`, `RNGD_CHAT_MODEL`, `KMA_API_KEY`
+  - 선택 변수: `RNGD_DEPTH_MODEL`, `RNGD_SCENE_MODEL`, `RNGD_GENERATE_MODEL`, `LOCAL_EMBED_MODEL`, `RAG_MIN_SIMILARITY`, `WEATHER_*`, `ALERT_*`, `LANGFUSE_*`
 - **환경**: Python 3.11, uv. 실행은 `uv run ...`으로 한다.
-- **외부 호출**: RNGD endpoint 호출(임베딩 API, 생성, 반복 측정)은 시간과 비용이 드므로 실행 전에 호출 횟수를 알리고 승인을 받는다.
-  - 예) 평가 1회 = 질문 20개 × 5회 반복 × (질문 분석 + 답변 생성 + 재작성 최대 2회) → 최대 수백 번 호출
-- **reasoning 출력**: 생성 모델의 생각(reasoning) 내용은 최종 답변, 출처 판정, 품질 채점에 섞지 않는다. 시간 측정용으로만 기록한다.
+- **외부 호출**: RNGD 채팅 호출, 기상청 API 호출, 메일 발송은 시간·비용이 들거나 밖으로 나가므로 실행 전에 호출 횟수를 알리고 승인을 받는다. 임베딩은 로컬 모델이라 외부 호출이 아니다.
+  - 예) 경고 1회 = 사진 깊이 1회 + 영상 프레임 판정(0.5초마다, 최대 600초) + 상황 보고 1회 + 추천 조치 1회
+- **Chroma**: 컬렉션은 `flood_knowledge` 하나만 둔다. 컬렉션을 바꿀 때는 `chroma_db` 폴더째 지우고 다시 만든다. 지우기 전에 자동 감시나 대시보드가 실행 중이 아닌지 확인한다.
+- **reasoning 출력**: 생성 모델의 생각(reasoning) 내용은 최종 답과 출처 판정에 섞지 않는다. 시간 측정용으로만 기록한다.
 - **키 노출 금지**: API 키와 endpoint URL을 로그, 결과 파일, 커밋, 화면 출력에 남기지 않는다.
 - **결과 보고**: 테스트 실패나 측정 목표 미달은 숨기지 않고 출력과 함께 그대로 보고한다. 건너뛴 단계가 있으면 건너뛰었다고 말한다.
 

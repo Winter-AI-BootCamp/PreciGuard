@@ -1,10 +1,15 @@
 # 작업 목록: LangGraph 기반 Modular RAG + RNGD NPU 추론 연동
 
-> **⚠ 폐기됨 (2026-12-31)**: 이 작업 목록이 다루는 질문 답변용 RAG는 더 이상 코드에 없다. 체크하지 않은 4.8과 5.x는 진행하지 않는다. 아래 Notes의 엔드포인트 확인 결과(1.7: reasoning 끄는 방법, 이미지 전달 형식, 임베딩 차원)는 지금도 유효하다. 단, "기본값은 reasoning 켬" 결정은 바뀌어 현재 기본값은 끔이다(`generate_reasoning=False`).
+> **⚠ 폐기됨 (2026-12-31)**: 이 작업 목록이 다루는 질문 답변용 RAG는 더 이상 코드에 없다. 체크하지 않은 4.8과 5.x는 진행하지 않는다. 아래 Notes의 엔드포인트 확인 결과(1.7: `/v1` base URL, reasoning 끄는 방법, 이미지 전달 형식)는 지금도 유효하다. 단, 바뀐 것이 있다.
+> - "기본값은 reasoning 켬" 결정은 바뀌어 현재 기본값은 끔이다(`generate_reasoning=False`).
+> - 임베딩은 RNGD API(`Qwen3-Embedding-8B`, 4096차원)가 아니라 로컬 `jhgan/ko-sbert-multitask`(768차원)를 쓴다. Notes의 임베딩 차원·유사도 값은 더 이상 맞지 않는다.
+>
 > 현재 구조는 아래를 참고한다.
+> - 현재 시스템 PRD·작업 목록: [prd-weather-graph.md](prd-weather-graph.md), [tasks-prd-weather-graph.md](tasks-prd-weather-graph.md)
 > - 그래프 흐름과 노드 역할: `betty_workspace/preciguard/weather_graph.py` 맨 위 설명
 > - 화면: `betty_workspace/test_frontend/app.py` 맨 위 설명
-> - 평가: `betty_workspace/scripts/evaluate.py`, `betty_workspace/data/scenarios.json`
+> - RAG 데이터: `betty_workspace/data/cases/knowledge.jsonl` → Chroma 컬렉션 `flood_knowledge`
+> - 아래 Relevant Files의 평가 파일(`evaluate.py`, `scoring.py`, `metrics.py`, `report.py`, 그 테스트)과 `scenarios.json`은 삭제되었다.
 
 - PRD: [prd-langgraph-rag.md](prd-langgraph-rag.md)
 - 진행 규칙: [process-task-list.md](../3_files_system/process-task-list.md). 하위 작업은 하나씩 진행하고, 끝날 때마다 승인을 받는다.
